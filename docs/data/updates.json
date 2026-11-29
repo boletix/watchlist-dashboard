@@ -1,6 +1,6 @@
 {
   "meta": {
-    "n_updates": 485,
+    "n_updates": 501,
     "source_sheet": "Updates Log",
     "source_file": "watchlist_ratings.xlsx"
   },
@@ -837,6 +837,118 @@
       "fields_changed": "T (R2 Financials); AH (R3 Financing Source)",
       "source": "Deep dive completo del 25-ago-2026",
       "summary": "Spotify. R2 Financials 13 -> 15 y R3 Financing Source 2 -> 4. Ha demostrado lo que tenia que demostrar: que el apalancamiento operativo existia. De perdidas estructurales a un resultado operativo de 2.653 M EUR (14,6% de margen), un FCF de 3.267 (18% de margen) y un ROIC del 24%, con 6.519 M EUR de CAJA NETA. Ya no depende de nadie para financiarse. LA LECCION QUE HAY QUE LLEVARSE AL RESTO DEL LIBRO: la tesis del Drive fijaba el caso alcista en 380 $ y la accion esta en 550,72 $; fallo en una unica variable, el margen, y ella misma la habia senalado como su punto debil (los margenes operativos me generan dudas, el apalancamiento operativo es poco visible). En negocios con base de costes fija grande y margen bruto creciente, el apalancamiento operativo NO es lineal: es explosivo al cruzar el umbral de rentabilidad. Mismo error que en Airbnb (11% proyectado, 20,8% real). Y es lo que puede estar pasando AHORA con SentinelOne, que acaba de cruzar a operativo no-GAAP positivo. NO se sube MOAT ni Concentration: Spotify no es dueno de lo que vende y tres discograficas pueden decidir su margen; el -2 de concentracion esta bien puesto."
+    },
+    {
+      "ticker": "CRWD",
+      "date": "2026-11-29",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (OK de Roger 29-nov («sí, revísalo»): hechos del 25-nov (CRWD 3T, ZS 1T, BMC en KRX))",
+      "summary": "Precios de compra a la TIR exigida (11,0%): MC 22,52 -> 22,58; DCF 23,75 -> 24,08; bajista 10,41 -> 10,33; alcista 44,13 -> 44,56. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "ZS",
+      "date": "2026-11-29",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (OK de Roger 29-nov («sí, revísalo»): hechos del 25-nov (CRWD 3T, ZS 1T, BMC en KRX))",
+      "summary": "Precios de compra a la TIR exigida (14,0%): MC 40,37 -> 41,60; DCF 43,21 -> 45,40; bajista 15,27 -> 17,60; alcista 92,96 -> 95,34. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "KRX",
+      "date": "2026-11-29",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (OK de Roger 29-nov («sí, revísalo»): hechos del 25-nov (CRWD 3T, ZS 1T, BMC en KRX))",
+      "summary": "Precios de compra a la TIR exigida (13,0%): MC 41,15 -> 44,83; DCF 34,55 -> 38,00; bajista 20,37 -> 19,30; alcista 51,54 -> 61,16. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "HLMA",
+      "date": "2026-11-25",
+      "fields_changed": "AP, AQ, AS, AT, AU, AV, BN, BO, BP, BQ, BS, BT, BV, BW, BX, BY, BZ, H",
+      "source": "Informe semestral 1S FY27 (RNS 19-nov-2026), OK de Roger",
+      "summary": "Revisión de resultados del 25-nov-2026 (OK de Roger a los hechos). HECHOS 1S FY27 (informe semestral, RNS 19-nov-2026: cuenta p.17, balance p.19, flujos p.22, notas 2, 6, 8 y 9). LTM a 30-sep-2026 = FY26 + 1S FY27 - 1S FY26. AS=BS 364,3 -> 429,1 = OCF 546,3 - capex neto 70,4 - SBC 15,0 - arrendamientos 31,8 (NIIF 16). AV 2.580 -> 2.778,1. AU 622,8 -> 719,4 = EBIT normalizado 572,6 (EBIT ajustado - amortización de intangibles adquiridos - costes de transacción) + D&A 146,8; corrige el 622,8, que usaba una D&A de 92,4 (la real del FY26 es 131,0). AT 403 -> 436,9 = 572,6 x (1 - 23,7%). BQ 17,2 -> 15,0. AP 143,4 -> 223,4. AQ 805,6 -> 1.074,7 (bonos 617,7 + bancos 455,8 + descubierto 1,2; sin arrendamientos 114,8). H 379,6453 (fórmula _FV) -> 379,0 (media diluida del 1S FY27, nota 6). BO 19/11/2026; BP 11/03/2027 (trading update, provisional; anuales 10/06/2027). Un cliente hiperescalador = 22% de las ventas (nota 2). BD/BF/BH/BI sin cambio. Anexo Halma/HLMA_Anexo_1S-FY27.md. | Precios de compra a la TIR exigida (11%), recalculados con los hechos: BV 1.867,25 -> 1.839,69; BW 1.489,97 -> 1.401,54; BX 1.017,41 -> 952,75; BY 2.035,21 -> 1.918,57 (DCF con el FCF de partida del Excel, 429,1)."
+    },
+    {
+      "ticker": "KRX",
+      "date": "2026-11-25",
+      "fields_changed": "BN, BO, BP, BT, BV, BW, BX, BY, BZ",
+      "source": "Trading update 3T26 (9-nov-2026), OK de Roger",
+      "summary": "Revisión de resultados del 25-nov-2026 (OK de Roger a los hechos). FECHAS: BO 07/08/2026 -> 09/11/2026 (el trading update del 3T salió el 9-nov, no el 20-nov que tenía BP); BP 20/11/2026 -> 19/02/2027 (estimada: anuales el 21-feb-2025 y el 20-feb-2026). El trading update no trae flujos: AS/AT/AU/AV/BQ sin cambio hasta los anuales. Deuda neta 2.480 a 30-sep tras la compra de BMC (11-ago: 600 en caja + 250 en acciones): AQ SIN CAMBIO hasta que Roger decida si BMC entra en BD/BF. H pendiente del informe semestral. Anexo Kingspan/KRX_Anexo_3T26.md. | Precios de compra a la TIR exigida (13%), recalculados con los hechos: BV 41,15 -> 41,15; BW 34,55 -> 34,55; BX 20,37 -> 20,37; BY 51,54 -> 51,54 (sin cambio: solo cambian fechas)."
+    },
+    {
+      "ticker": "NVDA",
+      "date": "2026-11-25",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (refresco de precios de compra; OK de Roger 25-nov: «Sí, las dos»)",
+      "summary": "Precios de compra a la TIR exigida (11,0%): MC 138,57 -> 138,57; DCF 110,37 -> 106,93; bajista 74,54 -> 73,14; alcista 152,99 -> 147,05. Causa: el FCF de partida del 3T FY27 (BS 123.432 -> 146.998, escrito el 18-nov), que el DCF no tomaba hasta el commit del Excel; con el FCF anterior salen exactamente los valores de antes. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "KSPI",
+      "date": "2026-11-25",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (refresco de precios de compra; OK de Roger 25-nov: «Sí, las dos»)",
+      "summary": "Precios de compra a la TIR exigida (14,0%): MC 77,79 -> 75,11; DCF 131,54 -> 127,01; bajista 58,98 -> 56,96; alcista 238,98 -> 230,76. Causa: el tipo de cambio del tenge (las cuatro cifras -3,4% por igual); sin cambio de hechos ni de estimaciones. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "TSM",
+      "date": "2026-11-25",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (refresco de precios de compra; OK de Roger 25-nov: «Sí, las dos»)",
+      "summary": "Precios de compra a la TIR exigida (13,0%): MC 203,85 -> 203,85; DCF 201,97 -> 197,64; bajista 155,16 -> 153,65; alcista 255,13 -> 247,51. Causa: el FCF de partida del 9M26 (BS 61.424 -> 75.200, escrito el 17-nov), que el DCF no tomaba hasta el commit del Excel; con el FCF anterior salen exactamente los valores de antes. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "LR",
+      "date": "2026-11-25",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (refresco de precios de compra; OK de Roger 25-nov: «Sí, las dos»)",
+      "summary": "Precios de compra a la TIR exigida (12,5%): MC 61,64 -> 61,64; DCF 51,55 -> 50,52; bajista 30,04 -> 29,74; alcista 76,99 -> 75,07. Causa: el FCF de partida del 9M26 (AS/BS 1.187 -> 1.328,6, escrito el 17-nov), que el DCF no tomaba hasta el commit del Excel; con el FCF anterior salen exactamente los valores de antes. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "FICO",
+      "date": "2026-11-25",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (refresco de precios de compra; OK de Roger 25-nov: «Sí, las dos»)",
+      "summary": "Precios de compra a la TIR exigida (12,5%): MC 480,35 -> 480,35; DCF 279,41 -> 274,63; bajista 48,85 -> 49,03; alcista 587,62 -> 575,70. Causa: el FCF de partida del FY26 (BS 786,6 -> 848,9, escrito el 17-nov), que el DCF no tomaba hasta el commit del Excel; con el FCF anterior salen exactamente los valores de antes. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "RAA",
+      "date": "2026-11-25",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (refresco de precios de compra; OK de Roger 25-nov: «Sí, las dos»)",
+      "summary": "Precios de compra a la TIR exigida (10,5%): MC 404,09 -> 404,09; DCF 403,79 -> 408,30; bajista 300,68 -> 302,59; alcista 523,17 -> 530,77. Causa: el FCF de partida del 9M26 (AS/BS 250,2 -> 232,2, escrito el 17-nov), que el DCF no tomaba hasta el commit del Excel; con el FCF anterior salen exactamente los valores de antes. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "WOSG",
+      "date": "2026-11-25",
+      "fields_changed": "BN, BP, BT",
+      "source": "DECISION DE ROGER",
+      "summary": "Roger: 'modificalo'. proximos resultados 10/12/2026 (antes 02/12/2026, estimada). Fuente: trading update de la compania del 10-nov: 'The Group will announce H1 FY27 results on 10 December 2026'."
+    },
+    {
+      "ticker": "CRWD",
+      "date": "2026-11-25",
+      "fields_changed": "AP, AQ, AS, AT, AV, BN, BO, BP, BQ, BS, BT, H",
+      "source": "Resultados 3T FY27 (8-K y 10-Q del 23-nov), OK de Roger",
+      "summary": "Roger: 'aplicalo todo'. HECHOS 3T FY27 (LTM a 31-oct-2026): H 1.048,95 -> 1.056,96 (portada 1.030,60 a 19-nov + 26,36 de dilucion); AP 5.013,8 -> 5.366,7; AQ 746,2 -> 746,6 (bono 3% 2029); AS=BS (FCF - SBC) 281,6 -> 385,4; AV 5.396,1 -> 5.745,3; BQ 1.244 -> 1.319,3; AT -133 -> -71,5; BO 23/11/2026; BP 03/03/2027 (estimada; la llamada del 1-dic se cancelo). Compra de Zscaler anunciada el 23-nov (1,135 CRWD por ZS): no entra en la fila hasta el cierre. BD/BF/BH/BI sin cambio. Anexo CrowdStrike/CRWD_Anexo_3T-FY27_y_compra_de_ZS.md."
+    },
+    {
+      "ticker": "ZS",
+      "date": "2026-11-25",
+      "fields_changed": "AP, AQ, AS, AT, AU, AV, BN, BO, BP, BQ, BR, BS, BT, H",
+      "source": "EN FUSION con CRWD, OK de Roger",
+      "summary": "Roger: 'aplicalo todo'. EN FUSION con CRWD (23-nov-2026): 1,135 CRWD por accion de ZS; cierre previsto entre agosto de 2027 y enero de 2028; BD/BF = escenario si se rompe; aparcada hasta el 26-feb-2027. HECHOS 1T FY27 (LTM a 31-oct, 8-K del 23-nov): H 175,36 -> 177,17 (contrato de fusion: 164,13 a 19-nov + RSU 11,80 + PSU 1,12 + opciones 0,12); AP 3.474,2 -> 3.891,2; AQ 1.696,4 -> 1.696,7 (convertible 0% 2028); AS -42,7 -> -84,0; BR 202 -> 285,9; BS 159,3 -> 201,9; AV 3.352,5 -> 3.513,7; BQ 821,9 -> 866,4; AT -133,3 -> -130,2; AU 15,2 -> 24,0; BO 23/11/2026; BP 26/02/2027 (estimada). BD/BF/BH/BI sin cambio. Anexo Zscaler/ZS_Anexo_1T-FY27_y_fusion_con_CRWD.md."
+    },
+    {
+      "ticker": "HLMA",
+      "date": "2026-11-25",
+      "fields_changed": "AZ, BN, BT, N",
+      "source": "DECISION DE ROGER",
+      "summary": "Roger: 'aplicalo todo'. N (concentracion) 0 -> -1: un cliente, el hiperescalador de la fotonica, es el 22% de las ventas (semestral 1S FY27, nota 2). AZ (capital empleado) 3.191 -> 3.709,7 = activo total 4.273,3 - pasivo corriente 563,6 a 30-sep, la misma fecha que el NOPAT ya escrito; ROIC 13,7% -> 11,8%. BD/BF y multiplos sin cambio (revisar en los anuales, 10-jun-2027)."
+    },
+    {
+      "ticker": "KRX",
+      "date": "2026-11-25",
+      "fields_changed": "AQ, BD, BF, BN, BT",
+      "source": "DECISION DE ROGER",
+      "summary": "Roger: 'aplicalo todo'. BMC (850-900 MEUR, cerrada a finales de septiembre) entra a la vez en la deuda y en el FCF a 5 anos: AQ 2.450 -> 3.070 (con AP 590, deuda neta 2.480 a 30-sep del trading update del 9-nov; la compania no publica el reparto); BD 694,5 -> 744,5 (+50) y BF 1.147,9 -> 1.347,9 (+200, en linea con el plan 2030). H sin cambio (_FV). Anexo Kingspan/KRX_Anexo_3T26.md, seccion 5."
     },
     {
       "ticker": "TFF",

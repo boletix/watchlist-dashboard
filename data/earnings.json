@@ -1,7 +1,7 @@
 {
  "description": "Earnings dates por ticker. Fuente: columnas BO/BP de watchlist_ratings.xlsx. Se regenera en cada build.",
  "fields": "earnings_last_date (ISO), earnings_next_date (ISO), earnings_updated_at (ISO), earnings_next_estimated (bool)",
- "generated_at": "2026-11-29T18:43:42+00:00",
+ "generated_at": "2026-11-29T19:08:10+00:00",
  "companies": {
   "VEEV": {
    "earnings_last_date": "2026-08-26",
@@ -46,9 +46,9 @@
    "earnings_next_estimated": true
   },
   "ZS": {
-   "earnings_last_date": "2026-09-03",
-   "earnings_next_date": "2026-11-24",
-   "earnings_updated_at": "2026-09-27",
+   "earnings_last_date": "2026-11-23",
+   "earnings_next_date": "2027-02-26",
+   "earnings_updated_at": "2026-11-25",
    "earnings_next_estimated": true
   },
   "NTO": {
@@ -82,9 +82,9 @@
    "earnings_next_estimated": false
   },
   "HLMA": {
-   "earnings_last_date": "2026-06-11",
-   "earnings_next_date": "2026-11-19",
-   "earnings_updated_at": "2026-08-26",
+   "earnings_last_date": "2026-11-19",
+   "earnings_next_date": "2027-03-11",
+   "earnings_updated_at": "2026-11-25",
    "earnings_next_estimated": true
   },
   "FICO": {
@@ -166,9 +166,9 @@
    "earnings_next_estimated": true
   },
   "CRWD": {
-   "earnings_last_date": "2026-08-26",
-   "earnings_next_date": "2026-12-01",
-   "earnings_updated_at": "2026-11-07",
+   "earnings_last_date": "2026-11-23",
+   "earnings_next_date": "2027-03-03",
+   "earnings_updated_at": "2026-11-25",
    "earnings_next_estimated": true
   },
   "GOOG": {
@@ -190,9 +190,9 @@
    "earnings_next_estimated": true
   },
   "KRX": {
-   "earnings_last_date": "2026-08-07",
-   "earnings_next_date": "2026-11-20",
-   "earnings_updated_at": "2026-08-26",
+   "earnings_last_date": "2026-11-09",
+   "earnings_next_date": "2027-02-19",
+   "earnings_updated_at": "2026-11-25",
    "earnings_next_estimated": false
   },
   "KSPI": {
@@ -353,8 +353,8 @@
   },
   "WOSG": {
    "earnings_last_date": "2026-07-14",
-   "earnings_next_date": "2026-12-02",
-   "earnings_updated_at": "2026-07-18",
+   "earnings_next_date": "2026-12-10",
+   "earnings_updated_at": "2026-11-25",
    "earnings_next_estimated": true
   },
   "IPCO": {

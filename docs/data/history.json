@@ -1,9 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T18:46:07+00:00",
-    "n_with_history": 74,
-    "n_missing": 1,
+    "generated_at": "2026-11-29T19:10:32+00:00",
+    "n_with_history": 73,
+    "n_missing": 2,
     "missing": [
+      {
+        "ticker": "HLMA",
+        "reason": "could not compute multiples"
+      },
       {
         "ticker": "ANT",
         "reason": "could not compute multiples"
@@ -130,8 +134,8 @@
         {
           "date": "2022-06-30",
           "period": "annual",
-          "mcap": 1915846.2,
-          "ev": 1915846.2,
+          "mcap": 1915846.7,
+          "ev": 1915846.7,
           "ev_fcf": null,
           "ev_sales": null,
           "ev_ebitda": null
@@ -139,8 +143,8 @@
         {
           "date": "2023-06-30",
           "period": "annual",
-          "mcap": 2398119.0,
-          "ev": 2423380.0,
+          "mcap": 2398118.7,
+          "ev": 2423379.7,
           "ev_fcf": 40.75,
           "ev_sales": 11.44,
           "ev_ebitda": 23.05
@@ -148,8 +152,8 @@
         {
           "date": "2024-06-30",
           "period": "annual",
-          "mcap": 3395924.8,
-          "ev": 3444736.8,
+          "mcap": 3395924.3,
+          "ev": 3444736.3,
           "ev_fcf": 46.51,
           "ev_sales": 14.05,
           "ev_ebitda": 26.16
@@ -408,8 +412,8 @@
         {
           "date": "2023-08-31",
           "period": "annual",
-          "mcap": 227978.9,
-          "ev": 223162.9,
+          "mcap": 227979.0,
+          "ev": 223163.0,
           "ev_fcf": 33.09,
           "ev_sales": 0.92,
           "ev_ebitda": 20.81
@@ -435,8 +439,8 @@
         {
           "date": "2026-05-31",
           "period": "quarterly_ttm",
-          "mcap": 422555.7,
-          "ev": 411745.7,
+          "mcap": 422555.8,
+          "ev": 411745.8,
           "ev_fcf": 46.76,
           "ev_sales": 1.4,
           "ev_ebitda": 28.47
@@ -1077,8 +1081,8 @@
         {
           "date": "2024-01-31",
           "period": "annual",
-          "mcap": 110236.5,
-          "ev": 108968.5,
+          "mcap": 110236.6,
+          "ev": 108968.6,
           "ev_fcf": 16.04,
           "ev_sales": 3.03,
           "ev_ebitda": 10.86
@@ -1214,101 +1218,6 @@
           "ev_fcf_bear": 15.0,
           "ev_fcf_base": 20.0,
           "ev_fcf_bull": 25.0
-        }
-      ],
-      "n_quarters": 5
-    },
-    "HLMA": {
-      "currency": "GBp",
-      "history": [
-        {
-          "date": "2022-03-31",
-          "period": "annual",
-          "mcap": 955918.1,
-          "ev": 955918.1,
-          "ev_fcf": null,
-          "ev_sales": null,
-          "ev_ebitda": null
-        },
-        {
-          "date": "2023-03-31",
-          "period": "annual",
-          "mcap": 821969.5,
-          "ev": 822566.2,
-          "ev_fcf": 3878.2,
-          "ev_sales": 443.96,
-          "ev_ebitda": 2003.33
-        },
-        {
-          "date": "2024-03-31",
-          "period": "annual",
-          "mcap": 860183.6,
-          "ev": 860836.8,
-          "ev_fcf": 2581.99,
-          "ev_sales": 423.2,
-          "ev_ebitda": 1810.38
-        },
-        {
-          "date": "2025-03-31",
-          "period": "annual",
-          "mcap": 953907.5,
-          "ev": 954443.3,
-          "ev_fcf": 2204.26,
-          "ev_sales": 424.56,
-          "ev_ebitda": 1776.37
-        },
-        {
-          "date": "2026-03-31",
-          "period": "annual",
-          "mcap": 1572209.2,
-          "ev": 1572979.2,
-          "ev_fcf": 3840.28,
-          "ev_sales": 609.14,
-          "ev_ebitda": 2396.01
-        }
-      ],
-      "forward": [
-        {
-          "date": "2026-11-29",
-          "year_offset": 0,
-          "ev_fcf_bear": 3840.28,
-          "ev_fcf_base": 3840.28,
-          "ev_fcf_bull": 3840.28
-        },
-        {
-          "date": "2027-11-29",
-          "year_offset": 1,
-          "ev_fcf_bear": 3075.8,
-          "ev_fcf_base": 3076.8,
-          "ev_fcf_bull": 3077.8
-        },
-        {
-          "date": "2028-11-28",
-          "year_offset": 2,
-          "ev_fcf_bear": 2311.4,
-          "ev_fcf_base": 2313.4,
-          "ev_fcf_bull": 2315.4
-        },
-        {
-          "date": "2029-11-28",
-          "year_offset": 3,
-          "ev_fcf_bear": 1546.9,
-          "ev_fcf_base": 1549.9,
-          "ev_fcf_bull": 1552.9
-        },
-        {
-          "date": "2030-11-28",
-          "year_offset": 4,
-          "ev_fcf_bear": 782.5,
-          "ev_fcf_base": 786.5,
-          "ev_fcf_bull": 790.5
-        },
-        {
-          "date": "2031-11-28",
-          "year_offset": 5,
-          "ev_fcf_bear": 18.0,
-          "ev_fcf_base": 23.0,
-          "ev_fcf_bull": 28.0
         }
       ],
       "n_quarters": 5
@@ -2395,8 +2304,8 @@
         {
           "date": "2023-12-31",
           "period": "annual",
-          "mcap": 812612.6,
-          "ev": 807984.6,
+          "mcap": 812612.5,
+          "ev": 807984.5,
           "ev_fcf": 18.33,
           "ev_sales": 5.99,
           "ev_ebitda": 13.68
@@ -2404,8 +2313,8 @@
         {
           "date": "2024-12-31",
           "period": "annual",
-          "mcap": 1356027.0,
-          "ev": 1361198.0,
+          "mcap": 1356027.1,
+          "ev": 1361198.1,
           "ev_fcf": 25.17,
           "ev_sales": 8.27,
           "ev_ebitda": 15.67
@@ -2829,8 +2738,8 @@
         {
           "date": "2021-12-31",
           "period": "annual",
-          "mcap": 765850.6,
-          "ev": 765850.6,
+          "mcap": 765850.4,
+          "ev": 765850.4,
           "ev_fcf": null,
           "ev_sales": null,
           "ev_ebitda": null
@@ -2847,8 +2756,8 @@
         {
           "date": "2023-12-31",
           "period": "annual",
-          "mcap": 794732.9,
-          "ev": 797805.9,
+          "mcap": 794732.7,
+          "ev": 797805.7,
           "ev_fcf": 11.48,
           "ev_sales": 2.6,
           "ev_ebitda": 8.14
@@ -2988,10 +2897,10 @@
           "date": "2026-06-30",
           "period": "quarterly_ttm",
           "mcap": 150767.6,
-          "ev": 155882.6,
-          "ev_fcf": 32.0,
-          "ev_sales": 4.36,
-          "ev_ebitda": 20.55
+          "ev": 146900.6,
+          "ev_fcf": 30.15,
+          "ev_sales": 4.11,
+          "ev_ebitda": 19.37
         },
         {
           "date": "2026-09-30",
@@ -3480,8 +3389,8 @@
         {
           "date": "2025-01-31",
           "period": "annual",
-          "mcap": 3216905.4,
-          "ev": 3218298.4,
+          "mcap": 3216905.7,
+          "ev": 3218298.7,
           "ev_fcf": 52.89,
           "ev_sales": 24.66,
           "ev_ebitda": 37.36
@@ -3688,8 +3597,8 @@
         {
           "date": "2022-12-31",
           "period": "annual",
-          "mcap": 399137.9,
-          "ev": -55501.8,
+          "mcap": 399138.0,
+          "ev": -55501.7,
           "ev_fcf": -0.11,
           "ev_sales": -0.02,
           "ev_ebitda": -0.03
@@ -4927,8 +4836,8 @@
         {
           "date": "2021-12-31",
           "period": "annual",
-          "mcap": 22401.3,
-          "ev": 22401.3,
+          "mcap": 22395.5,
+          "ev": 22395.5,
           "ev_fcf": null,
           "ev_sales": null,
           "ev_ebitda": null
@@ -4936,56 +4845,56 @@
         {
           "date": "2022-12-31",
           "period": "annual",
-          "mcap": 10486.0,
-          "ev": 10351.0,
-          "ev_fcf": 48.14,
-          "ev_sales": 18.39,
-          "ev_ebitda": 43.13
+          "mcap": 10483.3,
+          "ev": 10348.3,
+          "ev_fcf": 48.13,
+          "ev_sales": 18.38,
+          "ev_ebitda": 43.12
         },
         {
           "date": "2023-12-31",
           "period": "annual",
-          "mcap": 8106.2,
-          "ev": 7895.2,
-          "ev_fcf": 3947.62,
-          "ev_sales": 22.12,
-          "ev_ebitda": 76.65
+          "mcap": 8104.1,
+          "ev": 7893.1,
+          "ev_fcf": 3946.57,
+          "ev_sales": 22.11,
+          "ev_ebitda": 76.63
         },
         {
           "date": "2024-12-31",
           "period": "annual",
-          "mcap": 12570.2,
-          "ev": 12200.2,
-          "ev_fcf": 92.43,
-          "ev_sales": 25.26,
-          "ev_ebitda": 60.1
+          "mcap": 12566.9,
+          "ev": 12196.9,
+          "ev_fcf": 92.4,
+          "ev_sales": 25.25,
+          "ev_ebitda": 60.08
         },
         {
           "date": "2025-12-31",
           "period": "annual",
-          "mcap": 9378.6,
-          "ev": 9491.6,
-          "ev_fcf": 71.91,
-          "ev_sales": 17.81,
-          "ev_ebitda": 53.62
+          "mcap": 9376.1,
+          "ev": 9489.1,
+          "ev_fcf": 71.89,
+          "ev_sales": 17.8,
+          "ev_ebitda": 53.61
         },
         {
           "date": "2026-09-30",
           "period": "quarterly_ttm",
-          "mcap": 10747.6,
-          "ev": 10869.6,
-          "ev_fcf": 67.1,
+          "mcap": 10744.8,
+          "ev": 10866.8,
+          "ev_fcf": 67.08,
           "ev_sales": 14.59,
-          "ev_ebitda": 44.37
+          "ev_ebitda": 44.35
         }
       ],
       "forward": [
         {
           "date": "2026-11-29",
           "year_offset": 0,
-          "ev_fcf_bear": 67.1,
-          "ev_fcf_base": 67.1,
-          "ev_fcf_bull": 67.1
+          "ev_fcf_bear": 67.08,
+          "ev_fcf_base": 67.08,
+          "ev_fcf_bull": 67.08
         },
         {
           "date": "2027-11-29",
@@ -4997,9 +4906,9 @@
         {
           "date": "2028-11-28",
           "year_offset": 2,
-          "ev_fcf_bear": 47.3,
-          "ev_fcf_base": 48.3,
-          "ev_fcf_bull": 49.3
+          "ev_fcf_bear": 47.2,
+          "ev_fcf_base": 48.2,
+          "ev_fcf_bull": 49.2
         },
         {
           "date": "2029-11-28",

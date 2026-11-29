@@ -1,49 +1,15 @@
 {
  "meta": {
-  "generated_at": "2026-11-29T18:48:12+00:00",
+  "generated_at": "2026-11-29T19:12:28+00:00",
   "n_tickers": 75,
   "days_back": 10,
-  "n_documents": 3,
+  "n_documents": 0,
   "n_calendar_drift": 24,
   "n_financial_drift": 22,
   "n_errors": 0,
   "seeded": false
  },
- "documents": [
-  {
-   "id": "news:758a0f77-e64a-3d4e-8bcf-8813c83b1116",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "Uber Moves Closer To Delivery Hero Acquisition With 87% Stake",
-   "date": "2026-11-27",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/uber-moves-closer-delivery-hero-163636526.html",
-   "priority": "media",
-   "ticker": "UBER",
-   "name": "UBER"
-  },
-  {
-   "id": "news:96764ed4-61dd-33e0-9b9b-7cd5b80b8ec6",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "Garmin (GRMN) Could Be 5% Undervalued On Raised Full Year Guidance",
-   "date": "2026-11-28",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/garmin-grmn-could-5-undervalued-190648238.html",
-   "priority": "media",
-   "ticker": "GRMN",
-   "name": "GRMN"
-  },
-  {
-   "id": "sec:0001214659-26-014813:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — PRIMARY DOCUMENT",
-   "date": "2026-11-27",
-   "url": "https://www.sec.gov/Archives/edgar/data/814547/000121465926014813/xslF345X06/marketforms-74431.xml",
-   "priority": "baja",
-   "ticker": "FICO",
-   "name": "FICO"
-  }
- ],
+ "documents": [],
  "financial_drift": [
   {
    "ticker": "BN",
@@ -62,16 +28,16 @@
   {
    "ticker": "ZS",
    "ultimo_trimestre_publicado": "2026-10-31",
-   "ultimos_resultados_en_excel": "2026-09-03",
+   "ultimos_resultados_en_excel": "2026-11-23",
    "revenue_ltm_mercado": 3352.5,
-   "revenue_ltm_excel": 3352.5,
-   "desvio_revenue": 0.0,
+   "revenue_ltm_excel": 3513.7,
+   "desvio_revenue": -0.0459,
    "fcf_ltm_mercado": 779.1,
-   "fcf_ltm_excel": 779.1999999999999,
-   "desvio_fcf": -0.0001,
-   "trimestre_nuevo": true,
+   "fcf_ltm_excel": 782.4,
+   "desvio_fcf": -0.0042,
+   "trimestre_nuevo": false,
    "sospecha_unidades": false,
-   "severidad": "alta"
+   "severidad": "media"
   },
   {
    "ticker": "AMZN",
@@ -146,16 +112,16 @@
   {
    "ticker": "CRWD",
    "ultimo_trimestre_publicado": "2026-10-31",
-   "ultimos_resultados_en_excel": "2026-08-26",
+   "ultimos_resultados_en_excel": "2026-11-23",
    "revenue_ltm_mercado": 5396.1,
-   "revenue_ltm_excel": 5396.1,
-   "desvio_revenue": 0.0,
+   "revenue_ltm_excel": 5745.3,
+   "desvio_revenue": -0.0608,
    "fcf_ltm_mercado": 1522.6,
-   "fcf_ltm_excel": 1525.6,
-   "desvio_fcf": -0.002,
-   "trimestre_nuevo": true,
+   "fcf_ltm_excel": 1704.6999999999998,
+   "desvio_fcf": -0.1068,
+   "trimestre_nuevo": false,
    "sospecha_unidades": false,
-   "severidad": "alta"
+   "severidad": "media"
   },
   {
    "ticker": "GOOG",
@@ -363,11 +329,25 @@
    "delta_days": -91
   },
   {
+   "ticker": "ZS",
+   "excel": "2027-02-26",
+   "market": "2026-11-23",
+   "estimated": true,
+   "delta_days": -95
+  },
+  {
    "ticker": "LOTB",
    "excel": "2027-02-25",
    "market": "2027-02-05",
    "estimated": false,
    "delta_days": -20
+  },
+  {
+   "ticker": "HLMA",
+   "excel": "2027-03-11",
+   "market": "2026-11-19",
+   "estimated": true,
+   "delta_days": -112
   },
   {
    "ticker": "EVD",
@@ -399,17 +379,10 @@
   },
   {
    "ticker": "CRWD",
-   "excel": "2026-12-01",
+   "excel": "2027-03-03",
    "market": "2026-11-23",
    "estimated": true,
-   "delta_days": -8
-  },
-  {
-   "ticker": "KRX",
-   "excel": "2026-11-20",
-   "market": "2027-02-19",
-   "estimated": false,
-   "delta_days": 91
+   "delta_days": -100
   },
   {
    "ticker": "KSPI",
@@ -482,13 +455,6 @@
    "delta_days": -112
   },
   {
-   "ticker": "WOSG",
-   "excel": "2026-12-02",
-   "market": "2026-12-10",
-   "estimated": true,
-   "delta_days": 8
-  },
-  {
    "ticker": "IPCO",
    "excel": "2027-02-04",
    "market": "2027-02-09",
@@ -535,7 +501,7 @@
   {
    "ticker": "ZS",
    "accion": "CUENTAS DESFASADAS en el Excel",
-   "motivo": "hay un trimestre publicado (2026-10-31) posterior a la fecha de ultimos resultados del Excel (2026-09-03); ingresos LTM: Excel 3352.5 vs mercado 3352.5 (+0.0%); FCF LTM: Excel 779.1999999999999 vs mercado 779.1 (-0.0%)",
+   "motivo": "ingresos LTM: Excel 3513.7 vs mercado 3352.5 (-4.6%); FCF LTM: Excel 782.4 vs mercado 779.1 (-0.4%)",
    "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
    "urls": []
   },
@@ -577,7 +543,7 @@
   {
    "ticker": "CRWD",
    "accion": "CUENTAS DESFASADAS en el Excel",
-   "motivo": "hay un trimestre publicado (2026-10-31) posterior a la fecha de ultimos resultados del Excel (2026-08-26); ingresos LTM: Excel 5396.1 vs mercado 5396.1 (+0.0%); FCF LTM: Excel 1525.6 vs mercado 1522.6 (-0.2%)",
+   "motivo": "ingresos LTM: Excel 5745.3 vs mercado 5396.1 (-6.1%); FCF LTM: Excel 1704.6999999999998 vs mercado 1522.6 (-10.7%)",
    "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
    "urls": []
   },
@@ -687,9 +653,23 @@
    "urls": []
   },
   {
+   "ticker": "ZS",
+   "accion": "Corregir la fecha de proximos resultados",
+   "motivo": "El Excel dice 2027-02-26 y el mercado dice 2026-11-23 (-95 dias de diferencia) — la del Excel era una estimacion",
+   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
+   "urls": []
+  },
+  {
    "ticker": "LOTB",
    "accion": "Corregir la fecha de proximos resultados",
    "motivo": "El Excel dice 2027-02-25 y el mercado dice 2027-02-05 (-20 dias de diferencia)",
+   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
+   "urls": []
+  },
+  {
+   "ticker": "HLMA",
+   "accion": "Corregir la fecha de proximos resultados",
+   "motivo": "El Excel dice 2027-03-11 y el mercado dice 2026-11-19 (-112 dias de diferencia) — la del Excel era una estimacion",
    "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
    "urls": []
   },
@@ -724,14 +704,7 @@
   {
    "ticker": "CRWD",
    "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2026-12-01 y el mercado dice 2026-11-23 (-8 dias de diferencia) — la del Excel era una estimacion",
-   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
-   "urls": []
-  },
-  {
-   "ticker": "KRX",
-   "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2026-11-20 y el mercado dice 2027-02-19 (91 dias de diferencia)",
+   "motivo": "El Excel dice 2027-03-03 y el mercado dice 2026-11-23 (-100 dias de diferencia) — la del Excel era una estimacion",
    "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
    "urls": []
   },
@@ -802,13 +775,6 @@
    "ticker": "CELH",
    "accion": "Corregir la fecha de proximos resultados",
    "motivo": "El Excel dice 2027-02-25 y el mercado dice 2026-11-05 (-112 dias de diferencia) — la del Excel era una estimacion",
-   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
-   "urls": []
-  },
-  {
-   "ticker": "WOSG",
-   "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2026-12-02 y el mercado dice 2026-12-10 (8 dias de diferencia) — la del Excel era una estimacion",
    "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
    "urls": []
   },
