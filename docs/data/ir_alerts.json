@@ -1,47 +1,47 @@
 {
  "meta": {
-  "generated_at": "2026-11-27T17:38:43+00:00",
+  "generated_at": "2026-11-29T18:48:12+00:00",
   "n_tickers": 75,
   "days_back": 10,
   "n_documents": 3,
-  "n_calendar_drift": 25,
+  "n_calendar_drift": 24,
   "n_financial_drift": 22,
   "n_errors": 0,
   "seeded": false
  },
  "documents": [
   {
-   "id": "news:518205e8-67bd-382b-9e65-d99762406c85",
+   "id": "news:758a0f77-e64a-3d4e-8bcf-8813c83b1116",
    "source": "Noticias",
    "form": "noticia",
-   "title": "CrowdStrike CEO Predicts “More Agents Than Humans on the Internet.” That’s His Case for a $43.9 Billion Zscaler Deal",
+   "title": "Uber Moves Closer To Delivery Hero Acquisition With 87% Stake",
    "date": "2026-11-27",
-   "url": "https://www.tikr.com/blog/crowdstrike-ceo-predicts-more-agents-than-humans-on-the-internet-thats-his-case-for-a-43-9-billion-zscaler-deal?ref=yahoofinance&tlnk=yf-261127-6g3qqpgg",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/uber-moves-closer-delivery-hero-163636526.html",
    "priority": "media",
-   "ticker": "ZS",
-   "name": "ZS"
+   "ticker": "UBER",
+   "name": "UBER"
   },
   {
-   "id": "news:518205e8-67bd-382b-9e65-d99762406c85",
+   "id": "news:96764ed4-61dd-33e0-9b9b-7cd5b80b8ec6",
    "source": "Noticias",
    "form": "noticia",
-   "title": "CrowdStrike CEO Predicts “More Agents Than Humans on the Internet.” That’s His Case for a $43.9 Billion Zscaler Deal",
-   "date": "2026-11-27",
-   "url": "https://www.tikr.com/blog/crowdstrike-ceo-predicts-more-agents-than-humans-on-the-internet-thats-his-case-for-a-43-9-billion-zscaler-deal?ref=yahoofinance&tlnk=yf-261127-6g3qqpgg",
+   "title": "Garmin (GRMN) Could Be 5% Undervalued On Raised Full Year Guidance",
+   "date": "2026-11-28",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/garmin-grmn-could-5-undervalued-190648238.html",
    "priority": "media",
-   "ticker": "NET",
-   "name": "NET"
+   "ticker": "GRMN",
+   "name": "GRMN"
   },
   {
-   "id": "news:a66ec251-a231-315f-a2a4-5a46c8dfd78a",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "How much GOOGL stock does Alphabet CEO Sundar Pichai own?",
+   "id": "sec:0001214659-26-014813:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — PRIMARY DOCUMENT",
    "date": "2026-11-27",
-   "url": "https://www.thestreet.com/personalities/how-much-alphabet-googl-stock-does-sundar-pichai-own",
-   "priority": "media",
-   "ticker": "GOOG",
-   "name": "GOOG"
+   "url": "https://www.sec.gov/Archives/edgar/data/814547/000121465926014813/xslF345X06/marketforms-74431.xml",
+   "priority": "baja",
+   "ticker": "FICO",
+   "name": "FICO"
   }
  ],
  "financial_drift": [
@@ -440,13 +440,6 @@
    "delta_days": -120
   },
   {
-   "ticker": "JFN",
-   "excel": "2027-03-25",
-   "market": "2026-08-28",
-   "estimated": false,
-   "delta_days": -209
-  },
-  {
    "ticker": "CPR",
    "excel": "2027-03-03",
    "market": "2026-10-28",
@@ -767,13 +760,6 @@
    "ticker": "PRY",
    "accion": "Corregir la fecha de proximos resultados",
    "motivo": "El Excel dice 2027-02-26 y el mercado dice 2026-10-29 (-120 dias de diferencia)",
-   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
-   "urls": []
-  },
-  {
-   "ticker": "JFN",
-   "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2027-03-25 y el mercado dice 2026-08-28 (-209 dias de diferencia)",
    "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
    "urls": []
   },
