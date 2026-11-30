@@ -1,6 +1,6 @@
 {
   "meta": {
-    "n_updates": 501,
+    "n_updates": 503,
     "source_sheet": "Updates Log",
     "source_file": "watchlist_ratings.xlsx"
   },
@@ -858,6 +858,20 @@
       "fields_changed": "BV, BW, BX, BY, BZ",
       "source": "tir_exigida.py --solo (OK de Roger 29-nov («sí, revísalo»): hechos del 25-nov (CRWD 3T, ZS 1T, BMC en KRX))",
       "summary": "Precios de compra a la TIR exigida (13,0%): MC 41,15 -> 44,83; DCF 34,55 -> 38,00; bajista 20,37 -> 19,30; alcista 51,54 -> 61,16. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "OTLY",
+      "date": "2026-11-29",
+      "fields_changed": "BN, BT",
+      "source": "DECISION DE ROGER",
+      "summary": "Roger 29-nov: \"aplica todo esto\". OPA TECNICA DE VERLINVEST Y 13D DE GOUDET (EDGAR: SC TO-T 20-nov, SC 14D-9 23-nov, 13D 25-nov; anexo Oatly/OTLY_Anexo_OPA_Verlinvest_2026-11-29.md). Verlinvest compra a China Resources su 50% de Nativus (271,8 M de acciones = 42,6% y 209,3 M$ de convertibles) por 80 M$; la ley sueca obliga a ofrecer el mismo precio a todos: 4,13 $/ADS (reparto 28,1 acciones / 51,9 convertibles, -50,4%). Verlinvest y el consejo independiente recomiendan NO acudir. Plazo 21-dic, prorrogable por permisos (UE, Australia, China) hasta 30-jun/30-sep-2027; Verlinvest no puede pasar del 75%. La subida del 23-nov (+109%, 12,6 M ADS) fue Platin (Olivier Goudet): 1,4 M ADS a 12,39 $ y 148.163 a 13,01 $; 13G -> 13D, 22,3% con 28,4 M$ de convertibles comprados a Blackstone y un swap de 1,65 M ADS (vence 27-ene-2027). Tras la operacion Verlinvest tendra ~70% de los convertibles (293,6 de 416,5 M$): decide la refinanciacion de 2028. SIN CAMBIOS en BD/BF, multiplos, ratings ni H (638,25 M acciones / 20 = 31,91 M ADS). KILL FLAG intacto (13,89 $ frente a entrada maxima 5,8 $). APARCADA hasta el 26-feb-2027 (config/aparcadas.json)."
+    },
+    {
+      "ticker": "S",
+      "date": "2026-11-29",
+      "fields_changed": "BN, BP, BT",
+      "source": "DECISION DE ROGER",
+      "summary": "Roger 29-nov: \"aplica todo esto\". FECHA CORREGIDA: presenta el 3T FY27 el jueves 3-dic-2026 al cierre (anuncio de la compania del 12-nov), no el 1-dic. BP 01/12/2026 -> 03/12/2026. Previa en SentinelOne/S_Previa_3T-FY27_2026-11-29.md."
     },
     {
       "ticker": "HLMA",
