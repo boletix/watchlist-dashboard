@@ -1,179 +1,47 @@
 {
  "meta": {
-  "generated_at": "2026-12-02T04:50:22+00:00",
+  "generated_at": "2026-12-02T20:09:09+00:00",
   "n_tickers": 75,
   "days_back": 10,
-  "n_documents": 15,
-  "n_calendar_drift": 11,
-  "n_financial_drift": 22,
+  "n_documents": 3,
+  "n_calendar_drift": 12,
+  "n_financial_drift": 23,
   "n_errors": 0,
   "seeded": false
  },
  "documents": [
   {
-   "id": "news:21b3fbb6-956b-3178-93ff-02dcc5b0192d",
+   "id": "news:35d9d5e1-5b75-334e-bde1-bfef02851c31",
    "source": "Noticias",
    "form": "noticia",
-   "title": "Zscaler’s CEO Says “Firewalls Go Away.” Palo Alto Reported Its Biggest Hardware Growth Ever. Who’s Right?",
-   "date": "2026-12-01",
-   "url": "https://www.tikr.com/blog/zscalers-ceo-says-firewalls-go-away-palo-alto-just-reported-its-biggest-hardware-growth-ever-whos-right?ref=yahoofinance&tlnk=yf-261201-vfggc7f7",
+   "title": "CrowdStrike Q3 Earnings Call Details $43.9 Billion Zscaler Deal",
+   "date": "2026-12-02",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-q3-earnings-call-details-140000001.html",
    "priority": "media",
    "ticker": "ZS",
    "name": "ZS"
   },
   {
-   "id": "sec:0001104659-26-133389:8-K",
-   "source": "SEC EDGAR",
-   "form": "8-K",
-   "title": "Hecho relevante — FORM 8-K",
-   "date": "2026-12-01",
-   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465926133389/tm2630870d1_8k.htm",
-   "priority": "media",
-   "ticker": "MNST",
-   "name": "MNST"
-  },
-  {
-   "id": "news:2dffba0a-528f-36f6-875c-515b9da71ace",
+   "id": "news:bc0f9c28-06e4-353e-b003-955017c42438",
    "source": "Noticias",
    "form": "noticia",
-   "title": "Airbnb (ABNB) Rose Following Strong Q2 Results and 20%+ Cash Flow Growth",
-   "date": "2026-12-01",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/airbnb-abnb-rose-following-strong-145104406.html",
+   "title": "EssilorLuxottica Acquires Storied Italian Plastics Manufacturer Mazzuchelli 1849",
+   "date": "2026-12-02",
+   "url": "https://wwd.com/business-news/mergers-acquisitions/essilorluxottica-plastics-manufacturer-mazzuchelli-1849-1239475059/",
    "priority": "media",
-   "ticker": "ABNB",
-   "name": "ABNB"
+   "ticker": "EL",
+   "name": "EL"
   },
   {
-   "id": "news:3b7db744-7a7d-4174-b589-4705c005e52a",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "Why Anthropic CEO Dario Amodei's latest blog post is pressuring software stocks",
-   "date": "2026-12-01",
-   "url": "https://finance.yahoo.com/video/why-anthropic-ceo-dario-amodeis-latest-blog-post-is-pressuring-software-stocks-150535970.html",
-   "priority": "media",
-   "ticker": "ANT",
-   "name": "ANT"
-  },
-  {
-   "id": "sec:0001778564-26-000217:4",
+   "id": "sec:0001014108-26-000070:4",
    "source": "SEC EDGAR",
    "form": "4",
-   "title": "Operacion de un insider — Operacion de un insider",
-   "date": "2026-11-30",
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000217/xslF345X06/form4-11302026_081102.xml",
+   "title": "Operacion de un insider — PRIMARY DOCUMENT",
+   "date": "2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121788/000101410826000070/xslF345X06/primary_doc.xml",
    "priority": "baja",
-   "ticker": "CRWD",
-   "name": "CRWD"
-  },
-  {
-   "id": "sec:0001193125-26-482552:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — 4",
-   "date": "2026-11-30",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482552/xslF345X06/ownership.xml",
-   "priority": "baja",
-   "ticker": "GOOG",
-   "name": "GOOG"
-  },
-  {
-   "id": "sec:0001193125-26-482550:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — 4",
-   "date": "2026-11-30",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482550/xslF345X06/ownership.xml",
-   "priority": "baja",
-   "ticker": "GOOG",
-   "name": "GOOG"
-  },
-  {
-   "id": "sec:0001193125-26-482548:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — 4",
-   "date": "2026-11-30",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482548/xslF345X06/ownership.xml",
-   "priority": "baja",
-   "ticker": "GOOG",
-   "name": "GOOG"
-  },
-  {
-   "id": "sec:0001193125-26-482547:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — 4",
-   "date": "2026-11-30",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482547/xslF345X06/ownership.xml",
-   "priority": "baja",
-   "ticker": "GOOG",
-   "name": "GOOG"
-  },
-  {
-   "id": "sec:0001193125-26-482545:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — 4",
-   "date": "2026-11-30",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482545/xslF345X06/ownership.xml",
-   "priority": "baja",
-   "ticker": "GOOG",
-   "name": "GOOG"
-  },
-  {
-   "id": "sec:0001193125-26-482544:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — 4",
-   "date": "2026-11-30",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482544/xslF345X06/ownership.xml",
-   "priority": "baja",
-   "ticker": "GOOG",
-   "name": "GOOG"
-  },
-  {
-   "id": "sec:0001193125-26-482404:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — 4",
-   "date": "2026-11-30",
-   "url": "https://www.sec.gov/Archives/edgar/data/1985487/000119312526482404/xslF345X06/ownership.xml",
-   "priority": "baja",
-   "ticker": "KSPI",
-   "name": "KSPI"
-  },
-  {
-   "id": "sec:0000789019-26-000240:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
-   "date": "2026-12-01",
-   "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000240/xslF345X06/form4.xml",
-   "priority": "baja",
-   "ticker": "MSFT",
-   "name": "MSFT"
-  },
-  {
-   "id": "sec:0000789019-26-000239:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
-   "date": "2026-12-01",
-   "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000239/xslF345X06/form4.xml",
-   "priority": "baja",
-   "ticker": "MSFT",
-   "name": "MSFT"
-  },
-  {
-   "id": "sec:0002158002-26-000003:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — Operacion de un insider",
-   "date": "2026-12-01",
-   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000215800226000003/xslF345X06/form4-12012026_091245.xml",
-   "priority": "baja",
-   "ticker": "ANT",
-   "name": "ANT"
+   "ticker": "GRMN",
+   "name": "GRMN"
   }
  ],
  "financial_drift": [
@@ -193,7 +61,7 @@
   },
   {
    "ticker": "ZS",
-   "ultimo_trimestre_publicado": "2026-07-31",
+   "ultimo_trimestre_publicado": "2026-10-31",
    "ultimos_resultados_en_excel": "2026-11-23",
    "revenue_ltm_mercado": 3352.5,
    "revenue_ltm_excel": 3513.7,
@@ -215,6 +83,20 @@
    "fcf_ltm_mercado": -37641.0,
    "fcf_ltm_excel": 59863.5,
    "desvio_fcf": -1.6288,
+   "trimestre_nuevo": false,
+   "sospecha_unidades": false,
+   "severidad": "media"
+  },
+  {
+   "ticker": "ITX",
+   "ultimo_trimestre_publicado": "2026-07-31",
+   "ultimos_resultados_en_excel": "2026-12-02",
+   "revenue_ltm_mercado": 39652.0,
+   "revenue_ltm_excel": 42218.0,
+   "desvio_revenue": -0.0608,
+   "fcf_ltm_mercado": null,
+   "fcf_ltm_excel": 5819.0,
+   "desvio_fcf": null,
    "trimestre_nuevo": false,
    "sospecha_unidades": false,
    "severidad": "media"
@@ -277,7 +159,7 @@
   },
   {
    "ticker": "CRWD",
-   "ultimo_trimestre_publicado": "2026-07-31",
+   "ultimo_trimestre_publicado": "2026-10-31",
    "ultimos_resultados_en_excel": "2026-11-23",
    "revenue_ltm_mercado": 5396.1,
    "revenue_ltm_excel": 5745.3,
@@ -333,7 +215,7 @@
   },
   {
    "ticker": "NVDA",
-   "ultimo_trimestre_publicado": "2026-07-31",
+   "ultimo_trimestre_publicado": "2026-10-31",
    "ultimos_resultados_en_excel": "2026-11-17",
    "revenue_ltm_mercado": 302969.0,
    "revenue_ltm_excel": 361808.0,
@@ -495,6 +377,13 @@
    "delta_days": 42
   },
   {
+   "ticker": "ITX",
+   "excel": "2027-03-10",
+   "market": "2026-12-02",
+   "estimated": true,
+   "delta_days": -98
+  },
+  {
    "ticker": "LOTB",
    "excel": "2027-02-25",
    "market": "2027-02-05",
@@ -584,6 +473,13 @@
    "ticker": "AMZN",
    "accion": "CUENTAS DESFASADAS en el Excel",
    "motivo": "ingresos LTM: Excel 797455.0 vs mercado 777018.0 (-2.6%); FCF LTM: Excel 59863.5 vs mercado -37641.0 (-162.9%)",
+   "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
+   "urls": []
+  },
+  {
+   "ticker": "ITX",
+   "accion": "CUENTAS DESFASADAS en el Excel",
+   "motivo": "ingresos LTM: Excel 42218.0 vs mercado 39652.0 (-6.1%)",
    "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
    "urls": []
   },
@@ -724,6 +620,13 @@
    "ticker": "RAA",
    "accion": "Corregir la fecha de proximos resultados",
    "motivo": "El Excel dice 2027-02-04 y el mercado dice 2027-03-18 (42 dias de diferencia) — la del Excel era una estimacion",
+   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
+   "urls": []
+  },
+  {
+   "ticker": "ITX",
+   "accion": "Corregir la fecha de proximos resultados",
+   "motivo": "El Excel dice 2027-03-10 y el mercado dice 2026-12-02 (-98 dias de diferencia) — la del Excel era una estimacion",
    "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
    "urls": []
   },

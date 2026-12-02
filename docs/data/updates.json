@@ -1,6 +1,6 @@
 {
   "meta": {
-    "n_updates": 503,
+    "n_updates": 506,
     "source_sheet": "Updates Log",
     "source_file": "watchlist_ratings.xlsx"
   },
@@ -837,6 +837,27 @@
       "fields_changed": "T (R2 Financials); AH (R3 Financing Source)",
       "source": "Deep dive completo del 25-ago-2026",
       "summary": "Spotify. R2 Financials 13 -> 15 y R3 Financing Source 2 -> 4. Ha demostrado lo que tenia que demostrar: que el apalancamiento operativo existia. De perdidas estructurales a un resultado operativo de 2.653 M EUR (14,6% de margen), un FCF de 3.267 (18% de margen) y un ROIC del 24%, con 6.519 M EUR de CAJA NETA. Ya no depende de nadie para financiarse. LA LECCION QUE HAY QUE LLEVARSE AL RESTO DEL LIBRO: la tesis del Drive fijaba el caso alcista en 380 $ y la accion esta en 550,72 $; fallo en una unica variable, el margen, y ella misma la habia senalado como su punto debil (los margenes operativos me generan dudas, el apalancamiento operativo es poco visible). En negocios con base de costes fija grande y margen bruto creciente, el apalancamiento operativo NO es lineal: es explosivo al cruzar el umbral de rentabilidad. Mismo error que en Airbnb (11% proyectado, 20,8% real). Y es lo que puede estar pasando AHORA con SentinelOne, que acaba de cruzar a operativo no-GAAP positivo. NO se sube MOAT ni Concentration: Spotify no es dueno de lo que vende y tres discograficas pueden decidir su margen; el -2 de concentracion esta bien puesto."
+    },
+    {
+      "ticker": "ITX",
+      "date": "2026-12-02",
+      "fields_changed": "AP, AT, AV, BN, BO, BP, BT, H",
+      "source": "RESULTADOS 9M26 (Roger 2-dic: \"anadimos toda la informacion\")",
+      "summary": "9M26 (1-feb a 31-oct-2026), nota de Inditex del 2-dic. Ventas 30.525 (+8,4%; +9,3% cc); 3T 10.770 (+9,7%; +9,4% cc). Margen bruto 9M 59,9% (+25 pb); 3T 62,2% (-8 pb). Gastos operativos +9,1% (3T +10,7%); con todos los alquileres +67 pb sobre ventas (H1 +50 pb). EBIT 6.431 (+8,2%), margen 21,1% igual. Beneficio 4.982 (+7,8%). Existencias +13% (5.102). Arranque del 4T (1-28 nov) +8% cc. Guia sin cambio (margen bruto estable +-50 pb, capex 2.300 + ~200 extraordinario, espacio bruto ~+5%, divisa -1%). CAMBIOS: AV 41.262 -> 42.218 (FY25 39.864 + 9M26 30.525 - 9M25 28.171); AT 6.241 -> 6.403 (mismo metodo: (EBIT LTM 8.485 - gastos financieros por arrendamiento LTM 223) x (1 - 22,5% del 9M26)); AP 10.399 -> 8.792 (caja + inversiones financieras corrientes a 31-oct 11.518 MENOS 2.726 del dividendo de 0,875 EUR pagado el 2-nov: cotiza ex-dividendo desde el 29-oct); H 3.116,09 -> 3.115,61 (acciones del BPA de los 9M, sin autocartera); BO 02/12/2026; BP 10/03/2027 (fecha anunciada por Inditex). SIN CAMBIO: AS = BS 5.706, AU 9.797 y BQ 113 siguen siendo LTM a julio (Inditex no publica estado de flujos en los 9M); AQ 1; AZ; BD/BF; BH/BI; ratings. Anexo: Inversion Roger/Inditex/ITX_Anexo_9M26_2026-12-02.md."
+    },
+    {
+      "ticker": "ITX",
+      "date": "2026-12-02",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (Resultados 9M26 (Roger 2-dic: anadimos toda la informacion): caja tras el dividendo del 2-nov y acciones del BPA 9M)",
+      "summary": "Precios de compra a la TIR exigida (12,0%): MC 30,05 -> 29,76; DCF 27,89 -> 27,37; bajista 22,95 -> 22,44; alcista 33,23 -> 32,72. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "ITX",
+      "date": "2026-12-02",
+      "fields_changed": "BN, BT",
+      "source": "LLAMADA 9M26 (Roger 2-dic: \"revisa transcript y actualiza todo\")",
+      "summary": "LLAMADA DE LOS 9M LEIDA (2-dic, transcripcion de Quartr en stockanalysis; fuentes/ITX_transcripcion_9M_2026_2026-12-02.txt). (1) Gastos: la direccion espera que sigan por encima de las ventas en el 4T (transporte del online y de franquicias): FY26 tendra los cuatro trimestres por encima. Para 2027 no promete corregirlo; solo 'marco de margenes operativos ampliamente estables'. Lo presenta como decision de priorizar la disponibilidad de producto. (2) Margen bruto del 4T: transporte (con retraso) y dolar de ligero viento a favor a ligero viento en contra; guia +-50 pb reiterada. (3) Existencias +13%: 'desfase temporal de compras', 'foto de un dia'; no confirma mercancia en transito ni contesta si hubo mas promociones en el Black Friday. (4) Precios estables, con ajustes puntuales por competencia. (5) Capex 2026 sin cambio; el extraordinario es sobre todo el campus de Barcelona (Bershka, Oysho, Massimo Dutti, Lefties). (6) Ventas positivas en todas las cadenas y geografias. SIN CAMBIOS DE ESTIMACION. KPI nuevo (Roger 2-dic: 'todo OK'): existencias frente a ventas, +5,0 pp, umbral 3, en alerta. Caja sin el dividendo (AP 8.792) confirmada por Roger. Bolsa el 2-dic: 58,74 EUR (+1,8%)."
     },
     {
       "ticker": "CRWD",
