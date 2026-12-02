@@ -359,8 +359,12 @@ VERDICTS = {
     "LOTB": dict(conviction="4,5/5", terminal="MUY BAJO", sizing="0%",
                  alert="—", catalyst="Resultados semestrales"),
     "HLMA": dict(conviction="4/5", terminal="MUY BAJO", sizing="0-1%", alert="—", catalyst="—"),
-    "ITX":  dict(conviction="4,5/5", terminal="BAJO", sizing="0% a 57 EUR; 3% bajo 45 EUR (decision de Roger 24-oct)",
-                 alert="45 EUR (caso base al 10% anual)", catalyst="9M FY26 (2-dic-2026): margen bruto del 3T, gastos vs ventas, crecimiento de Zara"),
+    "ITX":  dict(conviction="4,5/5", terminal="BAJO", sizing="0% a 58 EUR; 3% bajo 45 EUR (decision de Roger 24-oct)",
+                 alert="45 EUR (caso base al 10% anual)",
+                 catalyst="FY26 (10-mar-2027): margen EBIT del año (>= 19,6%), Zara del año, margen bruto del 4T, existencias, capex 2027 y nueva guia de espacio. "
+                          "9M (2-dic): ventas +9,3% cc, margen bruto 3T 62,2% (-8 pb), gastos +67 pb sobre ventas con alquileres (H1 +50), "
+                          "existencias +13%, arranque del 4T +8%. Llamada: gastos por encima de ventas tambien en el 4T y sin compromiso para 2027 "
+                          "(solo 'margenes operativos ampliamente estables'); existencias sin explicar. Foso estable, sin cambios de estimacion"),
     "NKE":  dict(conviction="3/5", terminal="MEDIO", sizing="0% (decision de Roger 24-oct: en el radar, sin intencion de abrir a estos precios; revisar tras el Investor Day 16-17 nov)",
                  alert="hechos, no precio: objetivo de margen en el Investor Day", catalyst="Investor Day 16-17 nov 2026; Q2 FY27 ~18-dic"),
     "VYLR": dict(conviction="3,5/5", terminal="BAJO", sizing="0-1%",
