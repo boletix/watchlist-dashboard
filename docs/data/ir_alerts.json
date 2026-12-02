@@ -1,69 +1,179 @@
 {
  "meta": {
-  "generated_at": "2026-11-30T20:27:32+00:00",
+  "generated_at": "2026-12-02T04:50:22+00:00",
   "n_tickers": 75,
   "days_back": 10,
-  "n_documents": 5,
-  "n_calendar_drift": 24,
+  "n_documents": 15,
+  "n_calendar_drift": 11,
   "n_financial_drift": 22,
   "n_errors": 0,
   "seeded": false
  },
  "documents": [
   {
-   "id": "news:c8080420-298b-389f-8201-08da671a1bef",
+   "id": "news:21b3fbb6-956b-3178-93ff-02dcc5b0192d",
    "source": "Noticias",
    "form": "noticia",
-   "title": "TimesSquare Capital Trimmed Veeva Systems (VEEV) After Strong Results",
-   "date": "2026-11-30",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/timessquare-capital-trimmed-veeva-systems-174604871.html",
-   "priority": "media",
-   "ticker": "VEEV",
-   "name": "VEEV"
-  },
-  {
-   "id": "news:3d364507-342e-32be-96ef-4a8f160799fd",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "Costco Just Paid Another Special Dividend. Here’s What a $1,000 Investment 20 Years Ago Would Be Worth",
-   "date": "2026-11-30",
-   "url": "https://247wallst.com/investing/2026/11/30/costco-just-paid-another-special-dividend-heres-what-a-1000-investment-20-years-ago-would-be-worth/",
-   "priority": "media",
-   "ticker": "COST",
-   "name": "COST"
-  },
-  {
-   "id": "news:21cb59ca-83bc-3275-a550-2a76ea2e991c",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "Vercel’s CEO Says “My Main Customer Is an Agent.” That’s the Bet Behind CrowdStrike’s $43.9 Billion Zscaler Deal",
-   "date": "2026-11-30",
-   "url": "https://www.tikr.com/blog/vercels-ceo-says-my-main-customer-is-an-agent-thats-the-bet-behind-crowdstrikes-43-9-billion-zscaler-deal?ref=yahoofinance&tlnk=yf-261130-6m5mgvx7",
+   "title": "Zscaler’s CEO Says “Firewalls Go Away.” Palo Alto Reported Its Biggest Hardware Growth Ever. Who’s Right?",
+   "date": "2026-12-01",
+   "url": "https://www.tikr.com/blog/zscalers-ceo-says-firewalls-go-away-palo-alto-just-reported-its-biggest-hardware-growth-ever-whos-right?ref=yahoofinance&tlnk=yf-261201-vfggc7f7",
    "priority": "media",
    "ticker": "ZS",
    "name": "ZS"
   },
   {
-   "id": "news:475f4887-ef7b-3abb-b33a-052a9e9108a5",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "CrowdStrike CEO Dismisses Dilution, Integration Concerns Over $44 Billion Zscaler Deal, Says It Will Boost Cash Flow: 'Immediately Accretive'",
-   "date": "2026-11-30",
-   "url": "https://finance.yahoo.com/technology/articles/crowdstrike-ceo-dismisses-dilution-integration-003000085.html",
+   "id": "sec:0001104659-26-133389:8-K",
+   "source": "SEC EDGAR",
+   "form": "8-K",
+   "title": "Hecho relevante — FORM 8-K",
+   "date": "2026-12-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465926133389/tm2630870d1_8k.htm",
    "priority": "media",
-   "ticker": "ZS",
-   "name": "ZS"
+   "ticker": "MNST",
+   "name": "MNST"
   },
   {
-   "id": "sec:0001178913-26-005415:4",
+   "id": "news:2dffba0a-528f-36f6-875c-515b9da71ace",
+   "source": "Noticias",
+   "form": "noticia",
+   "title": "Airbnb (ABNB) Rose Following Strong Q2 Results and 20%+ Cash Flow Growth",
+   "date": "2026-12-01",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/airbnb-abnb-rose-following-strong-145104406.html",
+   "priority": "media",
+   "ticker": "ABNB",
+   "name": "ABNB"
+  },
+  {
+   "id": "news:3b7db744-7a7d-4174-b589-4705c005e52a",
+   "source": "Noticias",
+   "form": "noticia",
+   "title": "Why Anthropic CEO Dario Amodei's latest blog post is pressuring software stocks",
+   "date": "2026-12-01",
+   "url": "https://finance.yahoo.com/video/why-anthropic-ceo-dario-amodeis-latest-blog-post-is-pressuring-software-stocks-150535970.html",
+   "priority": "media",
+   "ticker": "ANT",
+   "name": "ANT"
+  },
+  {
+   "id": "sec:0001778564-26-000217:4",
    "source": "SEC EDGAR",
    "form": "4",
    "title": "Operacion de un insider — Operacion de un insider",
    "date": "2026-11-30",
-   "url": "https://www.sec.gov/Archives/edgar/data/1015922/000117891326005415/xslF345X06/ownership.xml",
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000217/xslF345X06/form4-11302026_081102.xml",
    "priority": "baja",
-   "ticker": "CHKP",
-   "name": "CHKP"
+   "ticker": "CRWD",
+   "name": "CRWD"
+  },
+  {
+   "id": "sec:0001193125-26-482552:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — 4",
+   "date": "2026-11-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482552/xslF345X06/ownership.xml",
+   "priority": "baja",
+   "ticker": "GOOG",
+   "name": "GOOG"
+  },
+  {
+   "id": "sec:0001193125-26-482550:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — 4",
+   "date": "2026-11-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482550/xslF345X06/ownership.xml",
+   "priority": "baja",
+   "ticker": "GOOG",
+   "name": "GOOG"
+  },
+  {
+   "id": "sec:0001193125-26-482548:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — 4",
+   "date": "2026-11-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482548/xslF345X06/ownership.xml",
+   "priority": "baja",
+   "ticker": "GOOG",
+   "name": "GOOG"
+  },
+  {
+   "id": "sec:0001193125-26-482547:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — 4",
+   "date": "2026-11-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482547/xslF345X06/ownership.xml",
+   "priority": "baja",
+   "ticker": "GOOG",
+   "name": "GOOG"
+  },
+  {
+   "id": "sec:0001193125-26-482545:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — 4",
+   "date": "2026-11-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482545/xslF345X06/ownership.xml",
+   "priority": "baja",
+   "ticker": "GOOG",
+   "name": "GOOG"
+  },
+  {
+   "id": "sec:0001193125-26-482544:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — 4",
+   "date": "2026-11-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482544/xslF345X06/ownership.xml",
+   "priority": "baja",
+   "ticker": "GOOG",
+   "name": "GOOG"
+  },
+  {
+   "id": "sec:0001193125-26-482404:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — 4",
+   "date": "2026-11-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1985487/000119312526482404/xslF345X06/ownership.xml",
+   "priority": "baja",
+   "ticker": "KSPI",
+   "name": "KSPI"
+  },
+  {
+   "id": "sec:0000789019-26-000240:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
+   "date": "2026-12-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000240/xslF345X06/form4.xml",
+   "priority": "baja",
+   "ticker": "MSFT",
+   "name": "MSFT"
+  },
+  {
+   "id": "sec:0000789019-26-000239:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
+   "date": "2026-12-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000239/xslF345X06/form4.xml",
+   "priority": "baja",
+   "ticker": "MSFT",
+   "name": "MSFT"
+  },
+  {
+   "id": "sec:0002158002-26-000003:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — Operacion de un insider",
+   "date": "2026-12-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000215800226000003/xslF345X06/form4-12012026_091245.xml",
+   "priority": "baja",
+   "ticker": "ANT",
+   "name": "ANT"
   }
  ],
  "financial_drift": [
@@ -83,7 +193,7 @@
   },
   {
    "ticker": "ZS",
-   "ultimo_trimestre_publicado": "2026-10-31",
+   "ultimo_trimestre_publicado": "2026-07-31",
    "ultimos_resultados_en_excel": "2026-11-23",
    "revenue_ltm_mercado": 3352.5,
    "revenue_ltm_excel": 3513.7,
@@ -167,7 +277,7 @@
   },
   {
    "ticker": "CRWD",
-   "ultimo_trimestre_publicado": "2026-10-31",
+   "ultimo_trimestre_publicado": "2026-07-31",
    "ultimos_resultados_en_excel": "2026-11-23",
    "revenue_ltm_mercado": 5396.1,
    "revenue_ltm_excel": 5745.3,
@@ -223,7 +333,7 @@
   },
   {
    "ticker": "NVDA",
-   "ultimo_trimestre_publicado": "2026-10-31",
+   "ultimo_trimestre_publicado": "2026-07-31",
    "ultimos_resultados_en_excel": "2026-11-17",
    "revenue_ltm_mercado": 302969.0,
    "revenue_ltm_excel": 361808.0,
@@ -380,16 +490,9 @@
   {
    "ticker": "RAA",
    "excel": "2027-02-04",
-   "market": "2026-11-05",
+   "market": "2027-03-18",
    "estimated": true,
-   "delta_days": -91
-  },
-  {
-   "ticker": "ZS",
-   "excel": "2027-02-26",
-   "market": "2026-11-23",
-   "estimated": true,
-   "delta_days": -95
+   "delta_days": 42
   },
   {
    "ticker": "LOTB",
@@ -401,58 +504,9 @@
   {
    "ticker": "HLMA",
    "excel": "2027-03-11",
-   "market": "2026-11-19",
+   "market": "2027-06-10",
    "estimated": true,
-   "delta_days": -112
-  },
-  {
-   "ticker": "EVD",
-   "excel": "2027-03-25",
-   "market": "2026-11-12",
-   "estimated": true,
-   "delta_days": -133
-  },
-  {
-   "ticker": "MNST",
-   "excel": "2027-02-25",
-   "market": "2026-11-05",
-   "estimated": true,
-   "delta_days": -112
-  },
-  {
-   "ticker": "DNP",
-   "excel": "2027-03-26",
-   "market": "2026-11-05",
-   "estimated": true,
-   "delta_days": -141
-  },
-  {
-   "ticker": "STMN",
-   "excel": "2027-02-24",
-   "market": "2026-10-28",
-   "estimated": false,
-   "delta_days": -119
-  },
-  {
-   "ticker": "CRWD",
-   "excel": "2027-03-03",
-   "market": "2026-11-23",
-   "estimated": true,
-   "delta_days": -100
-  },
-  {
-   "ticker": "KSPI",
-   "excel": "2027-03-02",
-   "market": "2026-11-09",
-   "estimated": false,
-   "delta_days": -113
-  },
-  {
-   "ticker": "NVDA",
-   "excel": "2027-02-24",
-   "market": "2026-11-17",
-   "estimated": true,
-   "delta_days": -99
+   "delta_days": 91
   },
   {
    "ticker": "SPOT",
@@ -462,18 +516,11 @@
    "delta_days": 6
   },
   {
-   "ticker": "PRY",
-   "excel": "2027-02-26",
-   "market": "2026-10-29",
+   "ticker": "JFN",
+   "excel": "2027-03-25",
+   "market": "2027-03-30",
    "estimated": false,
-   "delta_days": -120
-  },
-  {
-   "ticker": "CPR",
-   "excel": "2027-03-03",
-   "market": "2026-10-28",
-   "estimated": true,
-   "delta_days": -126
+   "delta_days": 5
   },
   {
    "ticker": "CHKP",
@@ -483,32 +530,11 @@
    "delta_days": 15
   },
   {
-   "ticker": "VID",
-   "excel": "2027-02-24",
-   "market": "2026-10-28",
-   "estimated": true,
-   "delta_days": -119
-  },
-  {
    "ticker": "FERG",
    "excel": "2027-02-16",
-   "market": "2026-11-09",
+   "market": "2027-03-01",
    "estimated": true,
-   "delta_days": -99
-  },
-  {
-   "ticker": "TREX",
-   "excel": "2027-02-24",
-   "market": "2026-11-04",
-   "estimated": true,
-   "delta_days": -112
-  },
-  {
-   "ticker": "CELH",
-   "excel": "2027-02-25",
-   "market": "2026-11-05",
-   "estimated": true,
-   "delta_days": -112
+   "delta_days": 13
   },
   {
    "ticker": "IPCO",
@@ -518,32 +544,25 @@
    "delta_days": 5
   },
   {
-   "ticker": "CSU",
-   "excel": "2027-03-05",
-   "market": "2026-11-06",
-   "estimated": true,
-   "delta_days": -119
-  },
-  {
    "ticker": "RBT",
    "excel": "2027-02-11",
-   "market": "2026-09-17",
+   "market": "2027-04-15",
    "estimated": true,
-   "delta_days": -147
-  },
-  {
-   "ticker": "USPH",
-   "excel": "2027-02-26",
-   "market": "2026-11-04",
-   "estimated": true,
-   "delta_days": -114
+   "delta_days": 63
   },
   {
    "ticker": "VYLR",
    "excel": "2027-02-04",
-   "market": "2026-11-11",
+   "market": "2027-03-03",
    "estimated": false,
-   "delta_days": -85
+   "delta_days": 27
+  },
+  {
+   "ticker": "HOME",
+   "excel": "2027-01-20",
+   "market": "2027-02-25",
+   "estimated": false,
+   "delta_days": 36
   }
  ],
  "todo_excel": [
@@ -704,14 +723,7 @@
   {
    "ticker": "RAA",
    "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2027-02-04 y el mercado dice 2026-11-05 (-91 dias de diferencia) — la del Excel era una estimacion",
-   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
-   "urls": []
-  },
-  {
-   "ticker": "ZS",
-   "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2027-02-26 y el mercado dice 2026-11-23 (-95 dias de diferencia) — la del Excel era una estimacion",
+   "motivo": "El Excel dice 2027-02-04 y el mercado dice 2027-03-18 (42 dias de diferencia) — la del Excel era una estimacion",
    "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
    "urls": []
   },
@@ -725,56 +737,7 @@
   {
    "ticker": "HLMA",
    "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2027-03-11 y el mercado dice 2026-11-19 (-112 dias de diferencia) — la del Excel era una estimacion",
-   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
-   "urls": []
-  },
-  {
-   "ticker": "EVD",
-   "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2027-03-25 y el mercado dice 2026-11-12 (-133 dias de diferencia) — la del Excel era una estimacion",
-   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
-   "urls": []
-  },
-  {
-   "ticker": "MNST",
-   "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2027-02-25 y el mercado dice 2026-11-05 (-112 dias de diferencia) — la del Excel era una estimacion",
-   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
-   "urls": []
-  },
-  {
-   "ticker": "DNP",
-   "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2027-03-26 y el mercado dice 2026-11-05 (-141 dias de diferencia) — la del Excel era una estimacion",
-   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
-   "urls": []
-  },
-  {
-   "ticker": "STMN",
-   "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2027-02-24 y el mercado dice 2026-10-28 (-119 dias de diferencia)",
-   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
-   "urls": []
-  },
-  {
-   "ticker": "CRWD",
-   "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2027-03-03 y el mercado dice 2026-11-23 (-100 dias de diferencia) — la del Excel era una estimacion",
-   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
-   "urls": []
-  },
-  {
-   "ticker": "KSPI",
-   "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2027-03-02 y el mercado dice 2026-11-09 (-113 dias de diferencia)",
-   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
-   "urls": []
-  },
-  {
-   "ticker": "NVDA",
-   "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2027-02-24 y el mercado dice 2026-11-17 (-99 dias de diferencia) — la del Excel era una estimacion",
+   "motivo": "El Excel dice 2027-03-11 y el mercado dice 2027-06-10 (91 dias de diferencia) — la del Excel era una estimacion",
    "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
    "urls": []
   },
@@ -786,16 +749,9 @@
    "urls": []
   },
   {
-   "ticker": "PRY",
+   "ticker": "JFN",
    "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2027-02-26 y el mercado dice 2026-10-29 (-120 dias de diferencia)",
-   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
-   "urls": []
-  },
-  {
-   "ticker": "CPR",
-   "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2027-03-03 y el mercado dice 2026-10-28 (-126 dias de diferencia) — la del Excel era una estimacion",
+   "motivo": "El Excel dice 2027-03-25 y el mercado dice 2027-03-30 (5 dias de diferencia)",
    "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
    "urls": []
   },
@@ -807,30 +763,9 @@
    "urls": []
   },
   {
-   "ticker": "VID",
-   "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2027-02-24 y el mercado dice 2026-10-28 (-119 dias de diferencia) — la del Excel era una estimacion",
-   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
-   "urls": []
-  },
-  {
    "ticker": "FERG",
    "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2027-02-16 y el mercado dice 2026-11-09 (-99 dias de diferencia) — la del Excel era una estimacion",
-   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
-   "urls": []
-  },
-  {
-   "ticker": "TREX",
-   "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2027-02-24 y el mercado dice 2026-11-04 (-112 dias de diferencia) — la del Excel era una estimacion",
-   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
-   "urls": []
-  },
-  {
-   "ticker": "CELH",
-   "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2027-02-25 y el mercado dice 2026-11-05 (-112 dias de diferencia) — la del Excel era una estimacion",
+   "motivo": "El Excel dice 2027-02-16 y el mercado dice 2027-03-01 (13 dias de diferencia) — la del Excel era una estimacion",
    "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
    "urls": []
   },
@@ -842,30 +777,23 @@
    "urls": []
   },
   {
-   "ticker": "CSU",
-   "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2027-03-05 y el mercado dice 2026-11-06 (-119 dias de diferencia) — la del Excel era una estimacion",
-   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
-   "urls": []
-  },
-  {
    "ticker": "RBT",
    "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2027-02-11 y el mercado dice 2026-09-17 (-147 dias de diferencia) — la del Excel era una estimacion",
-   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
-   "urls": []
-  },
-  {
-   "ticker": "USPH",
-   "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2027-02-26 y el mercado dice 2026-11-04 (-114 dias de diferencia) — la del Excel era una estimacion",
+   "motivo": "El Excel dice 2027-02-11 y el mercado dice 2027-04-15 (63 dias de diferencia) — la del Excel era una estimacion",
    "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
    "urls": []
   },
   {
    "ticker": "VYLR",
    "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2027-02-04 y el mercado dice 2026-11-11 (-85 dias de diferencia)",
+   "motivo": "El Excel dice 2027-02-04 y el mercado dice 2027-03-03 (27 dias de diferencia)",
+   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
+   "urls": []
+  },
+  {
+   "ticker": "HOME",
+   "accion": "Corregir la fecha de proximos resultados",
+   "motivo": "El Excel dice 2027-01-20 y el mercado dice 2027-02-25 (36 dias de diferencia)",
    "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
    "urls": []
   }
