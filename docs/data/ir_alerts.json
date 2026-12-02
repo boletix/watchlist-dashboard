@@ -1,49 +1,15 @@
 {
  "meta": {
-  "generated_at": "2026-12-02T20:09:09+00:00",
+  "generated_at": "2026-12-02T20:14:39+00:00",
   "n_tickers": 75,
   "days_back": 10,
-  "n_documents": 3,
+  "n_documents": 0,
   "n_calendar_drift": 12,
   "n_financial_drift": 23,
   "n_errors": 0,
   "seeded": false
  },
- "documents": [
-  {
-   "id": "news:35d9d5e1-5b75-334e-bde1-bfef02851c31",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "CrowdStrike Q3 Earnings Call Details $43.9 Billion Zscaler Deal",
-   "date": "2026-12-02",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-q3-earnings-call-details-140000001.html",
-   "priority": "media",
-   "ticker": "ZS",
-   "name": "ZS"
-  },
-  {
-   "id": "news:bc0f9c28-06e4-353e-b003-955017c42438",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "EssilorLuxottica Acquires Storied Italian Plastics Manufacturer Mazzuchelli 1849",
-   "date": "2026-12-02",
-   "url": "https://wwd.com/business-news/mergers-acquisitions/essilorluxottica-plastics-manufacturer-mazzuchelli-1849-1239475059/",
-   "priority": "media",
-   "ticker": "EL",
-   "name": "EL"
-  },
-  {
-   "id": "sec:0001014108-26-000070:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — PRIMARY DOCUMENT",
-   "date": "2026-12-02",
-   "url": "https://www.sec.gov/Archives/edgar/data/1121788/000101410826000070/xslF345X06/primary_doc.xml",
-   "priority": "baja",
-   "ticker": "GRMN",
-   "name": "GRMN"
-  }
- ],
+ "documents": [],
  "financial_drift": [
   {
    "ticker": "BN",
@@ -61,7 +27,7 @@
   },
   {
    "ticker": "ZS",
-   "ultimo_trimestre_publicado": "2026-10-31",
+   "ultimo_trimestre_publicado": "2026-07-31",
    "ultimos_resultados_en_excel": "2026-11-23",
    "revenue_ltm_mercado": 3352.5,
    "revenue_ltm_excel": 3513.7,
@@ -159,7 +125,7 @@
   },
   {
    "ticker": "CRWD",
-   "ultimo_trimestre_publicado": "2026-10-31",
+   "ultimo_trimestre_publicado": "2026-07-31",
    "ultimos_resultados_en_excel": "2026-11-23",
    "revenue_ltm_mercado": 5396.1,
    "revenue_ltm_excel": 5745.3,
@@ -215,7 +181,7 @@
   },
   {
    "ticker": "NVDA",
-   "ultimo_trimestre_publicado": "2026-10-31",
+   "ultimo_trimestre_publicado": "2026-07-31",
    "ultimos_resultados_en_excel": "2026-11-17",
    "revenue_ltm_mercado": 302969.0,
    "revenue_ltm_excel": 361808.0,
