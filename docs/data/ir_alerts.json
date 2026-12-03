@@ -1,15 +1,291 @@
 {
  "meta": {
-  "generated_at": "2026-12-02T20:14:39+00:00",
+  "generated_at": "2026-12-03T09:18:10+00:00",
   "n_tickers": 75,
   "days_back": 10,
-  "n_documents": 0,
+  "n_documents": 25,
   "n_calendar_drift": 12,
   "n_financial_drift": 23,
   "n_errors": 0,
   "seeded": false
  },
- "documents": [],
+ "documents": [
+  {
+   "id": "sec:0001713683-26-000257:10-Q",
+   "source": "SEC EDGAR",
+   "form": "10-Q",
+   "title": "Informe trimestral — 10-Q",
+   "date": "2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000257/zs-20261031.htm",
+   "priority": "alta",
+   "ticker": "ZS",
+   "name": "ZS"
+  },
+  {
+   "id": "news:b4cb793e-e2d1-3bfd-95b2-95c2085f1b4c",
+   "source": "Noticias",
+   "form": "noticia",
+   "title": "Cloudflare (NET) Acquires Secret Management Tool For AI Coding Agents",
+   "date": "2026-12-02",
+   "url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-net-acquires-secret-management-211754204.html",
+   "priority": "media",
+   "ticker": "NET",
+   "name": "NET"
+  },
+  {
+   "id": "news:238a71cf-75ff-3071-86d1-42fc9b0c194e",
+   "source": "Noticias",
+   "form": "noticia",
+   "title": "CELH Stock Retreats As CFO Says Core Brand Won’t Outgrow Category In 2027: ‘Let’s Start To See Growth…’",
+   "date": "2026-12-02",
+   "url": "https://stocktwits.com/news-articles/markets/equity/celh-stock-retreats-as-cfo-says-core-brand-won-t-outgrow-category-in-2027-let-s-start-to-see-growth/cN5TvnpR9qR",
+   "priority": "media",
+   "ticker": "CELH",
+   "name": "CELH"
+  },
+  {
+   "id": "news:19211c4c-18fc-3531-93a5-39af98dd9630",
+   "source": "Noticias",
+   "form": "noticia",
+   "title": "The Descartes Systems Group Inc (DSGX) (Q3 2027) Earnings Call Highlights: Record Revenue of ...",
+   "date": "2026-12-03",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/descartes-systems-group-inc-dsgx-002030920.html",
+   "priority": "media",
+   "ticker": "DSGX",
+   "name": "DSGX"
+  },
+  {
+   "id": "news:0f64c440-5b45-3076-a99e-fb6bac1b40ae",
+   "source": "Noticias",
+   "form": "noticia",
+   "title": "Alphabet (GOOGL) Stock Looks Reasonable Given Its Cash Flow Outlook",
+   "date": "2026-12-03",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-stock-looks-reasonable-043158678.html",
+   "priority": "media",
+   "ticker": "GOOG",
+   "name": "GOOG"
+  },
+  {
+   "id": "news:badd69ad-ff82-3b83-94ae-9f7441ea350c",
+   "source": "Noticias",
+   "form": "noticia",
+   "title": "Tech Majors Commit To New Encryption Standard After Govt Push — Musk Calls It ‘Very Important’, Cloudflare CEO Says ‘Do Not Ignore’",
+   "date": "2026-12-03",
+   "url": "https://stocktwits.com/news-articles/markets/equity/tech-majors-commit-to-new-encryption-standard-after-govt-push-musk-calls-it-very-important-cloudflare-ceo-says-do-not-ignore/cN55j5PR9q8",
+   "priority": "media",
+   "ticker": "ANT",
+   "name": "ANT"
+  },
+  {
+   "id": "sec:0000950103-26-018755:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326018755/xslF345X06/ownership.xml",
+   "priority": "baja",
+   "ticker": "META",
+   "name": "META"
+  },
+  {
+   "id": "sec:0001140361-26-046623:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000114036126046623/xslF345X06/form4.xml",
+   "priority": "baja",
+   "ticker": "KKR",
+   "name": "KKR"
+  },
+  {
+   "id": "sec:0001201326-26-000031:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — Operacion de un insider",
+   "date": "2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000120132626000031/xslF345X06/form4-12022026_081204.xml",
+   "priority": "baja",
+   "ticker": "CRWD",
+   "name": "CRWD"
+  },
+  {
+   "id": "sec:0001778564-26-000219:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — Operacion de un insider",
+   "date": "2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000219/xslF345X06/form4-12022026_081201.xml",
+   "priority": "baja",
+   "ticker": "CRWD",
+   "name": "CRWD"
+  },
+  {
+   "id": "sec:0001193125-26-485643:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — 4",
+   "date": "2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526485643/xslF345X06/ownership.xml",
+   "priority": "baja",
+   "ticker": "GOOG",
+   "name": "GOOG"
+  },
+  {
+   "id": "sec:0001193125-26-485640:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — 4",
+   "date": "2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526485640/xslF345X06/ownership.xml",
+   "priority": "baja",
+   "ticker": "GOOG",
+   "name": "GOOG"
+  },
+  {
+   "id": "sec:0001065280-26-000340:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000340/xslF345X06/wk-form4_1796247321.xml",
+   "priority": "baja",
+   "ticker": "NFLX",
+   "name": "NFLX"
+  },
+  {
+   "id": "sec:0001065280-26-000338:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000338/xslF345X06/wk-form4_1796247290.xml",
+   "priority": "baja",
+   "ticker": "NFLX",
+   "name": "NFLX"
+  },
+  {
+   "id": "sec:0001065280-26-000336:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000336/xslF345X06/wk-form4_1796247253.xml",
+   "priority": "baja",
+   "ticker": "NFLX",
+   "name": "NFLX"
+  },
+  {
+   "id": "sec:0001065280-26-000334:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000334/xslF345X06/wk-form4_1796247222.xml",
+   "priority": "baja",
+   "ticker": "NFLX",
+   "name": "NFLX"
+  },
+  {
+   "id": "sec:0001065280-26-000332:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000332/xslF345X06/wk-form4_1796247183.xml",
+   "priority": "baja",
+   "ticker": "NFLX",
+   "name": "NFLX"
+  },
+  {
+   "id": "sec:0001065280-26-000330:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000330/xslF345X06/wk-form4_1796247137.xml",
+   "priority": "baja",
+   "ticker": "NFLX",
+   "name": "NFLX"
+  },
+  {
+   "id": "sec:0001065280-26-000328:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000328/xslF345X06/wk-form4_1796247096.xml",
+   "priority": "baja",
+   "ticker": "NFLX",
+   "name": "NFLX"
+  },
+  {
+   "id": "sec:0001065280-26-000326:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000326/xslF345X06/wk-form4_1796247021.xml",
+   "priority": "baja",
+   "ticker": "NFLX",
+   "name": "NFLX"
+  },
+  {
+   "id": "sec:0001065280-26-000324:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000324/xslF345X06/wk-form4_1796246975.xml",
+   "priority": "baja",
+   "ticker": "NFLX",
+   "name": "NFLX"
+  },
+  {
+   "id": "sec:0001104659-26-133806:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — OWNERSHIP DOCUMENT",
+   "date": "2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000110465926133806/xslF345X06/tm2631102-1_4seq1.xml",
+   "priority": "baja",
+   "ticker": "NFLX",
+   "name": "NFLX"
+  },
+  {
+   "id": "sec:0001628280-26-076758:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341766/000162828026076758/xslF345X06/wk-form4_1796246278.xml",
+   "priority": "baja",
+   "ticker": "CELH",
+   "name": "CELH"
+  },
+  {
+   "id": "sec:0001628280-26-076756:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341766/000162828026076756/xslF345X06/wk-form4_1796246241.xml",
+   "priority": "baja",
+   "ticker": "CELH",
+   "name": "CELH"
+  },
+  {
+   "id": "sec:0001628280-26-076755:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341766/000162828026076755/xslF345X06/wk-form4_1796246209.xml",
+   "priority": "baja",
+   "ticker": "CELH",
+   "name": "CELH"
+  }
+ ],
  "financial_drift": [
   {
    "ticker": "BN",
@@ -27,7 +303,7 @@
   },
   {
    "ticker": "ZS",
-   "ultimo_trimestre_publicado": "2026-07-31",
+   "ultimo_trimestre_publicado": "2026-10-31",
    "ultimos_resultados_en_excel": "2026-11-23",
    "revenue_ltm_mercado": 3352.5,
    "revenue_ltm_excel": 3513.7,
@@ -125,7 +401,7 @@
   },
   {
    "ticker": "CRWD",
-   "ultimo_trimestre_publicado": "2026-07-31",
+   "ultimo_trimestre_publicado": "2026-10-31",
    "ultimos_resultados_en_excel": "2026-11-23",
    "revenue_ltm_mercado": 5396.1,
    "revenue_ltm_excel": 5745.3,
@@ -181,7 +457,7 @@
   },
   {
    "ticker": "NVDA",
-   "ultimo_trimestre_publicado": "2026-07-31",
+   "ultimo_trimestre_publicado": "2026-10-31",
    "ultimos_resultados_en_excel": "2026-11-17",
    "revenue_ltm_mercado": 302969.0,
    "revenue_ltm_excel": 361808.0,
@@ -421,6 +697,16 @@
   }
  ],
  "todo_excel": [
+  {
+   "ticker": "ZS",
+   "accion": "Actualizar cuentas en el Excel",
+   "motivo": "1 documento(s) de prioridad alta: Informe trimestral — 10-Q",
+   "columnas": "AR-BC (cuentas LTM), BD/BF (FCF@5y), BO (fecha ultimos resultados)",
+   "ultimos_resultados_excel": "2026-11-23",
+   "urls": [
+    "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000257/zs-20261031.htm"
+   ]
+  },
   {
    "ticker": "BN",
    "accion": "DESCUADRE DE MONEDA O ESCALA (no es que este desfasado)",
