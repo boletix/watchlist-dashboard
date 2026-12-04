@@ -1,289 +1,377 @@
 {
  "meta": {
-  "generated_at": "2026-12-03T09:18:10+00:00",
+  "generated_at": "2026-12-04T16:12:56+00:00",
   "n_tickers": 75,
   "days_back": 10,
-  "n_documents": 25,
-  "n_calendar_drift": 12,
+  "n_documents": 33,
+  "n_calendar_drift": 14,
   "n_financial_drift": 23,
   "n_errors": 0,
   "seeded": false
  },
  "documents": [
   {
-   "id": "sec:0001713683-26-000257:10-Q",
+   "id": "sec:0001583708-26-000064:10-Q",
    "source": "SEC EDGAR",
    "form": "10-Q",
    "title": "Informe trimestral — 10-Q",
-   "date": "2026-12-02",
-   "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000257/zs-20261031.htm",
+   "date": "2026-12-04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000064/s-20261031.htm",
    "priority": "alta",
-   "ticker": "ZS",
-   "name": "ZS"
+   "ticker": "S",
+   "name": "S"
   },
   {
-   "id": "news:b4cb793e-e2d1-3bfd-95b2-95c2085f1b4c",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "Cloudflare (NET) Acquires Secret Management Tool For AI Coding Agents",
-   "date": "2026-12-02",
-   "url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-net-acquires-secret-management-211754204.html",
-   "priority": "media",
-   "ticker": "NET",
-   "name": "NET"
-  },
-  {
-   "id": "news:238a71cf-75ff-3071-86d1-42fc9b0c194e",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "CELH Stock Retreats As CFO Says Core Brand Won’t Outgrow Category In 2027: ‘Let’s Start To See Growth…’",
-   "date": "2026-12-02",
-   "url": "https://stocktwits.com/news-articles/markets/equity/celh-stock-retreats-as-cfo-says-core-brand-won-t-outgrow-category-in-2027-let-s-start-to-see-growth/cN5TvnpR9qR",
-   "priority": "media",
-   "ticker": "CELH",
-   "name": "CELH"
-  },
-  {
-   "id": "news:19211c4c-18fc-3531-93a5-39af98dd9630",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "The Descartes Systems Group Inc (DSGX) (Q3 2027) Earnings Call Highlights: Record Revenue of ...",
+   "id": "sec:0001393052-26-000046:8-K",
+   "source": "SEC EDGAR",
+   "form": "8-K",
+   "title": "Hecho relevante — 8-K",
    "date": "2026-12-03",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/descartes-systems-group-inc-dsgx-002030920.html",
+   "url": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000046/veev-20261203.htm",
+   "priority": "media",
+   "ticker": "VEEV",
+   "name": "VEEV"
+  },
+  {
+   "id": "news:012c3aff-e778-3777-ac7b-e1d42a97a465",
+   "source": "Noticias",
+   "form": "noticia",
+   "title": "Veeva Systems stock falls despite earnings beat and upbeat guidance",
+   "date": "2026-12-03",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/veeva-systems-stock-falls-despite-215004173.html",
+   "priority": "media",
+   "ticker": "VEEV",
+   "name": "VEEV"
+  },
+  {
+   "id": "news:328abe4c-15a4-30da-b91b-b0cde8ffca0a",
+   "source": "Noticias",
+   "form": "noticia",
+   "title": "Descartes (DSGX) Q3 2027 Earnings Call Transcript",
+   "date": "2026-12-03",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/12/03/descartes-dsgx-q3-2027-earnings-call-transcript/",
    "priority": "media",
    "ticker": "DSGX",
    "name": "DSGX"
   },
   {
-   "id": "news:0f64c440-5b45-3076-a99e-fb6bac1b40ae",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "Alphabet (GOOGL) Stock Looks Reasonable Given Its Cash Flow Outlook",
+   "id": "sec:0001583708-26-000062:8-K",
+   "source": "SEC EDGAR",
+   "form": "8-K",
+   "title": "Hecho relevante — 8-K",
    "date": "2026-12-03",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-stock-looks-reasonable-043158678.html",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000062/s-20261203.htm",
    "priority": "media",
-   "ticker": "GOOG",
-   "name": "GOOG"
+   "ticker": "S",
+   "name": "S"
   },
   {
-   "id": "news:badd69ad-ff82-3b83-94ae-9f7441ea350c",
+   "id": "news:6d262c4d-c324-3bce-a24d-af2eb53c32ea",
    "source": "Noticias",
    "form": "noticia",
-   "title": "Tech Majors Commit To New Encryption Standard After Govt Push — Musk Calls It ‘Very Important’, Cloudflare CEO Says ‘Do Not Ignore’",
-   "date": "2026-12-03",
-   "url": "https://stocktwits.com/news-articles/markets/equity/tech-majors-commit-to-new-encryption-standard-after-govt-push-musk-calls-it-very-important-cloudflare-ceo-says-do-not-ignore/cN55j5PR9q8",
+   "title": "Veeva (VEEV) Q3 2027 Earnings Call Transcript",
+   "date": "2026-12-04",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/12/04/veeva-veev-q3-2027-earnings-call-transcript/",
    "priority": "media",
-   "ticker": "ANT",
-   "name": "ANT"
+   "ticker": "VEEV",
+   "name": "VEEV"
   },
   {
-   "id": "sec:0000950103-26-018755:4",
+   "id": "news:b65d1e08-702c-329c-b3fc-fb5a6aa4a6b8",
+   "source": "Noticias",
+   "form": "noticia",
+   "title": "Why Veeva Could Make Sense Inside ETFs After Fresh Results",
+   "date": "2026-12-04",
+   "url": "https://finance.yahoo.com/healthcare/articles/why-veeva-could-sense-inside-151411592.html",
+   "priority": "media",
+   "ticker": "VEEV",
+   "name": "VEEV"
+  },
+  {
+   "id": "news:c653aa5b-9869-37a9-ba94-3da883fc64ee",
+   "source": "Noticias",
+   "form": "noticia",
+   "title": "Veeva Q3 Earnings Call Details Higher Outlook and Falcon Rollout",
+   "date": "2026-12-04",
+   "url": "https://finance.yahoo.com/healthcare/articles/veeva-q3-earnings-call-details-140000142.html",
+   "priority": "media",
+   "ticker": "VEEV",
+   "name": "VEEV"
+  },
+  {
+   "id": "news:bd6c6bbb-2b2c-3020-a6dc-5ca7ed9b0ca1",
+   "source": "Noticias",
+   "form": "noticia",
+   "title": "Veeva Systems Q3 Earnings Call Highlights",
+   "date": "2026-12-04",
+   "url": "https://www.marketbeat.com/instant-alerts/transcript-veeva-systems-q3-earnings-call-highlights-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance",
+   "priority": "media",
+   "ticker": "VEEV",
+   "name": "VEEV"
+  },
+  {
+   "id": "news:04962cba-4d53-3bc2-9d5d-ef8f9c297a7d",
+   "source": "Noticias",
+   "form": "noticia",
+   "title": "Veeva Systems Inc (VEEV) Q3 2027 Earnings Call Highlights: Revenue Tops $953 Million as AI and ...",
+   "date": "2026-12-04",
+   "url": "https://finance.yahoo.com/technology/ai/articles/veeva-systems-inc-veev-q3-002037173.html",
+   "priority": "media",
+   "ticker": "VEEV",
+   "name": "VEEV"
+  },
+  {
+   "id": "sec:0000929638-26-004568:6-K",
+   "source": "SEC EDGAR",
+   "form": "6-K",
+   "title": "Hecho relevante (extranjero) — REPORT OF FOREIGN PRIVATE ISSUER",
+   "date": "2026-12-04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1050140/000092963826004568/form6k.htm",
+   "priority": "media",
+   "ticker": "DSGX",
+   "name": "DSGX"
+  },
+  {
+   "id": "news:4c68bef5-6d55-3af6-b455-d74b7e30f790",
+   "source": "Noticias",
+   "form": "noticia",
+   "title": "RTX AS (FRA:RTE) Q4 2026 Earnings Call Highlights: Record Quarter, Doubled EBITDA, and a ...",
+   "date": "2026-12-04",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/rtx-fra-rte-q4-2026-152029688.html",
+   "priority": "media",
+   "ticker": "COR",
+   "name": "COR"
+  },
+  {
+   "id": "news:872879d4-6718-31b6-bf2e-35425f912325",
+   "source": "Noticias",
+   "form": "noticia",
+   "title": "SentinelOne Raises Fiscal 2027 Outlook on Broad Platform Adoption, Customer Spending, Wedbush Says",
+   "date": "2026-12-04",
+   "url": "https://finance.yahoo.com/technology/articles/sentinelone-raises-fiscal-2027-outlook-154736829.html",
+   "priority": "media",
+   "ticker": "S",
+   "name": "S"
+  },
+  {
+   "id": "news:42ef6841-983d-3007-b105-45e9cdd59797",
+   "source": "Noticias",
+   "form": "noticia",
+   "title": "SentinelOne (S) Q3 2027 Earnings Call Transcript",
+   "date": "2026-12-04",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/12/04/sentinelone-s-q3-2027-earnings-call-transcript/",
+   "priority": "media",
+   "ticker": "S",
+   "name": "S"
+  },
+  {
+   "id": "news:c319384b-19f0-3d87-8fc1-4b1b70eac1ce",
+   "source": "Noticias",
+   "form": "noticia",
+   "title": "SentinelOne Soars 14% on Beat-and-Raise Quarter: CEO Sees AI Agents as a “Crystallizing Moment”",
+   "date": "2026-12-04",
+   "url": "https://www.tikr.com/blog/sentinelone-soars-14-on-beat-and-raise-quarter-ceo-sees-ai-agents-as-a-crystallizing-moment?ref=yahoofinance&tlnk=yf-261204-j5mf52c6",
+   "priority": "media",
+   "ticker": "S",
+   "name": "S"
+  },
+  {
+   "id": "sec:0001628280-26-077172:4",
    "source": "SEC EDGAR",
    "form": "4",
    "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-02",
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326018755/xslF345X06/ownership.xml",
+   "date": "2026-12-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1393052/000162828026077172/xslF345X06/wk-form4_1796336619.xml",
    "priority": "baja",
-   "ticker": "META",
-   "name": "META"
+   "ticker": "VEEV",
+   "name": "VEEV"
   },
   {
-   "id": "sec:0001140361-26-046623:4",
+   "id": "sec:0001628280-26-077170:4",
    "source": "SEC EDGAR",
    "form": "4",
    "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-02",
-   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000114036126046623/xslF345X06/form4.xml",
+   "date": "2026-12-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1393052/000162828026077170/xslF345X06/wk-form4_1796336584.xml",
    "priority": "baja",
-   "ticker": "KKR",
-   "name": "KKR"
+   "ticker": "VEEV",
+   "name": "VEEV"
   },
   {
-   "id": "sec:0001201326-26-000031:4",
+   "id": "sec:0001628280-26-077166:4",
    "source": "SEC EDGAR",
    "form": "4",
-   "title": "Operacion de un insider — Operacion de un insider",
-   "date": "2026-12-02",
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000120132626000031/xslF345X06/form4-12022026_081204.xml",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1393052/000162828026077166/xslF345X06/wk-form4_1796336530.xml",
    "priority": "baja",
-   "ticker": "CRWD",
-   "name": "CRWD"
+   "ticker": "VEEV",
+   "name": "VEEV"
   },
   {
-   "id": "sec:0001778564-26-000219:4",
+   "id": "sec:0001628280-26-077161:4",
    "source": "SEC EDGAR",
    "form": "4",
-   "title": "Operacion de un insider — Operacion de un insider",
-   "date": "2026-12-02",
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000219/xslF345X06/form4-12022026_081201.xml",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1393052/000162828026077161/xslF345X06/wk-form4_1796336350.xml",
    "priority": "baja",
-   "ticker": "CRWD",
-   "name": "CRWD"
+   "ticker": "VEEV",
+   "name": "VEEV"
   },
   {
-   "id": "sec:0001193125-26-485643:4",
+   "id": "sec:0001628280-26-077159:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1393052/000162828026077159/xslF345X06/wk-form4_1796336315.xml",
+   "priority": "baja",
+   "ticker": "VEEV",
+   "name": "VEEV"
+  },
+  {
+   "id": "sec:0001628280-26-077157:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1393052/000162828026077157/xslF345X06/wk-form4_1796336276.xml",
+   "priority": "baja",
+   "ticker": "VEEV",
+   "name": "VEEV"
+  },
+  {
+   "id": "sec:0001628280-26-077155:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1393052/000162828026077155/xslF345X06/wk-form4_1796336236.xml",
+   "priority": "baja",
+   "ticker": "VEEV",
+   "name": "VEEV"
+  },
+  {
+   "id": "sec:0001628280-26-077153:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1393052/000162828026077153/xslF345X06/wk-form4_1796336192.xml",
+   "priority": "baja",
+   "ticker": "VEEV",
+   "name": "VEEV"
+  },
+  {
+   "id": "sec:0001018724-26-000060:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000060/xslF345X06/wk-form4_1796333012.xml",
+   "priority": "baja",
+   "ticker": "AMZN",
+   "name": "AMZN"
+  },
+  {
+   "id": "sec:0001193125-26-487451:4",
    "source": "SEC EDGAR",
    "form": "4",
    "title": "Operacion de un insider — 4",
-   "date": "2026-12-02",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526485643/xslF345X06/ownership.xml",
+   "date": "2026-12-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312526487451/xslF345X06/ownership.xml",
    "priority": "baja",
-   "ticker": "GOOG",
-   "name": "GOOG"
+   "ticker": "ABNB",
+   "name": "ABNB"
   },
   {
-   "id": "sec:0001193125-26-485640:4",
+   "id": "sec:0001193125-26-487523:4",
    "source": "SEC EDGAR",
    "form": "4",
    "title": "Operacion de un insider — 4",
-   "date": "2026-12-02",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526485640/xslF345X06/ownership.xml",
+   "date": "2026-12-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1985487/000119312526487523/xslF345X06/ownership.xml",
    "priority": "baja",
-   "ticker": "GOOG",
-   "name": "GOOG"
+   "ticker": "KSPI",
+   "name": "KSPI"
   },
   {
-   "id": "sec:0001065280-26-000340:4",
+   "id": "sec:0001140361-26-046830:4",
    "source": "SEC EDGAR",
    "form": "4",
    "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-02",
-   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000340/xslF345X06/wk-form4_1796247321.xml",
+   "date": "2026-12-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1639920/000114036126046830/xslF345X06/form4.xml",
    "priority": "baja",
-   "ticker": "NFLX",
-   "name": "NFLX"
+   "ticker": "SPOT",
+   "name": "SPOT"
   },
   {
-   "id": "sec:0001065280-26-000338:4",
+   "id": "sec:0001140361-26-046829:4",
    "source": "SEC EDGAR",
    "form": "4",
    "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-02",
-   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000338/xslF345X06/wk-form4_1796247290.xml",
+   "date": "2026-12-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1639920/000114036126046829/xslF345X06/form4.xml",
    "priority": "baja",
-   "ticker": "NFLX",
-   "name": "NFLX"
+   "ticker": "SPOT",
+   "name": "SPOT"
   },
   {
-   "id": "sec:0001065280-26-000336:4",
+   "id": "sec:0001140361-26-046828:4",
    "source": "SEC EDGAR",
    "form": "4",
    "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-02",
-   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000336/xslF345X06/wk-form4_1796247253.xml",
+   "date": "2026-12-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1639920/000114036126046828/xslF345X06/form4.xml",
    "priority": "baja",
-   "ticker": "NFLX",
-   "name": "NFLX"
+   "ticker": "SPOT",
+   "name": "SPOT"
   },
   {
-   "id": "sec:0001065280-26-000334:4",
+   "id": "sec:0001140361-26-046831:4",
    "source": "SEC EDGAR",
    "form": "4",
    "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-02",
-   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000334/xslF345X06/wk-form4_1796247222.xml",
+   "date": "2026-12-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1639920/000114036126046831/xslF345X06/form4.xml",
    "priority": "baja",
-   "ticker": "NFLX",
-   "name": "NFLX"
+   "ticker": "SPOT",
+   "name": "SPOT"
   },
   {
-   "id": "sec:0001065280-26-000332:4",
+   "id": "sec:0001140361-26-046826:4",
    "source": "SEC EDGAR",
    "form": "4",
    "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-02",
-   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000332/xslF345X06/wk-form4_1796247183.xml",
+   "date": "2026-12-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1639920/000114036126046826/xslF345X06/form4.xml",
    "priority": "baja",
-   "ticker": "NFLX",
-   "name": "NFLX"
+   "ticker": "SPOT",
+   "name": "SPOT"
   },
   {
-   "id": "sec:0001065280-26-000330:4",
+   "id": "sec:0001140361-26-046827:4",
    "source": "SEC EDGAR",
    "form": "4",
    "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-02",
-   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000330/xslF345X06/wk-form4_1796247137.xml",
+   "date": "2026-12-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1639920/000114036126046827/xslF345X06/form4.xml",
    "priority": "baja",
-   "ticker": "NFLX",
-   "name": "NFLX"
+   "ticker": "SPOT",
+   "name": "SPOT"
   },
   {
-   "id": "sec:0001065280-26-000328:4",
+   "id": "sec:0001225208-26-009381:4",
    "source": "SEC EDGAR",
    "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-02",
-   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000328/xslF345X06/wk-form4_1796247096.xml",
+   "title": "Operacion de un insider — Operacion de un insider",
+   "date": "2026-12-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/2128626/000122520826009381/xslF345X06/doc4.xml",
    "priority": "baja",
-   "ticker": "NFLX",
-   "name": "NFLX"
-  },
-  {
-   "id": "sec:0001065280-26-000326:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-02",
-   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000326/xslF345X06/wk-form4_1796247021.xml",
-   "priority": "baja",
-   "ticker": "NFLX",
-   "name": "NFLX"
-  },
-  {
-   "id": "sec:0001065280-26-000324:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-02",
-   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000324/xslF345X06/wk-form4_1796246975.xml",
-   "priority": "baja",
-   "ticker": "NFLX",
-   "name": "NFLX"
-  },
-  {
-   "id": "sec:0001104659-26-133806:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — OWNERSHIP DOCUMENT",
-   "date": "2026-12-02",
-   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000110465926133806/xslF345X06/tm2631102-1_4seq1.xml",
-   "priority": "baja",
-   "ticker": "NFLX",
-   "name": "NFLX"
-  },
-  {
-   "id": "sec:0001628280-26-076758:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-02",
-   "url": "https://www.sec.gov/Archives/edgar/data/1341766/000162828026076758/xslF345X06/wk-form4_1796246278.xml",
-   "priority": "baja",
-   "ticker": "CELH",
-   "name": "CELH"
-  },
-  {
-   "id": "sec:0001628280-26-076756:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-02",
-   "url": "https://www.sec.gov/Archives/edgar/data/1341766/000162828026076756/xslF345X06/wk-form4_1796246241.xml",
-   "priority": "baja",
-   "ticker": "CELH",
-   "name": "CELH"
-  },
-  {
-   "id": "sec:0001628280-26-076755:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-02",
-   "url": "https://www.sec.gov/Archives/edgar/data/1341766/000162828026076755/xslF345X06/wk-form4_1796246209.xml",
-   "priority": "baja",
-   "ticker": "CELH",
-   "name": "CELH"
+   "ticker": "VYLR",
+   "name": "VYLR"
   }
  ],
  "financial_drift": [
@@ -303,7 +391,7 @@
   },
   {
    "ticker": "ZS",
-   "ultimo_trimestre_publicado": "2026-10-31",
+   "ultimo_trimestre_publicado": "2026-07-31",
    "ultimos_resultados_en_excel": "2026-11-23",
    "revenue_ltm_mercado": 3352.5,
    "revenue_ltm_excel": 3513.7,
@@ -401,7 +489,7 @@
   },
   {
    "ticker": "CRWD",
-   "ultimo_trimestre_publicado": "2026-10-31",
+   "ultimo_trimestre_publicado": "2026-07-31",
    "ultimos_resultados_en_excel": "2026-11-23",
    "revenue_ltm_mercado": 5396.1,
    "revenue_ltm_excel": 5745.3,
@@ -457,7 +545,7 @@
   },
   {
    "ticker": "NVDA",
-   "ultimo_trimestre_publicado": "2026-10-31",
+   "ultimo_trimestre_publicado": "2026-07-31",
    "ultimos_resultados_en_excel": "2026-11-17",
    "revenue_ltm_mercado": 302969.0,
    "revenue_ltm_excel": 361808.0,
@@ -612,18 +700,25 @@
  ],
  "calendar_drift": [
   {
+   "ticker": "VEEV",
+   "excel": "2026-12-03",
+   "market": "2027-03-10",
+   "estimated": true,
+   "delta_days": 97
+  },
+  {
+   "ticker": "DSGX",
+   "excel": "2026-12-02",
+   "market": "2027-03-10",
+   "estimated": true,
+   "delta_days": 98
+  },
+  {
    "ticker": "RAA",
    "excel": "2027-02-04",
    "market": "2027-03-18",
    "estimated": true,
    "delta_days": 42
-  },
-  {
-   "ticker": "ITX",
-   "excel": "2027-03-10",
-   "market": "2026-12-02",
-   "estimated": true,
-   "delta_days": -98
   },
   {
    "ticker": "LOTB",
@@ -668,6 +763,13 @@
    "delta_days": 13
   },
   {
+   "ticker": "S",
+   "excel": "2026-12-03",
+   "market": "2027-03-11",
+   "estimated": true,
+   "delta_days": 98
+  },
+  {
    "ticker": "IPCO",
    "excel": "2027-02-04",
    "market": "2027-02-09",
@@ -698,13 +800,13 @@
  ],
  "todo_excel": [
   {
-   "ticker": "ZS",
+   "ticker": "S",
    "accion": "Actualizar cuentas en el Excel",
    "motivo": "1 documento(s) de prioridad alta: Informe trimestral — 10-Q",
    "columnas": "AR-BC (cuentas LTM), BD/BF (FCF@5y), BO (fecha ultimos resultados)",
-   "ultimos_resultados_excel": "2026-11-23",
+   "ultimos_resultados_excel": "2026-08-27",
    "urls": [
-    "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000257/zs-20261031.htm"
+    "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000064/s-20261031.htm"
    ]
   },
   {
@@ -869,16 +971,23 @@
    "urls": []
   },
   {
-   "ticker": "RAA",
+   "ticker": "VEEV",
    "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2027-02-04 y el mercado dice 2027-03-18 (42 dias de diferencia) — la del Excel era una estimacion",
+   "motivo": "El Excel dice 2026-12-03 y el mercado dice 2027-03-10 (97 dias de diferencia) — la del Excel era una estimacion",
    "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
    "urls": []
   },
   {
-   "ticker": "ITX",
+   "ticker": "DSGX",
    "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2027-03-10 y el mercado dice 2026-12-02 (-98 dias de diferencia) — la del Excel era una estimacion",
+   "motivo": "El Excel dice 2026-12-02 y el mercado dice 2027-03-10 (98 dias de diferencia) — la del Excel era una estimacion",
+   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
+   "urls": []
+  },
+  {
+   "ticker": "RAA",
+   "accion": "Corregir la fecha de proximos resultados",
+   "motivo": "El Excel dice 2027-02-04 y el mercado dice 2027-03-18 (42 dias de diferencia) — la del Excel era una estimacion",
    "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
    "urls": []
   },
@@ -921,6 +1030,13 @@
    "ticker": "FERG",
    "accion": "Corregir la fecha de proximos resultados",
    "motivo": "El Excel dice 2027-02-16 y el mercado dice 2027-03-01 (13 dias de diferencia) — la del Excel era una estimacion",
+   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
+   "urls": []
+  },
+  {
+   "ticker": "S",
+   "accion": "Corregir la fecha de proximos resultados",
+   "motivo": "El Excel dice 2026-12-03 y el mercado dice 2027-03-11 (98 dias de diferencia) — la del Excel era una estimacion",
    "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
    "urls": []
   },
