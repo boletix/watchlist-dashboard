@@ -1,26 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T16:11:55+00:00",
-    "n_alerts": 1,
+    "generated_at": "2026-12-07T20:58:07+00:00",
+    "n_alerts": 0,
     "by_severity": {
-      "high": 1,
+      "high": 0,
       "medium": 0,
       "low": 0
     }
   },
-  "alerts": [
-    {
-      "type": "asymmetry_improved",
-      "severity": "high",
-      "ticker": "ADYEN",
-      "name": "ADYEN",
-      "category": "Fintech",
-      "message": "ADYEN now has favorable IRR asymmetry (best 20.7%, worst -4.6%)",
-      "metrics": {
-        "irr_best": 0.2069219997938676,
-        "irr_worst": -0.045668221569716505,
-        "irr_asymmetry_ratio": 5.051804427271682
-      }
-    }
-  ]
+  "alerts": []
 }
