@@ -1,201 +1,223 @@
 {
  "meta": {
-  "generated_at": "2026-12-07T20:59:16+00:00",
+  "generated_at": "2026-12-08T19:44:18+00:00",
   "n_tickers": 75,
   "days_back": 10,
-  "n_documents": 17,
+  "n_documents": 19,
   "n_calendar_drift": 14,
-  "n_financial_drift": 23,
+  "n_financial_drift": 24,
   "n_errors": 0,
   "seeded": false
  },
  "documents": [
   {
-   "id": "sec:0001393052-26-000050:10-Q",
-   "source": "SEC EDGAR",
-   "form": "10-Q",
-   "title": "Informe trimestral — 10-Q",
-   "date": "2026-12-04",
-   "url": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000050/veev-20261031.htm",
-   "priority": "alta",
-   "ticker": "VEEV",
-   "name": "VEEV"
-  },
-  {
-   "id": "sec:0001104659-26-133437:6-K",
-   "source": "SEC EDGAR",
-   "form": "6-K",
-   "title": "Hecho relevante (extranjero) — FORM 6-K",
-   "date": "2026-12-01",
-   "url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926133437/tm2630629d4_6k.htm",
-   "priority": "media",
-   "ticker": "BN",
-   "name": "BN"
-  },
-  {
-   "id": "sec:0001104659-26-134084:6-K",
-   "source": "SEC EDGAR",
-   "form": "6-K",
-   "title": "Hecho relevante (extranjero) — FORM 6-K",
-   "date": "2026-12-03",
-   "url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926134084/tm2630629d2_6k.htm",
-   "priority": "media",
-   "ticker": "BN",
-   "name": "BN"
-  },
-  {
-   "id": "news:c41dbd5b-6529-31cf-a26e-bd8fd737562d",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "Veeva Systems Inc. Q3 2027 Earnings Call Summary",
-   "date": "2026-12-04",
-   "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-veeva-systems-inc-q3-2027-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
-   "priority": "media",
-   "ticker": "VEEV",
-   "name": "VEEV"
-  },
-  {
-   "id": "sec:0001104659-26-134848:8-K",
-   "source": "SEC EDGAR",
-   "form": "8-K",
-   "title": "Hecho relevante — FORM 8-K",
-   "date": "2026-12-04",
-   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
-   "priority": "media",
-   "ticker": "AMZN",
-   "name": "AMZN"
-  },
-  {
-   "id": "news:9d08a6d6-a2be-3d1b-afc8-d74643ee165e",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "Does Flat Dividend Change The Bull Case For Nike (NKE)?",
-   "date": "2026-12-06",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/does-flat-dividend-change-bull-031303686.html",
-   "priority": "media",
-   "ticker": "NKE",
-   "name": "NKE"
-  },
-  {
-   "id": "sec:0001171843-26-007926:6-K",
+   "id": "sec:0001104659-26-135293:6-K",
    "source": "SEC EDGAR",
    "form": "6-K",
    "title": "Hecho relevante (extranjero) — FORM 6-K",
    "date": "2026-12-07",
-   "url": "https://www.sec.gov/Archives/edgar/data/2161815/000117184326007926/f6k_120726.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926135293/tm2630629d7_6k.htm",
    "priority": "media",
    "ticker": "BN",
    "name": "BN"
   },
   {
-   "id": "news:238ff11b-1351-3599-819c-33a4eee7e009",
+   "id": "news:cf98b531-99e4-3ff2-b5fa-1e24606f7ae9",
    "source": "Noticias",
    "form": "noticia",
-   "title": "Anthropic CEO Dario Amodei Warned Against an AI Pause Without China. The Stock Is Down 8% After a 27% Run Over the Past Week",
-   "date": "2026-12-07",
-   "url": "https://247wallst.com/investing/2026/12/07/anthropic-ceo-dario-amodei-warned-against-an-ai-pause-without-china-the-stock-is-down-8-after-a-27-run-over-the-past-week/",
+   "title": "Berkshire Hathaway Sold Its Costco Stake in 2020. Charlie Munger Kept His Own Shares and Said, ‘I’m Never Going to Sell a Share.’ Costco Just Paid Holders a $30 Special Dividend, T",
+   "date": "2026-12-08",
+   "url": "https://247wallst.com/investing/2026/12/07/berkshire-hathaway-sold-its-costco-stake-in-2020-charlie-munger-kept-his-own-shares-and-said-im-never-going-to-sell-a-share-costco-just-paid-holders-a-30-special-dividend-twice-the-size-of/",
    "priority": "media",
-   "ticker": "ANT",
-   "name": "ANT"
+   "ticker": "COST",
+   "name": "COST"
   },
   {
-   "id": "sec:0001214659-26-015112:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — PRIMARY DOCUMENT",
-   "date": "2026-12-04",
-   "url": "https://www.sec.gov/Archives/edgar/data/814547/000121465926015112/xslF345X06/marketforms-74483.xml",
-   "priority": "baja",
-   "ticker": "FICO",
-   "name": "FICO"
+   "id": "news:bc6dd684-e1cb-39a3-855d-9967f1105fb8",
+   "source": "Noticias",
+   "form": "noticia",
+   "title": "Spotify Technology (SPOT) Following Strong Q3 Results Is The Stock Fully Valued",
+   "date": "2026-12-08",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/spotify-technology-spot-following-strong-032037784.html",
+   "priority": "media",
+   "ticker": "SPOT",
+   "name": "SPOT"
   },
   {
-   "id": "sec:0001140361-26-047069:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-04",
-   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000114036126047069/xslF345X06/form4.xml",
-   "priority": "baja",
-   "ticker": "KKR",
-   "name": "KKR"
-  },
-  {
-   "id": "sec:0001366574-26-000030:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-04",
-   "url": "https://www.sec.gov/Archives/edgar/data/1477333/000136657426000030/xslF345X06/wk-form4_1796420309.xml",
-   "priority": "baja",
-   "ticker": "NET",
-   "name": "NET"
-  },
-  {
-   "id": "sec:0001778564-26-000223:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — Operacion de un insider",
-   "date": "2026-12-04",
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000223/xslF345X06/form4-12042026_081204.xml",
-   "priority": "baja",
-   "ticker": "CRWD",
-   "name": "CRWD"
-  },
-  {
-   "id": "sec:0001778564-26-000222:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — Operacion de un insider",
-   "date": "2026-12-04",
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000222/xslF345X06/form4-12042026_081201.xml",
-   "priority": "baja",
-   "ticker": "CRWD",
-   "name": "CRWD"
-  },
-  {
-   "id": "sec:0001193125-26-488725:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — 4",
-   "date": "2026-12-04",
-   "url": "https://www.sec.gov/Archives/edgar/data/1121788/000119312526488725/xslF345X06/ownership.xml",
-   "priority": "baja",
-   "ticker": "GRMN",
-   "name": "GRMN"
-  },
-  {
-   "id": "sec:0001197647-26-000015:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-04",
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764726000015/xslF345X06/wk-form4_1796419973.xml",
-   "priority": "baja",
-   "ticker": "NVDA",
-   "name": "NVDA"
-  },
-  {
-   "id": "sec:0001014108-26-000071:4",
+   "id": "sec:0000909832-26-000169:4",
    "source": "SEC EDGAR",
    "form": "4",
    "title": "Operacion de un insider — PRIMARY DOCUMENT",
    "date": "2026-12-07",
-   "url": "https://www.sec.gov/Archives/edgar/data/1121788/000101410826000071/xslF345X06/primary_doc.xml",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000169/xslF345X06/form4.xml",
    "priority": "baja",
-   "ticker": "GRMN",
-   "name": "GRMN"
+   "ticker": "COST",
+   "name": "COST"
   },
   {
-   "id": "sec:0001178913-26-005542:4",
+   "id": "sec:0000909832-26-000167:4",
    "source": "SEC EDGAR",
    "form": "4",
-   "title": "Operacion de un insider — Operacion de un insider",
+   "title": "Operacion de un insider — PRIMARY DOCUMENT",
    "date": "2026-12-07",
-   "url": "https://www.sec.gov/Archives/edgar/data/1015922/000117891326005542/xslF345X06/ownership.xml",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000167/xslF345X06/form4.xml",
    "priority": "baja",
-   "ticker": "CHKP",
-   "name": "CHKP"
+   "ticker": "COST",
+   "name": "COST"
+  },
+  {
+   "id": "sec:0000909832-26-000165:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — PRIMARY DOCUMENT",
+   "date": "2026-12-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000165/xslF345X06/form4.xml",
+   "priority": "baja",
+   "ticker": "COST",
+   "name": "COST"
+  },
+  {
+   "id": "sec:0000909832-26-000163:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — PRIMARY DOCUMENT",
+   "date": "2026-12-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000163/xslF345X06/form4.xml",
+   "priority": "baja",
+   "ticker": "COST",
+   "name": "COST"
+  },
+  {
+   "id": "sec:0000909832-26-000161:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — PRIMARY DOCUMENT",
+   "date": "2026-12-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000161/xslF345X06/form4.xml",
+   "priority": "baja",
+   "ticker": "COST",
+   "name": "COST"
+  },
+  {
+   "id": "sec:0000909832-26-000159:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — PRIMARY DOCUMENT",
+   "date": "2026-12-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000159/xslF345X06/form4.xml",
+   "priority": "baja",
+   "ticker": "COST",
+   "name": "COST"
+  },
+  {
+   "id": "sec:0000909832-26-000157:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — PRIMARY DOCUMENT",
+   "date": "2026-12-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000157/xslF345X06/form4.xml",
+   "priority": "baja",
+   "ticker": "COST",
+   "name": "COST"
+  },
+  {
+   "id": "sec:0000909832-26-000154:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — PRIMARY DOCUMENT",
+   "date": "2026-12-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000154/xslF345X06/form4.xml",
+   "priority": "baja",
+   "ticker": "COST",
+   "name": "COST"
+  },
+  {
+   "id": "sec:0000909832-26-000152:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — PRIMARY DOCUMENT",
+   "date": "2026-12-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000152/xslF345X06/form4.xml",
+   "priority": "baja",
+   "ticker": "COST",
+   "name": "COST"
+  },
+  {
+   "id": "sec:0000909832-26-000150:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — PRIMARY DOCUMENT",
+   "date": "2026-12-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000150/xslF345X06/form4.xml",
+   "priority": "baja",
+   "ticker": "COST",
+   "name": "COST"
+  },
+  {
+   "id": "sec:0000909832-26-000148:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — PRIMARY DOCUMENT",
+   "date": "2026-12-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000148/xslF345X06/form4.xml",
+   "priority": "baja",
+   "ticker": "COST",
+   "name": "COST"
+  },
+  {
+   "id": "sec:0000909832-26-000146:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — PRIMARY DOCUMENT",
+   "date": "2026-12-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000146/xslF345X06/form4.xml",
+   "priority": "baja",
+   "ticker": "COST",
+   "name": "COST"
+  },
+  {
+   "id": "sec:0000909832-26-000144:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — PRIMARY DOCUMENT",
+   "date": "2026-12-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000144/xslF345X06/form4.xml",
+   "priority": "baja",
+   "ticker": "COST",
+   "name": "COST"
+  },
+  {
+   "id": "sec:0000909832-26-000142:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — PRIMARY DOCUMENT",
+   "date": "2026-12-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000142/xslF345X06/form4.xml",
+   "priority": "baja",
+   "ticker": "COST",
+   "name": "COST"
+  },
+  {
+   "id": "sec:0000909832-26-000140:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — PRIMARY DOCUMENT",
+   "date": "2026-12-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000140/xslF345X06/form4.xml",
+   "priority": "baja",
+   "ticker": "COST",
+   "name": "COST"
+  },
+  {
+   "id": "sec:0001628280-26-077875:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1639920/000162828026077875/xslF345X06/wk-form4_1796749428.xml",
+   "priority": "baja",
+   "ticker": "SPOT",
+   "name": "SPOT"
   }
  ],
  "financial_drift": [
@@ -203,9 +225,9 @@
    "ticker": "BN",
    "ultimo_trimestre_publicado": "2026-09-30",
    "ultimos_resultados_en_excel": "2026-11-12",
-   "revenue_ltm_mercado": 78833.0,
+   "revenue_ltm_mercado": 63901.0,
    "revenue_ltm_excel": 78833.0,
-   "desvio_revenue": 0.0,
+   "desvio_revenue": -0.1894,
    "fcf_ltm_mercado": -10683.0,
    "fcf_ltm_excel": 6403.0,
    "desvio_fcf": -2.6684,
@@ -215,7 +237,7 @@
   },
   {
    "ticker": "ZS",
-   "ultimo_trimestre_publicado": "2026-10-31",
+   "ultimo_trimestre_publicado": "2026-07-31",
    "ultimos_resultados_en_excel": "2026-11-23",
    "revenue_ltm_mercado": 3352.5,
    "revenue_ltm_excel": 3513.7,
@@ -287,9 +309,9 @@
    "ticker": "META",
    "ultimo_trimestre_publicado": "2026-09-30",
    "ultimos_resultados_en_excel": "2026-10-21",
-   "revenue_ltm_mercado": 241606.0,
+   "revenue_ltm_mercado": 237817.0,
    "revenue_ltm_excel": 241605.0,
-   "desvio_revenue": 0.0,
+   "desvio_revenue": -0.0157,
    "fcf_ltm_mercado": 28649.0,
    "fcf_ltm_excel": 25126.0,
    "desvio_fcf": 0.1402,
@@ -313,7 +335,7 @@
   },
   {
    "ticker": "CRWD",
-   "ultimo_trimestre_publicado": "2026-10-31",
+   "ultimo_trimestre_publicado": "2026-07-31",
    "ultimos_resultados_en_excel": "2026-11-23",
    "revenue_ltm_mercado": 5396.1,
    "revenue_ltm_excel": 5745.3,
@@ -369,7 +391,7 @@
   },
   {
    "ticker": "NVDA",
-   "ultimo_trimestre_publicado": "2026-10-31",
+   "ultimo_trimestre_publicado": "2026-07-31",
    "ultimos_resultados_en_excel": "2026-11-17",
    "revenue_ltm_mercado": 302969.0,
    "revenue_ltm_excel": 361808.0,
@@ -455,9 +477,9 @@
    "ticker": "IPCO",
    "ultimo_trimestre_publicado": "2026-09-30",
    "ultimos_resultados_en_excel": "2026-11-03",
-   "revenue_ltm_mercado": 846.3,
+   "revenue_ltm_mercado": 887.1,
    "revenue_ltm_excel": 707.0,
-   "desvio_revenue": 0.1971,
+   "desvio_revenue": 0.2548,
    "fcf_ltm_mercado": -51.3,
    "fcf_ltm_excel": 61.2,
    "desvio_fcf": -1.8377,
@@ -475,6 +497,20 @@
    "fcf_ltm_mercado": -38.6,
    "fcf_ltm_excel": -50.3,
    "desvio_fcf": 0.2334,
+   "trimestre_nuevo": false,
+   "sospecha_unidades": false,
+   "severidad": "media"
+  },
+  {
+   "ticker": "USPH",
+   "ultimo_trimestre_publicado": "2026-09-30",
+   "ultimos_resultados_en_excel": "2026-11-05",
+   "revenue_ltm_mercado": 698.9,
+   "revenue_ltm_excel": 837.6,
+   "desvio_revenue": -0.1656,
+   "fcf_ltm_mercado": 69.1,
+   "fcf_ltm_excel": 69.1,
+   "desvio_fcf": -0.0,
    "trimestre_nuevo": false,
    "sospecha_unidades": false,
    "severidad": "media"
@@ -511,9 +547,9 @@
    "ticker": "LUN",
    "ultimo_trimestre_publicado": "2026-09-30",
    "ultimos_resultados_en_excel": "2026-11-04",
-   "revenue_ltm_mercado": 4625.8,
+   "revenue_ltm_mercado": 4387.5,
    "revenue_ltm_excel": 4782.2,
-   "desvio_revenue": -0.0327,
+   "desvio_revenue": -0.0825,
    "fcf_ltm_mercado": 1255.0,
    "fcf_ltm_excel": 1222.3,
    "desvio_fcf": 0.0268,
@@ -624,19 +660,9 @@
  ],
  "todo_excel": [
   {
-   "ticker": "VEEV",
-   "accion": "Actualizar cuentas en el Excel",
-   "motivo": "1 documento(s) de prioridad alta: Informe trimestral — 10-Q",
-   "columnas": "AR-BC (cuentas LTM), BD/BF (FCF@5y), BO (fecha ultimos resultados)",
-   "ultimos_resultados_excel": "2026-08-26",
-   "urls": [
-    "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000050/veev-20261031.htm"
-   ]
-  },
-  {
    "ticker": "BN",
    "accion": "DESCUADRE DE MONEDA O ESCALA (no es que este desfasado)",
-   "motivo": "El LTM del mercado y el del Excel difieren en mas de un 200%: ingresos 78833.0 vs 78833.0, FCF 6403.0 vs -10683.0. Revisar en que moneda reporta y el factor de Framework Notes.",
+   "motivo": "El LTM del mercado y el del Excel difieren en mas de un 200%: ingresos 78833.0 vs 63901.0, FCF 6403.0 vs -10683.0. Revisar en que moneda reporta y el factor de Framework Notes.",
    "columnas": "AR-BC y Framework Notes (factor de conversion)",
    "urls": []
   },
@@ -678,7 +704,7 @@
   {
    "ticker": "META",
    "accion": "CUENTAS DESFASADAS en el Excel",
-   "motivo": "ingresos LTM: Excel 241605.0 vs mercado 241606.0 (+0.0%); FCF LTM: Excel 25126.0 vs mercado 28649.0 (+14.0%)",
+   "motivo": "ingresos LTM: Excel 241605.0 vs mercado 237817.0 (-1.6%); FCF LTM: Excel 25126.0 vs mercado 28649.0 (+14.0%)",
    "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
    "urls": []
   },
@@ -762,7 +788,7 @@
   {
    "ticker": "IPCO",
    "accion": "CUENTAS DESFASADAS en el Excel",
-   "motivo": "ingresos LTM: Excel 707.0 vs mercado 846.3 (+19.7%); FCF LTM: Excel 61.2 vs mercado -51.3 (-183.8%)",
+   "motivo": "ingresos LTM: Excel 707.0 vs mercado 887.1 (+25.5%); FCF LTM: Excel 61.2 vs mercado -51.3 (-183.8%)",
    "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
    "urls": []
   },
@@ -770,6 +796,13 @@
    "ticker": "OTLY",
    "accion": "CUENTAS DESFASADAS en el Excel",
    "motivo": "ingresos LTM: Excel 945.3 vs mercado 945.3 (-0.0%); FCF LTM: Excel -50.3 vs mercado -38.6 (+23.3%)",
+   "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
+   "urls": []
+  },
+  {
+   "ticker": "USPH",
+   "accion": "CUENTAS DESFASADAS en el Excel",
+   "motivo": "ingresos LTM: Excel 837.6 vs mercado 698.9 (-16.6%); FCF LTM: Excel 69.1 vs mercado 69.1 (-0.0%)",
    "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
    "urls": []
   },
@@ -790,7 +823,7 @@
   {
    "ticker": "LUN",
    "accion": "CUENTAS DESFASADAS en el Excel",
-   "motivo": "ingresos LTM: Excel 4782.2 vs mercado 4625.8 (-3.3%); FCF LTM: Excel 1222.3 vs mercado 1255.0 (+2.7%)",
+   "motivo": "ingresos LTM: Excel 4782.2 vs mercado 4387.5 (-8.2%); FCF LTM: Excel 1222.3 vs mercado 1255.0 (+2.7%)",
    "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
    "urls": []
   },
