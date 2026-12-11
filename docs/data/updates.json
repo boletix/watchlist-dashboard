@@ -1,6 +1,6 @@
 {
   "meta": {
-    "n_updates": 506,
+    "n_updates": 508,
     "source_sheet": "Updates Log",
     "source_file": "watchlist_ratings.xlsx"
   },
@@ -858,6 +858,20 @@
       "fields_changed": "BN, BT",
       "source": "LLAMADA 9M26 (Roger 2-dic: \"revisa transcript y actualiza todo\")",
       "summary": "LLAMADA DE LOS 9M LEIDA (2-dic, transcripcion de Quartr en stockanalysis; fuentes/ITX_transcripcion_9M_2026_2026-12-02.txt). (1) Gastos: la direccion espera que sigan por encima de las ventas en el 4T (transporte del online y de franquicias): FY26 tendra los cuatro trimestres por encima. Para 2027 no promete corregirlo; solo 'marco de margenes operativos ampliamente estables'. Lo presenta como decision de priorizar la disponibilidad de producto. (2) Margen bruto del 4T: transporte (con retraso) y dolar de ligero viento a favor a ligero viento en contra; guia +-50 pb reiterada. (3) Existencias +13%: 'desfase temporal de compras', 'foto de un dia'; no confirma mercancia en transito ni contesta si hubo mas promociones en el Black Friday. (4) Precios estables, con ajustes puntuales por competencia. (5) Capex 2026 sin cambio; el extraordinario es sobre todo el campus de Barcelona (Bershka, Oysho, Massimo Dutti, Lefties). (6) Ventas positivas en todas las cadenas y geografias. SIN CAMBIOS DE ESTIMACION. KPI nuevo (Roger 2-dic: 'todo OK'): existencias frente a ventas, +5,0 pp, umbral 3, en alerta. Caja sin el dividendo (AP 8.792) confirmada por Roger. Bolsa el 2-dic: 58,74 EUR (+1,8%)."
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-12-02",
+      "fields_changed": "AP, BN, BT",
+      "source": "DECISION DE ROGER (re:Invent, 2-dic)",
+      "summary": "Participacion en Anthropic en la caja. Caja 114.226 -> 217.672: suma la participacion en Anthropic (1.936,5 M de acciones + notas por 1.547,7 M = 3.484,1 M, 23,6% sin tope; 424B4) valorada al precio de compra DCF de la fila 78 (37,5831 $) menos un 21% de impuestos = 103.446 M$ (~9,45 $/accion). Anthropic ya cotiza: regla de caja del 7-nov (participaciones cotizadas con descuento). Precio coherente con la fila 78, no el de mercado (110,76 $). Convertible de 13.000 M$ (cierre 4-dic) pendiente del 10-K. Anexo AMZN_Anexo_reInvent_2026-12-02.md, 5a."
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-12-02",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (Caja con la participacion en Anthropic al precio de compra DCF de la fila 78 tras impuestos (decision de Roger, 2-dic, re:Invent))",
+      "summary": "Precios de compra a la TIR exigida (10,0%): MC 172,81 -> 179,13; DCF 156,32 -> 165,77; bajista 72,70 -> 82,15; alcista 260,44 -> 269,90. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
     },
     {
       "ticker": "CRWD",

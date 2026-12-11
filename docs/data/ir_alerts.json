@@ -1,223 +1,80 @@
 {
  "meta": {
-  "generated_at": "2026-12-11T00:28:45+00:00",
+  "generated_at": "2026-12-11T19:41:46+00:00",
   "n_tickers": 75,
   "days_back": 10,
-  "n_documents": 19,
-  "n_calendar_drift": 14,
+  "n_documents": 6,
+  "n_calendar_drift": 16,
   "n_financial_drift": 24,
   "n_errors": 0,
   "seeded": false
  },
  "documents": [
   {
-   "id": "sec:0000909832-26-000181:8-K",
-   "source": "SEC EDGAR",
-   "form": "8-K",
-   "title": "Hecho relevante — 8-K",
-   "date": "2026-12-10",
-   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/cost-20261210.htm",
-   "priority": "media",
-   "ticker": "COST",
-   "name": "COST"
-  },
-  {
-   "id": "news:b5d45a9f-329f-365f-b1a3-2cac0a6d25c0",
+   "id": "news:edd6bdd0-51e9-312c-a7d3-b5ea9741ed2e",
    "source": "Noticias",
    "form": "noticia",
-   "title": "Costco Wholesale Corp (COST) (Q1 2027) Earnings Call Highlights: Double-Digit Sales Growth, ...",
-   "date": "2026-12-10",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/costco-wholesale-corp-cost-q1-232038264.html",
+   "title": "Zacks Industry Outlook Highlights Trex, Corsair and Worthington",
+   "date": "2026-12-11",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-trex-050700342.html",
    "priority": "media",
-   "ticker": "COST",
-   "name": "COST"
+   "ticker": "TREX",
+   "name": "TREX"
   },
   {
-   "id": "news:f484c408-91c5-3556-acaf-f7f40157b15d",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "Costco Wholesale Corp. Q1 2027 Earnings Call: Live Updates of $COST Earnings, Stock Forecast",
-   "date": "2026-12-10",
-   "url": "https://www.thestreet.com/latest-news/costco-wholesale-corp-cost-q1-2027-earnings-call-stock-updates",
-   "priority": "media",
-   "ticker": "COST",
-   "name": "COST"
-  },
-  {
-   "id": "news:992d5dce-aa00-339a-b514-5d9761a0bec8",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "KKR outlines 2027 outlook, favoring cash flow over capital spending",
-   "date": "2026-12-10",
-   "url": "https://finance.yahoo.com/economy/policy/articles/kkr-outlines-2027-outlook-favoring-161017984.html",
-   "priority": "media",
-   "ticker": "KKR",
-   "name": "KKR"
-  },
-  {
-   "id": "sec:0001985487-26-000034:6-K",
-   "source": "SEC EDGAR",
-   "form": "6-K",
-   "title": "Hecho relevante (extranjero) — 6-K",
-   "date": "2026-12-10",
-   "url": "https://www.sec.gov/Archives/edgar/data/1985487/000198548726000034/kaspi.kz_form_6-k_dec_10.htm",
-   "priority": "media",
-   "ticker": "KSPI",
-   "name": "KSPI"
-  },
-  {
-   "id": "sec:0001046179-26-000870:6-K",
-   "source": "SEC EDGAR",
-   "form": "6-K",
-   "title": "Hecho relevante (extranjero) — 6-K",
-   "date": "2026-12-10",
-   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm",
-   "priority": "media",
-   "ticker": "TSM",
-   "name": "TSM"
-  },
-  {
-   "id": "news:b105063b-4885-31f4-9ebc-0c16fa4be8c0",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "Spotify is laying off 5% of its staff, and another 250 jobs could go in 2027 as its co-CEOs confront the industry’s ‘biggest shift since piracy’",
-   "date": "2026-12-10",
-   "url": "https://finance.yahoo.com/media-advertising/articles/spotify-laying-off-5-staff-175654024.html",
-   "priority": "media",
-   "ticker": "SPOT",
-   "name": "SPOT"
-  },
-  {
-   "id": "news:97d8ae11-93cf-370a-a444-8627a3c9e79a",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "Watches of Switzerland Group PLC (WOSGF) (H1 2027) Earnings Call Highlights: Revenue Jumps 15% ...",
-   "date": "2026-12-10",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/watches-switzerland-group-plc-wosgf-152029186.html",
-   "priority": "media",
-   "ticker": "WOSG",
-   "name": "WOSG"
-  },
-  {
-   "id": "news:efd3b8e9-ed05-3482-80fe-a5b806bf4806",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "Royal Caribbean Cruises (RCL) Raises Its Dividend And Expands, Is It Still 6% Undervalued?",
-   "date": "2026-12-10",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/royal-caribbean-cruises-rcl-raises-081613622.html",
-   "priority": "media",
-   "ticker": "RCL",
-   "name": "RCL"
-  },
-  {
-   "id": "news:ad93ddd3-fb8c-38dc-a033-755e832a1186",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "What Royal Caribbean Cruises (RCL)'s New Dividend Means For Shareholders",
-   "date": "2026-12-10",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/royal-caribbean-cruises-rcl-dividend-072047510.html",
-   "priority": "media",
-   "ticker": "RCL",
-   "name": "RCL"
-  },
-  {
-   "id": "news:cbe6baf8-a79c-4c79-92ac-e92d5478ab7c",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "Palantir CEO Alex Karp on AI's future",
-   "date": "2026-12-10",
-   "url": "https://finance.yahoo.com/video/palantir-ceo-alex-karp-on-ais-future-221045532.html",
-   "priority": "media",
-   "ticker": "ANT",
-   "name": "ANT"
-  },
-  {
-   "id": "news:2a8bc6ae-e63b-48ed-b563-e279778f122d",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "Understanding Anthropic CEO Dario Amodei's routine to managing stress",
-   "date": "2026-12-10",
-   "url": "https://finance.yahoo.com/video/understanding-anthropic-ceo-dario-amodeis-routine-to-managing-stress-152143093.html",
-   "priority": "media",
-   "ticker": "ANT",
-   "name": "ANT"
-  },
-  {
-   "id": "sec:0000950103-26-019066:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-09",
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019066/xslF345X06/ownership.xml",
-   "priority": "baja",
-   "ticker": "META",
-   "name": "META"
-  },
-  {
-   "id": "sec:0001193125-26-492433:4",
+   "id": "sec:0001193125-26-493639:4",
    "source": "SEC EDGAR",
    "form": "4",
    "title": "Operacion de un insider — 4",
-   "date": "2026-12-09",
-   "url": "https://www.sec.gov/Archives/edgar/data/1121788/000119312526492433/xslF345X06/ownership.xml",
+   "date": "2026-12-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/2161815/000119312526493639/xslF345X06/ownership.xml",
    "priority": "baja",
-   "ticker": "GRMN",
-   "name": "GRMN"
+   "ticker": "BN",
+   "name": "BN"
   },
   {
-   "id": "sec:0001243821-26-000009:4",
+   "id": "sec:0001104659-26-136349:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — OWNERSHIP DOCUMENT",
+   "date": "2026-12-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1477333/000110465926136349/xslF345X06/tm2631691-2_4seq1.xml",
+   "priority": "baja",
+   "ticker": "NET",
+   "name": "NET"
+  },
+  {
+   "id": "sec:0001104659-26-136348:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — OWNERSHIP DOCUMENT",
+   "date": "2026-12-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1477333/000110465926136348/xslF345X06/tm2631691-1_4seq1.xml",
+   "priority": "baja",
+   "ticker": "NET",
+   "name": "NET"
+  },
+  {
+   "id": "sec:0001778564-26-000227:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — Operacion de un insider",
+   "date": "2026-12-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000227/xslF345X06/form4-12102026_081201.xml",
+   "priority": "baja",
+   "ticker": "CRWD",
+   "name": "CRWD"
+  },
+  {
+   "id": "sec:0001608511-26-000026:4",
    "source": "SEC EDGAR",
    "form": "4",
    "title": "Operacion de un insider — FORM 4",
    "date": "2026-12-10",
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000124382126000009/xslF345X06/wk-form4_1796940724.xml",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583708/000160851126000026/xslF345X06/wk-form4_1796956065.xml",
    "priority": "baja",
-   "ticker": "NVDA",
-   "name": "NVDA"
-  },
-  {
-   "id": "sec:0001696841-26-000018:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-10",
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000018/xslF345X06/wk-form4_1796940679.xml",
-   "priority": "baja",
-   "ticker": "NVDA",
-   "name": "NVDA"
-  },
-  {
-   "id": "sec:0001283854-26-000012:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-10",
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000128385426000012/xslF345X06/wk-form4_1796940636.xml",
-   "priority": "baja",
-   "ticker": "NVDA",
-   "name": "NVDA"
-  },
-  {
-   "id": "sec:0002152188-26-000009:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-10",
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000215218826000009/xslF345X06/wk-form4_1796940574.xml",
-   "priority": "baja",
-   "ticker": "NVDA",
-   "name": "NVDA"
-  },
-  {
-   "id": "sec:0001588670-26-000016:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-10",
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000016/xslF345X06/wk-form4_1796940517.xml",
-   "priority": "baja",
-   "ticker": "NVDA",
-   "name": "NVDA"
+   "ticker": "S",
+   "name": "S"
   }
  ],
  "financial_drift": [
@@ -567,6 +424,13 @@
    "delta_days": 97
   },
   {
+   "ticker": "COST",
+   "excel": "2026-12-10",
+   "market": "2027-03-04",
+   "estimated": true,
+   "delta_days": 84
+  },
+  {
    "ticker": "DSGX",
    "excel": "2026-12-02",
    "market": "2027-03-10",
@@ -628,6 +492,13 @@
    "market": "2027-03-11",
    "estimated": true,
    "delta_days": 98
+  },
+  {
+   "ticker": "WOSG",
+   "excel": "2026-12-10",
+   "market": "2027-07-01",
+   "estimated": true,
+   "delta_days": 203
   },
   {
    "ticker": "IPCO",
@@ -835,6 +706,13 @@
    "urls": []
   },
   {
+   "ticker": "COST",
+   "accion": "Corregir la fecha de proximos resultados",
+   "motivo": "El Excel dice 2026-12-10 y el mercado dice 2027-03-04 (84 dias de diferencia) — la del Excel era una estimacion",
+   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
+   "urls": []
+  },
+  {
    "ticker": "DSGX",
    "accion": "Corregir la fecha de proximos resultados",
    "motivo": "El Excel dice 2026-12-02 y el mercado dice 2027-03-10 (98 dias de diferencia) — la del Excel era una estimacion",
@@ -894,6 +772,13 @@
    "ticker": "S",
    "accion": "Corregir la fecha de proximos resultados",
    "motivo": "El Excel dice 2026-12-03 y el mercado dice 2027-03-11 (98 dias de diferencia) — la del Excel era una estimacion",
+   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
+   "urls": []
+  },
+  {
+   "ticker": "WOSG",
+   "accion": "Corregir la fecha de proximos resultados",
+   "motivo": "El Excel dice 2026-12-10 y el mercado dice 2027-07-01 (203 dias de diferencia) — la del Excel era una estimacion",
    "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
    "urls": []
   },
