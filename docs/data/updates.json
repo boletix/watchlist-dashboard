@@ -1,6 +1,6 @@
 {
   "meta": {
-    "n_updates": 508,
+    "n_updates": 520,
     "source_sheet": "Updates Log",
     "source_file": "watchlist_ratings.xlsx"
   },
@@ -837,6 +837,90 @@
       "fields_changed": "T (R2 Financials); AH (R3 Financing Source)",
       "source": "Deep dive completo del 25-ago-2026",
       "summary": "Spotify. R2 Financials 13 -> 15 y R3 Financing Source 2 -> 4. Ha demostrado lo que tenia que demostrar: que el apalancamiento operativo existia. De perdidas estructurales a un resultado operativo de 2.653 M EUR (14,6% de margen), un FCF de 3.267 (18% de margen) y un ROIC del 24%, con 6.519 M EUR de CAJA NETA. Ya no depende de nadie para financiarse. LA LECCION QUE HAY QUE LLEVARSE AL RESTO DEL LIBRO: la tesis del Drive fijaba el caso alcista en 380 $ y la accion esta en 550,72 $; fallo en una unica variable, el margen, y ella misma la habia senalado como su punto debil (los margenes operativos me generan dudas, el apalancamiento operativo es poco visible). En negocios con base de costes fija grande y margen bruto creciente, el apalancamiento operativo NO es lineal: es explosivo al cruzar el umbral de rentabilidad. Mismo error que en Airbnb (11% proyectado, 20,8% real). Y es lo que puede estar pasando AHORA con SentinelOne, que acaba de cruzar a operativo no-GAAP positivo. NO se sube MOAT ni Concentration: Spotify no es dueno de lo que vende y tres discograficas pueden decidir su margen; el -2 de concentracion esta bien puesto."
+    },
+    {
+      "ticker": "VEEV",
+      "date": "2026-12-11",
+      "fields_changed": "AV, AP, AS, BS, BQ, H, BO, BP, BN, BT",
+      "source": "RESULTADOS 3T FY27 (Roger 11-dic)",
+      "summary": "10-Q 3T FY27: AV 3.458,1 -> 3.600,3; AP 7.242,9 -> 7.727,2; AS=BS 1.144,2 -> 1.185,2; BQ 494,6 -> 503,2; H 164,63 -> 168,76; BO 03/12/2026; BP 03/03/2027 (estimada). Sin cambio de estimacion."
+    },
+    {
+      "ticker": "S",
+      "date": "2026-12-11",
+      "fields_changed": "AV, AP, AQ, AS, BS, BQ, H, BO, BP, BN, BT",
+      "source": "RESULTADOS 3T FY27 + DECISION DE ROGER (11-dic)",
+      "summary": "10-Q 3T FY27: AV 1.098,7 -> 1.154,5; AP 655,3 -> 1.637,2; AQ 0 -> 1.437,5 (convertible 2031 como deuda, decision de Roger); AS=BS -291,1 -> -275,1; BQ 322,1 -> 318,1; H 402,0 -> 399,70 (sin el convertible); BO 03/12/2026; BP 11/03/2027 (estimada)."
+    },
+    {
+      "ticker": "DSGX",
+      "date": "2026-12-11",
+      "fields_changed": "AV, AS, BS, BQ, AP, AQ, H, BO, BP, BN, BT",
+      "source": "RESULTADOS 3T FY27 (Roger 11-dic)",
+      "summary": "6-K 3T FY27: AV 775,1 -> 805,7; AS=BS 271,4 -> 278,0; BQ 27,1 -> 28,9; AP 182 -> 262,6; AQ 8,1 -> 8,8; H 87,06 -> 87,035; BO 02/12/2026; BP 04/03/2027 (estimada). Sin cambio de estimacion."
+    },
+    {
+      "ticker": "COST",
+      "date": "2026-12-11",
+      "fields_changed": "BO, BP, BN, BT",
+      "source": "RESULTADOS 1T FY27 (Roger 11-dic)",
+      "summary": "8-K del 10-dic: BO 10/12/2026; BP 04/03/2027 (estimada). Caja pendiente del 10-Q (dividendo extraordinario de ~13.300)."
+    },
+    {
+      "ticker": "WOSG",
+      "date": "2026-12-11",
+      "fields_changed": "BO, BP, BN, BT",
+      "source": "RESULTADOS 1S FY27 (Roger 11-dic)",
+      "summary": "RNS del 10-dic: BO 10/12/2026; BP 15/07/2027 (estimada). LTM pendiente de fuente primaria (estados del semestral no accesibles)."
+    },
+    {
+      "ticker": "NKE",
+      "date": "2026-12-11",
+      "fields_changed": "BP, BN, BT",
+      "source": "FECHA (Roger 11-dic)",
+      "summary": "BP 18/12/2026 -> 17/12/2026 (anuncio de Nike)."
+    },
+    {
+      "ticker": "NVDA",
+      "date": "2026-12-11",
+      "fields_changed": "AK, BN, BT",
+      "source": "DECISION DE ROGER (11-dic): 10-Q con dos debilidades materiales",
+      "summary": "Riesgo terminal (AK) -5 -> -6 por las debilidades materiales, la revision de exportaciones (multas sin estimar) y las investigaciones. Pesos sin cambio. Caja del puente (29.089) rechazada."
+    },
+    {
+      "ticker": "GOOG",
+      "date": "2026-12-11",
+      "fields_changed": "AP, BN, BT",
+      "source": "DECISION DE ROGER (11-dic): caja con Anthropic",
+      "summary": "AP 265.098 -> 317.797,7: + participacion en Anthropic (1.774,96 M x 37,5831 $ x 0,79 = 52.699,7), misma regla que AMZN."
+    },
+    {
+      "ticker": "VEEV",
+      "date": "2026-12-11",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (Pasada del 11-dic (Roger: 'TODO OK' y 'avanza con todo'): LTM, caja, deuda y acciones nuevas; GOOG con la caja de Anthropic)",
+      "summary": "Precios de compra a la TIR exigida (10,5%): MC 166,00 -> 163,79; DCF 165,73 -> 163,82; bajista 109,17 -> 109,26; alcista 241,62 -> 236,99. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "S",
+      "date": "2026-12-11",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (Pasada del 11-dic (Roger: 'TODO OK' y 'avanza con todo'): LTM, caja, deuda y acciones nuevas; GOOG con la caja de Anthropic)",
+      "summary": "Precios de compra a la TIR exigida (17,5%): MC 0,64 -> 0,48; DCF 1,46 -> 0,74; bajista 0,00 -> 0,00; alcista 4,03 -> 2,97. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "DSGX",
+      "date": "2026-12-11",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (Pasada del 11-dic (Roger: 'TODO OK' y 'avanza con todo'): LTM, caja, deuda y acciones nuevas; GOOG con la caja de Anthropic)",
+      "summary": "Precios de compra a la TIR exigida (9,5%): MC 85,62 -> 86,26; DCF 69,45 -> 70,05; bajista 38,69 -> 39,53; alcista 110,10 -> 110,36. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "GOOG",
+      "date": "2026-12-11",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (Pasada del 11-dic (Roger: 'TODO OK' y 'avanza con todo'): LTM, caja, deuda y acciones nuevas; GOOG con la caja de Anthropic)",
+      "summary": "Precios de compra a la TIR exigida (11,0%): MC 193,34 -> 196,04; DCF 171,61 -> 175,86; bajista 96,06 -> 100,30; alcista 261,59 -> 265,84. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
     },
     {
       "ticker": "ITX",

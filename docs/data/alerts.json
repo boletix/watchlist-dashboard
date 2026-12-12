@@ -1,12 +1,51 @@
 {
   "meta": {
-    "generated_at": "2026-12-12T00:42:23+00:00",
-    "n_alerts": 0,
+    "generated_at": "2026-12-12T08:00:53+00:00",
+    "n_alerts": 3,
     "by_severity": {
-      "high": 0,
+      "high": 3,
       "medium": 0,
       "low": 0
     }
   },
-  "alerts": []
+  "alerts": [
+    {
+      "type": "hunting_ground_entry",
+      "severity": "high",
+      "ticker": "ADYEN",
+      "name": "ADYEN",
+      "category": "Fintech",
+      "message": "ADYEN entered Hunting Ground (rating 7.80, EV/FCF 19.2x)",
+      "metrics": {
+        "rating_composite": 7.8,
+        "ev_fcf": 19.162142076502736,
+        "irr_best": 0.2195929635184215
+      }
+    },
+    {
+      "type": "best_irr_crossed_25",
+      "severity": "high",
+      "ticker": "CSU",
+      "name": "CSU",
+      "category": "Vertical Saas",
+      "message": "CSU Best IRR crossed 25% (23.2% → 25.2%)",
+      "metrics": {
+        "from": 0.2320692843834764,
+        "to": 0.251967949544901
+      }
+    },
+    {
+      "type": "asymmetry_improved",
+      "severity": "high",
+      "ticker": "NVDA",
+      "name": "NVDA",
+      "category": "IA",
+      "message": "NVDA now has favorable IRR asymmetry (best 22.0%, worst 0.9%)",
+      "metrics": {
+        "irr_best": 0.22026072800764074,
+        "irr_worst": 0.009188118104073162,
+        "irr_asymmetry_ratio": 4.2214521980713515
+      }
+    }
+  ]
 }

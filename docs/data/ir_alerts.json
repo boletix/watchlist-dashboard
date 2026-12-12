@@ -1,369 +1,75 @@
 {
  "meta": {
-  "generated_at": "2026-12-12T00:43:06+00:00",
+  "generated_at": "2026-12-12T08:01:38+00:00",
   "n_tickers": 75,
   "days_back": 10,
-  "n_documents": 32,
-  "n_calendar_drift": 16,
-  "n_financial_drift": 24,
+  "n_documents": 4,
+  "n_calendar_drift": 14,
+  "n_financial_drift": 27,
   "n_errors": 0,
   "seeded": false
  },
  "documents": [
   {
-   "id": "news:412608ba-f4d1-3975-8ae2-5384155307ed",
+   "id": "news:998ba60e-18ac-31cc-b950-2a668b8ead1d",
    "source": "Noticias",
    "form": "noticia",
-   "title": "Costco (COST) Stock Cools As Q1 Results Meet Tariff And Valuation Risks",
+   "title": "Costco recoups $489M in tariff refunds with inflows to ebb, CFO says",
    "date": "2026-12-11",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/costco-cost-stock-cools-q1-231022861.html",
+   "url": "https://www.cfodive.com/news/costco-recoups-489m-tariff-refunds-inflows-cfo-earnings/877144/",
    "priority": "media",
    "ticker": "COST",
    "name": "COST"
   },
   {
-   "id": "news:1e1a564d-de52-3159-80e3-4696ccc7aa65",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "Zero To Sixty: Tesla And SpaceX Call Off Merger, Rivian Unveils Uber Robotaxi With Lost-Item Cameras And Lucid Details Sub-$50,000 Platform",
-   "date": "2026-12-12",
-   "url": "https://stocktwits.com/news-articles/markets/equity/zero-to-sixty-tesla-and-space-x-call-off-merger-rivian-unveils-uber-robotaxi-with-lost-item-cameras-and-lucid-details-sub-50-000-platform/cN5pybFR9zT",
-   "priority": "media",
-   "ticker": "UBER",
-   "name": "UBER"
-  },
-  {
-   "id": "sec:0001628280-26-078633:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/1393052/000162828026078633/xslF345X06/wk-form4_1797023995.xml",
-   "priority": "baja",
-   "ticker": "VEEV",
-   "name": "VEEV"
-  },
-  {
-   "id": "sec:0000789019-26-000286:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000286/xslF345X06/form4.xml",
-   "priority": "baja",
-   "ticker": "MSFT",
-   "name": "MSFT"
-  },
-  {
-   "id": "sec:0000789019-26-000285:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000285/xslF345X06/form4.xml",
-   "priority": "baja",
-   "ticker": "MSFT",
-   "name": "MSFT"
-  },
-  {
-   "id": "sec:0000789019-26-000284:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000284/xslF345X06/form4.xml",
-   "priority": "baja",
-   "ticker": "MSFT",
-   "name": "MSFT"
-  },
-  {
-   "id": "sec:0000789019-26-000283:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000283/xslF345X06/form4.xml",
-   "priority": "baja",
-   "ticker": "MSFT",
-   "name": "MSFT"
-  },
-  {
-   "id": "sec:0000789019-26-000282:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000282/xslF345X06/form4.xml",
-   "priority": "baja",
-   "ticker": "MSFT",
-   "name": "MSFT"
-  },
-  {
-   "id": "sec:0000789019-26-000281:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000281/xslF345X06/form4.xml",
-   "priority": "baja",
-   "ticker": "MSFT",
-   "name": "MSFT"
-  },
-  {
-   "id": "sec:0000789019-26-000280:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000280/xslF345X06/form4.xml",
-   "priority": "baja",
-   "ticker": "MSFT",
-   "name": "MSFT"
-  },
-  {
-   "id": "sec:0000789019-26-000279:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000279/xslF345X06/form4.xml",
-   "priority": "baja",
-   "ticker": "MSFT",
-   "name": "MSFT"
-  },
-  {
-   "id": "sec:0000789019-26-000278:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000278/xslF345X06/form4.xml",
-   "priority": "baja",
-   "ticker": "MSFT",
-   "name": "MSFT"
-  },
-  {
-   "id": "sec:0000789019-26-000277:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000277/xslF345X06/form4.xml",
-   "priority": "baja",
-   "ticker": "MSFT",
-   "name": "MSFT"
-  },
-  {
-   "id": "sec:0000789019-26-000276:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000276/xslF345X06/form4.xml",
-   "priority": "baja",
-   "ticker": "MSFT",
-   "name": "MSFT"
-  },
-  {
-   "id": "sec:0001214659-26-015376:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — PRIMARY DOCUMENT",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/814547/000121465926015376/xslF345X06/marketforms-74412.xml",
-   "priority": "baja",
-   "ticker": "FICO",
-   "name": "FICO"
-  },
-  {
-   "id": "sec:0001214659-26-015375:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — PRIMARY DOCUMENT",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/814547/000121465926015375/xslF345X06/marketforms-74412.xml",
-   "priority": "baja",
-   "ticker": "FICO",
-   "name": "FICO"
-  },
-  {
-   "id": "sec:0001214659-26-015374:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — PRIMARY DOCUMENT",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/814547/000121465926015374/xslF345X06/marketforms-74421.xml",
-   "priority": "baja",
-   "ticker": "FICO",
-   "name": "FICO"
-  },
-  {
-   "id": "sec:0001214659-26-015373:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — PRIMARY DOCUMENT",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/814547/000121465926015373/xslF345X06/marketforms-74422.xml",
-   "priority": "baja",
-   "ticker": "FICO",
-   "name": "FICO"
-  },
-  {
-   "id": "sec:0001214659-26-015372:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — PRIMARY DOCUMENT",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/814547/000121465926015372/xslF345X06/marketforms-74423.xml",
-   "priority": "baja",
-   "ticker": "FICO",
-   "name": "FICO"
-  },
-  {
-   "id": "sec:0001214659-26-015370:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — PRIMARY DOCUMENT",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/814547/000121465926015370/xslF345X06/marketforms-74424.xml",
-   "priority": "baja",
-   "ticker": "FICO",
-   "name": "FICO"
-  },
-  {
-   "id": "sec:0001214659-26-015368:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — PRIMARY DOCUMENT",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/814547/000121465926015368/xslF345X06/marketforms-74425.xml",
-   "priority": "baja",
-   "ticker": "FICO",
-   "name": "FICO"
-  },
-  {
-   "id": "sec:0001214659-26-015367:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — PRIMARY DOCUMENT",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/814547/000121465926015367/xslF345X06/marketforms-74427.xml",
-   "priority": "baja",
-   "ticker": "FICO",
-   "name": "FICO"
-  },
-  {
-   "id": "sec:0001214659-26-015366:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — PRIMARY DOCUMENT",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/814547/000121465926015366/xslF345X06/marketforms-74426.xml",
-   "priority": "baja",
-   "ticker": "FICO",
-   "name": "FICO"
-  },
-  {
-   "id": "sec:0001140361-26-047843:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000114036126047843/xslF345X06/form4.xml",
-   "priority": "baja",
-   "ticker": "KKR",
-   "name": "KKR"
-  },
-  {
-   "id": "sec:0001243821-26-000011:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000124382126000011/xslF345X06/wk-form4_1797026742.xml",
-   "priority": "baja",
-   "ticker": "NVDA",
-   "name": "NVDA"
-  },
-  {
-   "id": "sec:0001588670-26-000018:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000018/xslF345X06/wk-form4_1797026684.xml",
-   "priority": "baja",
-   "ticker": "NVDA",
-   "name": "NVDA"
-  },
-  {
-   "id": "sec:0002152188-26-000012:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000215218826000012/xslF345X06/wk-form4_1797026626.xml",
-   "priority": "baja",
-   "ticker": "NVDA",
-   "name": "NVDA"
-  },
-  {
-   "id": "sec:0001283854-26-000014:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000128385426000014/xslF345X06/wk-form4_1797026567.xml",
-   "priority": "baja",
-   "ticker": "NVDA",
-   "name": "NVDA"
-  },
-  {
-   "id": "sec:0001696841-26-000020:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000020/xslF345X06/wk-form4_1797026527.xml",
-   "priority": "baja",
-   "ticker": "NVDA",
-   "name": "NVDA"
-  },
-  {
-   "id": "sec:0001540018-26-000009:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/2011641/000154001826000009/xslF345X06/wk-form4_1797023754.xml",
-   "priority": "baja",
-   "ticker": "FERG",
-   "name": "FERG"
-  },
-  {
-   "id": "sec:0001866222-26-000049:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/1583708/000186622226000049/xslF345X06/wk-form4_1797030183.xml",
-   "priority": "baja",
-   "ticker": "S",
-   "name": "S"
-  },
-  {
-   "id": "sec:0001225208-26-009592:4",
+   "id": "sec:0001778564-26-000229:4",
    "source": "SEC EDGAR",
    "form": "4",
    "title": "Operacion de un insider — Operacion de un insider",
    "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/2128626/000122520826009592/xslF345X06/doc4.xml",
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000229/xslF345X06/form4-12112026_081205.xml",
    "priority": "baja",
-   "ticker": "VYLR",
-   "name": "VYLR"
+   "ticker": "CRWD",
+   "name": "CRWD"
+  },
+  {
+   "id": "sec:0001778610-26-000028:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — Operacion de un insider",
+   "date": "2026-12-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177861026000028/xslF345X06/form4-12112026_081202.xml",
+   "priority": "baja",
+   "ticker": "CRWD",
+   "name": "CRWD"
+  },
+  {
+   "id": "sec:0001193125-26-495008:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — 4",
+   "date": "2026-12-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1985487/000119312526495008/xslF345X06/ownership.xml",
+   "priority": "baja",
+   "ticker": "KSPI",
+   "name": "KSPI"
   }
  ],
  "financial_drift": [
+  {
+   "ticker": "VEEV",
+   "ultimo_trimestre_publicado": "2026-07-31",
+   "ultimos_resultados_en_excel": "2026-12-03",
+   "revenue_ltm_mercado": 3458.1,
+   "revenue_ltm_excel": 3600.3,
+   "desvio_revenue": -0.0395,
+   "fcf_ltm_mercado": 1665.5,
+   "fcf_ltm_excel": 1688.4,
+   "desvio_fcf": -0.0136,
+   "trimestre_nuevo": false,
+   "sospecha_unidades": false,
+   "severidad": "media"
+  },
   {
    "ticker": "BN",
    "ultimo_trimestre_publicado": "2026-09-30",
@@ -377,6 +83,20 @@
    "trimestre_nuevo": false,
    "sospecha_unidades": true,
    "severidad": "unidades"
+  },
+  {
+   "ticker": "DSGX",
+   "ultimo_trimestre_publicado": "2026-07-31",
+   "ultimos_resultados_en_excel": "2026-12-02",
+   "revenue_ltm_mercado": 775.2,
+   "revenue_ltm_excel": 805.7,
+   "desvio_revenue": -0.0379,
+   "fcf_ltm_mercado": 298.5,
+   "fcf_ltm_excel": 306.9,
+   "desvio_fcf": -0.0273,
+   "trimestre_nuevo": false,
+   "sospecha_unidades": false,
+   "severidad": "media"
   },
   {
    "ticker": "ZS",
@@ -603,6 +323,20 @@
    "severidad": "media"
   },
   {
+   "ticker": "S",
+   "ultimo_trimestre_publicado": "2026-07-31",
+   "ultimos_resultados_en_excel": "2026-12-03",
+   "revenue_ltm_mercado": 1098.7,
+   "revenue_ltm_excel": 1154.5,
+   "desvio_revenue": -0.0483,
+   "fcf_ltm_mercado": 30.9,
+   "fcf_ltm_excel": 43.0,
+   "desvio_fcf": -0.2824,
+   "trimestre_nuevo": false,
+   "sospecha_unidades": false,
+   "severidad": "media"
+  },
+  {
    "ticker": "CELH",
    "ultimo_trimestre_publicado": "2026-09-30",
    "ultimos_resultados_en_excel": "2026-11-05",
@@ -704,24 +438,17 @@
  "calendar_drift": [
   {
    "ticker": "VEEV",
-   "excel": "2026-12-03",
+   "excel": "2027-03-03",
    "market": "2027-03-10",
    "estimated": true,
-   "delta_days": 97
-  },
-  {
-   "ticker": "COST",
-   "excel": "2026-12-10",
-   "market": "2027-03-04",
-   "estimated": true,
-   "delta_days": 84
+   "delta_days": 7
   },
   {
    "ticker": "DSGX",
-   "excel": "2026-12-02",
+   "excel": "2027-03-04",
    "market": "2027-03-10",
    "estimated": true,
-   "delta_days": 98
+   "delta_days": 6
   },
   {
    "ticker": "RAA",
@@ -773,18 +500,11 @@
    "delta_days": 13
   },
   {
-   "ticker": "S",
-   "excel": "2026-12-03",
-   "market": "2027-03-11",
-   "estimated": true,
-   "delta_days": 98
-  },
-  {
    "ticker": "WOSG",
-   "excel": "2026-12-10",
+   "excel": "2027-07-15",
    "market": "2027-07-01",
    "estimated": true,
-   "delta_days": 203
+   "delta_days": -14
   },
   {
    "ticker": "IPCO",
@@ -817,10 +537,24 @@
  ],
  "todo_excel": [
   {
+   "ticker": "VEEV",
+   "accion": "CUENTAS DESFASADAS en el Excel",
+   "motivo": "ingresos LTM: Excel 3600.3 vs mercado 3458.1 (-4.0%); FCF LTM: Excel 1688.4 vs mercado 1665.5 (-1.4%)",
+   "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
+   "urls": []
+  },
+  {
    "ticker": "BN",
    "accion": "DESCUADRE DE MONEDA O ESCALA (no es que este desfasado)",
    "motivo": "El LTM del mercado y el del Excel difieren en mas de un 200%: ingresos 78833.0 vs 63901.0, FCF 6403.0 vs -10683.0. Revisar en que moneda reporta y el factor de Framework Notes.",
    "columnas": "AR-BC y Framework Notes (factor de conversion)",
+   "urls": []
+  },
+  {
+   "ticker": "DSGX",
+   "accion": "CUENTAS DESFASADAS en el Excel",
+   "motivo": "ingresos LTM: Excel 805.7 vs mercado 775.2 (-3.8%); FCF LTM: Excel 306.9 vs mercado 298.5 (-2.7%)",
+   "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
    "urls": []
   },
   {
@@ -936,6 +670,13 @@
    "urls": []
   },
   {
+   "ticker": "S",
+   "accion": "CUENTAS DESFASADAS en el Excel",
+   "motivo": "ingresos LTM: Excel 1154.5 vs mercado 1098.7 (-4.8%); FCF LTM: Excel 43.0 vs mercado 30.9 (-28.2%)",
+   "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
+   "urls": []
+  },
+  {
    "ticker": "CELH",
    "accion": "CUENTAS DESFASADAS en el Excel",
    "motivo": "ingresos LTM: Excel 3169.4 vs mercado 3169.4 (-0.0%); FCF LTM: Excel 212.29999999999998 vs mercado 269.0 (+26.7%)",
@@ -987,21 +728,14 @@
   {
    "ticker": "VEEV",
    "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2026-12-03 y el mercado dice 2027-03-10 (97 dias de diferencia) — la del Excel era una estimacion",
-   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
-   "urls": []
-  },
-  {
-   "ticker": "COST",
-   "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2026-12-10 y el mercado dice 2027-03-04 (84 dias de diferencia) — la del Excel era una estimacion",
+   "motivo": "El Excel dice 2027-03-03 y el mercado dice 2027-03-10 (7 dias de diferencia) — la del Excel era una estimacion",
    "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
    "urls": []
   },
   {
    "ticker": "DSGX",
    "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2026-12-02 y el mercado dice 2027-03-10 (98 dias de diferencia) — la del Excel era una estimacion",
+   "motivo": "El Excel dice 2027-03-04 y el mercado dice 2027-03-10 (6 dias de diferencia) — la del Excel era una estimacion",
    "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
    "urls": []
   },
@@ -1055,16 +789,9 @@
    "urls": []
   },
   {
-   "ticker": "S",
-   "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2026-12-03 y el mercado dice 2027-03-11 (98 dias de diferencia) — la del Excel era una estimacion",
-   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
-   "urls": []
-  },
-  {
    "ticker": "WOSG",
    "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2026-12-10 y el mercado dice 2027-07-01 (203 dias de diferencia) — la del Excel era una estimacion",
+   "motivo": "El Excel dice 2027-07-15 y el mercado dice 2027-07-01 (-14 dias de diferencia) — la del Excel era una estimacion",
    "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
    "urls": []
   },

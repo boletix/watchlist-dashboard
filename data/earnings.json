@@ -1,12 +1,12 @@
 {
  "description": "Earnings dates por ticker. Fuente: columnas BO/BP de watchlist_ratings.xlsx. Se regenera en cada build.",
  "fields": "earnings_last_date (ISO), earnings_next_date (ISO), earnings_updated_at (ISO), earnings_next_estimated (bool)",
- "generated_at": "2026-12-12T00:39:14+00:00",
+ "generated_at": "2026-12-12T07:57:32+00:00",
  "companies": {
   "VEEV": {
-   "earnings_last_date": "2026-08-26",
-   "earnings_next_date": "2026-12-03",
-   "earnings_updated_at": "2026-11-17",
+   "earnings_last_date": "2026-12-03",
+   "earnings_next_date": "2027-03-03",
+   "earnings_updated_at": "2026-12-11",
    "earnings_next_estimated": true
   },
   "MSFT": {
@@ -28,15 +28,15 @@
    "earnings_next_estimated": false
   },
   "COST": {
-   "earnings_last_date": "2026-09-24",
-   "earnings_next_date": "2026-12-10",
-   "earnings_updated_at": "2026-11-07",
+   "earnings_last_date": "2026-12-10",
+   "earnings_next_date": "2027-03-04",
+   "earnings_updated_at": "2026-12-11",
    "earnings_next_estimated": true
   },
   "DSGX": {
-   "earnings_last_date": "2026-09-10",
-   "earnings_next_date": "2026-12-02",
-   "earnings_updated_at": "2026-09-11",
+   "earnings_last_date": "2026-12-02",
+   "earnings_next_date": "2027-03-04",
+   "earnings_updated_at": "2026-12-11",
    "earnings_next_estimated": true
   },
   "RAA": {
@@ -174,7 +174,7 @@
   "GOOG": {
    "earnings_last_date": "2026-10-28",
    "earnings_next_date": "2027-02-03",
-   "earnings_updated_at": "2026-11-13",
+   "earnings_updated_at": "2026-12-11",
    "earnings_next_estimated": true
   },
   "ABBNE": {
@@ -210,7 +210,7 @@
   "NVDA": {
    "earnings_last_date": "2026-11-17",
    "earnings_next_date": "2027-02-24",
-   "earnings_updated_at": "2026-11-18",
+   "earnings_updated_at": "2026-12-11",
    "earnings_next_estimated": true
   },
   "COR": {
@@ -287,8 +287,8 @@
   },
   "NKE": {
    "earnings_last_date": "2026-10-01",
-   "earnings_next_date": "2026-12-18",
-   "earnings_updated_at": "2026-11-18",
+   "earnings_next_date": "2026-12-17",
+   "earnings_updated_at": "2026-12-11",
    "earnings_next_estimated": true
   },
   "MIPS": {
@@ -304,9 +304,9 @@
    "earnings_next_estimated": true
   },
   "S": {
-   "earnings_last_date": "2026-08-27",
-   "earnings_next_date": "2026-12-03",
-   "earnings_updated_at": "2026-11-29",
+   "earnings_last_date": "2026-12-03",
+   "earnings_next_date": "2027-03-11",
+   "earnings_updated_at": "2026-12-11",
    "earnings_next_estimated": true
   },
   "TREX": {
@@ -352,9 +352,9 @@
    "earnings_next_estimated": true
   },
   "WOSG": {
-   "earnings_last_date": "2026-07-14",
-   "earnings_next_date": "2026-12-10",
-   "earnings_updated_at": "2026-11-25",
+   "earnings_last_date": "2026-12-10",
+   "earnings_next_date": "2027-07-15",
+   "earnings_updated_at": "2026-12-11",
    "earnings_next_estimated": true
   },
   "IPCO": {
