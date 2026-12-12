@@ -1,6 +1,6 @@
 {
   "meta": {
-    "n_updates": 520,
+    "n_updates": 524,
     "source_sheet": "Updates Log",
     "source_file": "watchlist_ratings.xlsx"
   },
@@ -837,6 +837,34 @@
       "fields_changed": "T (R2 Financials); AH (R3 Financing Source)",
       "source": "Deep dive completo del 25-ago-2026",
       "summary": "Spotify. R2 Financials 13 -> 15 y R3 Financing Source 2 -> 4. Ha demostrado lo que tenia que demostrar: que el apalancamiento operativo existia. De perdidas estructurales a un resultado operativo de 2.653 M EUR (14,6% de margen), un FCF de 3.267 (18% de margen) y un ROIC del 24%, con 6.519 M EUR de CAJA NETA. Ya no depende de nadie para financiarse. LA LECCION QUE HAY QUE LLEVARSE AL RESTO DEL LIBRO: la tesis del Drive fijaba el caso alcista en 380 $ y la accion esta en 550,72 $; fallo en una unica variable, el margen, y ella misma la habia senalado como su punto debil (los margenes operativos me generan dudas, el apalancamiento operativo es poco visible). En negocios con base de costes fija grande y margen bruto creciente, el apalancamiento operativo NO es lineal: es explosivo al cruzar el umbral de rentabilidad. Mismo error que en Airbnb (11% proyectado, 20,8% real). Y es lo que puede estar pasando AHORA con SentinelOne, que acaba de cruzar a operativo no-GAAP positivo. NO se sube MOAT ni Concentration: Spotify no es dueno de lo que vende y tres discograficas pueden decidir su margen; el -2 de concentracion esta bien puesto."
+    },
+    {
+      "ticker": "ANT",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (Roger 12-dic: «Pierde la frontera» 5% -> 10% (5 pp a prorrata: 43/15/25/7/10); BV 27,51 -> 20,94, DCF sin cambio)",
+      "summary": "Precios de compra a la TIR exigida (14,0%): MC 27,51 -> 20,94; DCF 37,58 -> 37,58; bajista 16,12 -> 16,12; alcista 78,16 -> 78,16. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "WOSG",
+      "date": "2026-12-12",
+      "fields_changed": "AP, AQ, AS, AT, AU, AV, BQ, BS, BN, BT",
+      "source": "Roger 12-dic: LTM con lo general del 1S FY27 + informes FY26 y 1S FY26 de la compañía",
+      "summary": "AV 1.700 -> 1.956,8; AS = BS 94 -> 111,8 (método del 8-sep); AT 80 -> 129,7; AU 170 -> 224,3; AP 70 -> 0; AQ 270 -> 24,5 (deuda neta pre-NIIF 16, sin arrendamientos); BQ 1,8. Cifras del 1S FY27 sin verificar con el semestral."
+    },
+    {
+      "ticker": "WOSG",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (Roger 12-dic: LTM de WOSG con lo general del 1S FY27 (deuda neta 200 -> 24,5; FCF 94 -> 122,8))",
+      "summary": "Precios de compra a la TIR exigida (16,5%): MC 225,28 -> 263,80; DCF 275,29 -> 351,61; bajista 155,81 -> 238,72; alcista 423,04 -> 490,37. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "WOSG",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (Roger 12-dic: LTM de WOSG con lo general del 1S FY27; FCF 111,8 con el método del 8-sep (corrige 122,8))",
+      "summary": "Precios de compra a la TIR exigida (16,5%): MC 263,80 -> 263,80; DCF 351,61 -> 350,72; bajista 238,72 -> 235,68; alcista 490,37 -> 492,44. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
     },
     {
       "ticker": "VEEV",

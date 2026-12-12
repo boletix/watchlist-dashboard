@@ -1,60 +1,15 @@
 {
  "meta": {
-  "generated_at": "2026-12-12T08:01:38+00:00",
+  "generated_at": "2026-12-12T08:24:44+00:00",
   "n_tickers": 75,
   "days_back": 10,
-  "n_documents": 4,
+  "n_documents": 0,
   "n_calendar_drift": 14,
   "n_financial_drift": 27,
   "n_errors": 0,
   "seeded": false
  },
- "documents": [
-  {
-   "id": "news:998ba60e-18ac-31cc-b950-2a668b8ead1d",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "Costco recoups $489M in tariff refunds with inflows to ebb, CFO says",
-   "date": "2026-12-11",
-   "url": "https://www.cfodive.com/news/costco-recoups-489m-tariff-refunds-inflows-cfo-earnings/877144/",
-   "priority": "media",
-   "ticker": "COST",
-   "name": "COST"
-  },
-  {
-   "id": "sec:0001778564-26-000229:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — Operacion de un insider",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000229/xslF345X06/form4-12112026_081205.xml",
-   "priority": "baja",
-   "ticker": "CRWD",
-   "name": "CRWD"
-  },
-  {
-   "id": "sec:0001778610-26-000028:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — Operacion de un insider",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177861026000028/xslF345X06/form4-12112026_081202.xml",
-   "priority": "baja",
-   "ticker": "CRWD",
-   "name": "CRWD"
-  },
-  {
-   "id": "sec:0001193125-26-495008:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — 4",
-   "date": "2026-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/1985487/000119312526495008/xslF345X06/ownership.xml",
-   "priority": "baja",
-   "ticker": "KSPI",
-   "name": "KSPI"
-  }
- ],
+ "documents": [],
  "financial_drift": [
   {
    "ticker": "VEEV",

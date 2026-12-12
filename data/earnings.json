@@ -1,7 +1,7 @@
 {
  "description": "Earnings dates por ticker. Fuente: columnas BO/BP de watchlist_ratings.xlsx. Se regenera en cada build.",
  "fields": "earnings_last_date (ISO), earnings_next_date (ISO), earnings_updated_at (ISO), earnings_next_estimated (bool)",
- "generated_at": "2026-12-12T07:57:32+00:00",
+ "generated_at": "2026-12-12T08:21:02+00:00",
  "companies": {
   "VEEV": {
    "earnings_last_date": "2026-12-03",
@@ -354,7 +354,7 @@
   "WOSG": {
    "earnings_last_date": "2026-12-10",
    "earnings_next_date": "2027-07-15",
-   "earnings_updated_at": "2026-12-11",
+   "earnings_updated_at": "2026-12-12",
    "earnings_next_estimated": true
   },
   "IPCO": {

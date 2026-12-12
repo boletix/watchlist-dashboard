@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-12T08:00:53+00:00",
-    "n_alerts": 3,
+    "generated_at": "2026-12-12T08:24:00+00:00",
+    "n_alerts": 4,
     "by_severity": {
-      "high": 3,
+      "high": 4,
       "medium": 0,
       "low": 0
     }
@@ -28,10 +28,23 @@
       "ticker": "CSU",
       "name": "CSU",
       "category": "Vertical Saas",
-      "message": "CSU Best IRR crossed 25% (23.2% → 25.2%)",
+      "message": "CSU Best IRR crossed 25% (23.2% → 25.1%)",
       "metrics": {
         "from": 0.2320692843834764,
-        "to": 0.251967949544901
+        "to": 0.25106512610135234
+      }
+    },
+    {
+      "type": "asymmetry_improved",
+      "severity": "high",
+      "ticker": "NKE",
+      "name": "NKE",
+      "category": "Consumo",
+      "message": "NKE now has favorable IRR asymmetry (best 20.1%, worst -4.7%)",
+      "metrics": {
+        "irr_best": 0.200524271437041,
+        "irr_worst": -0.04653795371187108,
+        "irr_asymmetry_ratio": 4.9412445029782415
       }
     },
     {
@@ -40,11 +53,11 @@
       "ticker": "NVDA",
       "name": "NVDA",
       "category": "IA",
-      "message": "NVDA now has favorable IRR asymmetry (best 22.0%, worst 0.9%)",
+      "message": "NVDA now has favorable IRR asymmetry (best 22.2%, worst 1.1%)",
       "metrics": {
-        "irr_best": 0.22026072800764074,
-        "irr_worst": 0.009188118104073162,
-        "irr_asymmetry_ratio": 4.2214521980713515
+        "irr_best": 0.22233004515664678,
+        "irr_worst": 0.010899498493062376,
+        "irr_asymmetry_ratio": 4.228610933271688
       }
     }
   ]
