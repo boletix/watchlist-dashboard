@@ -10,8 +10,12 @@ Un solo código para el sistema local (sistema/motor/dcf.py lo importa) y para e
 Cómo se calcula, por escenario:
   1. Años 1-5: el FCF va del FCF de hoy (BS, o AS si no hay BS) al FCF del año 5 del escenario
      (bajista = BD, base = media geométrica de BD y BF, alcista = BF), con crecimiento constante.
-  2. Años 6-10: el crecimiento se desvanece en línea recta desde el de los años 1-5 (acotado entre
-     −10% y +20%) hasta el crecimiento terminal.
+  2. Años 6-10: el crecimiento se desvanece en línea recta desde el de la tesis (acotado entre −10% y
+     +20%) hasta el crecimiento terminal. El de la tesis es el que va del «ancla» (el FCF de partida del
+     día en que se fijaron BD/BF, columnas CA-CD) al FCF del año 5. Sin ancla válida, el de los años 1-5.
+     12-dic-2026, decisión de Roger (opción B): antes partía siempre del crecimiento de los años 1-5, y un
+     buen trimestre (FCF de hoy más alto con BD/BF iguales) bajaba la transición y el DCF. Con el ancla, un
+     buen trimestre solo adelanta caja; si es estructural, se propone subir BD/BF con el mismo crecimiento.
   3. Valor terminal al final del año 10: FCF del año 11 / (r − g).
   4. Valor de la empresa = flujos y valor terminal descontados a r.
   5. Valor por acción = (valor de la empresa + caja − deuda) × tipo de cambio / acciones (H).
@@ -63,6 +67,9 @@ def factor_futuro(ticker, factor, anios: int = EXPLICITOS):
         return None
     return factor / (1 + depreciacion(ticker)) ** anios
 CAGR_MIN, CAGR_MAX = -0.10, 0.20
+# El ancla solo vale si los BD/BF guardados con ella (CB, CC) son los de la fila: si Roger cambia BD/BF, el ancla
+# antigua se ignora (la transición vuelve a salir del FCF de hoy) hasta que tir_exigida.py escriba la nueva.
+ANCLA_TOL = 0.005
 
 
 def _f(v):
@@ -77,14 +84,17 @@ def crecimiento_terminal(ticker: str) -> tuple:
     return G_ESPECIAL.get(str(ticker).strip(), G_DEFECTO)
 
 
-def flujos(fcf0: float, fcf5: float, g: float, agotable: bool = False) -> list:
-    """FCF de los años 1 a 10 de un escenario."""
+def flujos(fcf0: float, fcf5: float, g: float, agotable: bool = False, ancla: float | None = None) -> list:
+    """FCF de los años 1 a 10 de un escenario. Con ancla, la transición (años 6-10) parte del crecimiento
+    ancla -> FCF del año 5, no del de los años 1-5."""
     if fcf0 > 0 and fcf5 > 0:
         cagr = (fcf5 / fcf0) ** (1 / EXPLICITOS) - 1
         f = [fcf0 * (1 + cagr) ** k for k in range(1, EXPLICITOS + 1)]
     else:
         cagr = 0.0
         f = [fcf0 + (fcf5 - fcf0) * k / EXPLICITOS for k in range(1, EXPLICITOS + 1)]
+    if ancla is not None:
+        cagr = (fcf5 / ancla) ** (1 / EXPLICITOS) - 1 if ancla > 0 and fcf5 > 0 else 0.0
     s = min(max(cagr, CAGR_MIN), CAGR_MAX)
     if agotable:
         s = min(s, g)
@@ -114,7 +124,19 @@ def entradas(row: dict) -> dict | None:
     if None in (fcf0, bd, bf, acc) or acc <= 0:
         return None
     base = math.sqrt(bd * bf) if bd > 0 and bf > 0 else (bd + bf) / 2
-    return {"fcf0": fcf0, "fcf5": (bd, base, bf), "acciones": acc, "caja_neta": caja - deuda}
+    return {"fcf0": fcf0, "fcf5": (bd, base, bf), "acciones": acc, "caja_neta": caja - deuda,
+            "ancla": ancla_valida(row)}
+
+
+def ancla_valida(row: dict) -> float | None:
+    """FCF ancla de la fila (CA) si sus BD/BF (CB, CC) son los de hoy; si no, None."""
+    a, abd, abf = _f(row.get("fcf_anchor")), _f(row.get("fcf_anchor_bd")), _f(row.get("fcf_anchor_bf"))
+    bd, bf = _f(row.get("fcf_5y_min")), _f(row.get("fcf_5y_max"))
+    if None in (a, abd, abf, bd, bf):
+        return None
+    if abs(abd - bd) > ANCLA_TOL * max(abs(bd), 1.0) or abs(abf - bf) > ANCLA_TOL * max(abs(bf), 1.0):
+        return None
+    return a
 
 
 def valor_por_accion(row: dict, r: float, factor: float = 1.0) -> dict | None:
@@ -127,7 +149,7 @@ def valor_por_accion(row: dict, r: float, factor: float = 1.0) -> dict | None:
     d = depreciacion(t)
     out = {}
     for nombre, fcf5, g in zip(NOMBRES, e["fcf5"], gs):
-        fl = flujos(e["fcf0"], fcf5, g, agotable=t in AGOTABLES)
+        fl = flujos(e["fcf0"], fcf5, g, agotable=t in AGOTABLES, ancla=e["ancla"])
         if d:  # cada flujo al tipo de cambio esperado de su año (se congela tras el año 5)
             fl = [x / (1 + d) ** min(k, EXPLICITOS) for k, x in enumerate(fl, start=1)]
         ve = valor_empresa(fl, g, r)

@@ -126,6 +126,12 @@ COLUMN_MAP: dict[str, str] = {
     "DCF bajista": "dcf_bear",
     "DCF alcista": "dcf_bull",
     "Nota de valoración": "valuation_note",
+    # 12-dic-2026: ancla del DCF (CA-CD), decisión de Roger. FCF de partida del día en que se fijaron BD/BF y
+    # los BD/BF de ese día; src/valuation.py solo la usa si coinciden con los de la fila.
+    "FCF ancla": "fcf_anchor",
+    "BD del ancla": "fcf_anchor_bd",
+    "BF del ancla": "fcf_anchor_bf",
+    "Fecha del ancla": "fcf_anchor_date",
 }
 
 
