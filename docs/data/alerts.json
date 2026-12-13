@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-12T08:24:00+00:00",
-    "n_alerts": 4,
+    "generated_at": "2026-12-13T10:09:55+00:00",
+    "n_alerts": 5,
     "by_severity": {
-      "high": 4,
+      "high": 5,
       "medium": 0,
       "low": 0
     }
@@ -32,6 +32,18 @@
       "metrics": {
         "from": 0.2320692843834764,
         "to": 0.25106512610135234
+      }
+    },
+    {
+      "type": "best_irr_crossed_25",
+      "severity": "high",
+      "ticker": "FICO",
+      "name": "FICO",
+      "category": "Vertical Saas",
+      "message": "FICO Best IRR crossed 25% (20.9% → 28.3%)",
+      "metrics": {
+        "from": 0.2085142643551703,
+        "to": 0.28262823022476424
       }
     },
     {

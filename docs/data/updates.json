@@ -1,6 +1,6 @@
 {
   "meta": {
-    "n_updates": 524,
+    "n_updates": 583,
     "source_sheet": "Updates Log",
     "source_file": "watchlist_ratings.xlsx"
   },
@@ -839,6 +839,146 @@
       "summary": "Spotify. R2 Financials 13 -> 15 y R3 Financing Source 2 -> 4. Ha demostrado lo que tenia que demostrar: que el apalancamiento operativo existia. De perdidas estructurales a un resultado operativo de 2.653 M EUR (14,6% de margen), un FCF de 3.267 (18% de margen) y un ROIC del 24%, con 6.519 M EUR de CAJA NETA. Ya no depende de nadie para financiarse. LA LECCION QUE HAY QUE LLEVARSE AL RESTO DEL LIBRO: la tesis del Drive fijaba el caso alcista en 380 $ y la accion esta en 550,72 $; fallo en una unica variable, el margen, y ella misma la habia senalado como su punto debil (los margenes operativos me generan dudas, el apalancamiento operativo es poco visible). En negocios con base de costes fija grande y margen bruto creciente, el apalancamiento operativo NO es lineal: es explosivo al cruzar el umbral de rentabilidad. Mismo error que en Airbnb (11% proyectado, 20,8% real). Y es lo que puede estar pasando AHORA con SentinelOne, que acaba de cruzar a operativo no-GAAP positivo. NO se sube MOAT ni Concentration: Spotify no es dueno de lo que vende y tres discograficas pueden decidir su margen; el -2 de concentracion esta bien puesto."
     },
     {
+      "ticker": "TFF",
+      "date": "2026-12-13",
+      "fields_changed": "BN, BT, CA, CD",
+      "source": "DECISION DE ROGER",
+      "summary": "Ancla del DCF, filas a más de ±15% (OK de Roger 13-dic-2026): ancla del DCF 59,0 -> 19,0 (el ancla llevaba circulante liberado; temporal, ya normalizado en BS)."
+    },
+    {
+      "ticker": "SOM",
+      "date": "2026-12-13",
+      "fields_changed": "BN, BT, CA, CD",
+      "source": "DECISION DE ROGER",
+      "summary": "Ancla del DCF, filas a más de ±15% (OK de Roger 13-dic-2026): ancla del DCF 11,7 -> 18,4 (ciclo medio aproximado; el ancla se había fijado en el suelo del ciclo)."
+    },
+    {
+      "ticker": "JDG",
+      "date": "2026-12-13",
+      "fields_changed": "BN, BS, BT",
+      "source": "DECISION DE ROGER",
+      "summary": "Ancla del DCF, filas a más de ±15% (OK de Roger 13-dic-2026): BS 11,8 -> 20 (FY25 19,8): el 1S26 es el suelo del ciclo, temporal; BD/BF sin escalar."
+    },
+    {
+      "ticker": "EVD",
+      "date": "2026-12-13",
+      "fields_changed": "BD, BF, BN, BT",
+      "source": "DECISION DE ROGER",
+      "summary": "Ancla del DCF, filas a más de ±15% (OK de Roger 13-dic-2026): BD/BF 242.3/445.1 -> 156.8/288.1 (x 0.647), corrección de datos del 2-oct: el 406,9 era otra definición de FCF (regla NIIF 16 aprobada el 6-nov)."
+    },
+    {
+      "ticker": "CBAV",
+      "date": "2026-12-13",
+      "fields_changed": "BD, BF, BN, BT",
+      "source": "DECISION DE ROGER",
+      "summary": "Ancla del DCF, filas a más de ±15% (OK de Roger 13-dic-2026): BD/BF 61.7/101.4 -> 44.5/73.1 (x 0.721), corrección del 1-nov: no restaba arrendamientos; BD/BF se fijaron sobre 46,3 (regla NIIF 16 aprobada el 6-nov)."
+    },
+    {
+      "ticker": "TSM",
+      "date": "2026-12-13",
+      "fields_changed": "BF, BN, BT",
+      "source": "DECISION DE ROGER",
+      "summary": "Ancla del DCF, filas a más de ±15% (OK de Roger 13-dic-2026): solo BF 124456 -> 157946 (mismo crecimiento: x 1.269, FCF de partida 75200 / ancla 59255); mixto: lo estructural sube el alcista, el bajista sigue siendo que lo cíclico desaparezca."
+    },
+    {
+      "ticker": "ABBNE",
+      "date": "2026-12-13",
+      "fields_changed": "BF, BN, BT",
+      "source": "DECISION DE ROGER",
+      "summary": "Ancla del DCF, filas a más de ±15% (OK de Roger 13-dic-2026): solo BF 7329.7 -> 8834.9 (mismo crecimiento: x 1.205, FCF de partida 5224 / ancla 4334); mixto: lo estructural sube el alcista, el bajista sigue siendo que lo cíclico desaparezca."
+    },
+    {
+      "ticker": "HLMA",
+      "date": "2026-12-13",
+      "fields_changed": "BF, BN, BT",
+      "source": "DECISION DE ROGER",
+      "summary": "Ancla del DCF, filas a más de ±15% (OK de Roger 13-dic-2026): solo BF 669.1 -> 788.1 (mismo crecimiento: x 1.178, FCF de partida 429.1 / ancla 364.3); mixto: lo estructural sube el alcista, el bajista sigue siendo que lo cíclico desaparezca."
+    },
+    {
+      "ticker": "FICO",
+      "date": "2026-12-13",
+      "fields_changed": "BF, BN, BT",
+      "source": "DECISION DE ROGER",
+      "summary": "Ancla del DCF, filas a más de ±15% (OK de Roger 13-dic-2026): solo BF 1670 -> 1942 (mismo crecimiento: x 1.163, FCF de partida 848.9 / ancla 730); mixto: lo estructural sube el alcista, el bajista sigue siendo que lo cíclico desaparezca."
+    },
+    {
+      "ticker": "MIPS",
+      "date": "2026-12-13",
+      "fields_changed": "BF, BN, BT",
+      "source": "DECISION DE ROGER",
+      "summary": "Ancla del DCF, filas a más de ±15% (OK de Roger 13-dic-2026): solo BF 213.8 -> 247.6 (mismo crecimiento: x 1.158, FCF de partida 154 / ancla 133); mixto: lo estructural sube el alcista, el bajista sigue siendo que lo cíclico desaparezca."
+    },
+    {
+      "ticker": "TFF",
+      "date": "2026-12-13",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (OK de Roger 13-dic-2026: decisiones sobre las filas a más de ±15% del ancla del DCF)",
+      "summary": "Precios de compra a la TIR exigida (20,0%): MC 0,00 -> 0,00; DCF 0,00 -> 0,00; bajista 0,00 -> 0,00; alcista 0,00 -> 0,00. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "SOM",
+      "date": "2026-12-13",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (OK de Roger 13-dic-2026: decisiones sobre las filas a más de ±15% del ancla del DCF)",
+      "summary": "Precios de compra a la TIR exigida (14,0%): MC 285,34 -> 285,34; DCF 316,33 -> 289,35; bajista 232,18 -> 216,59; alcista 417,30 -> 376,24. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "JDG",
+      "date": "2026-12-13",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (OK de Roger 13-dic-2026: decisiones sobre las filas a más de ±15% del ancla del DCF)",
+      "summary": "Precios de compra a la TIR exigida (12,5%): MC 3.886,18 -> 3.886,18; DCF 3.984,18 -> 4.247,90; bajista 1.889,85 -> 2.114,61; alcista 6.742,75 -> 7.049,39. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "EVD",
+      "date": "2026-12-13",
+      "fields_changed": "BV, BW, BX, BY, BZ, CA, CB, CC, CD",
+      "source": "tir_exigida.py --solo (OK de Roger 13-dic-2026: decisiones sobre las filas a más de ±15% del ancla del DCF)",
+      "summary": "Precios de compra a la TIR exigida (13,0%): MC 30,33 -> 20,05; DCF 30,15 -> 21,78; bajista 20,76 -> 15,53; alcista 41,72 -> 29,45. Recalculados con lo que dice hoy la fila. Ancla del DCF renovada (CA-CD): BD/BF nuevos."
+    },
+    {
+      "ticker": "CBAV",
+      "date": "2026-12-13",
+      "fields_changed": "BV, BW, BX, BY, BZ, CA, CB, CC, CD",
+      "source": "tir_exigida.py --solo (OK de Roger 13-dic-2026: decisiones sobre las filas a más de ±15% del ancla del DCF)",
+      "summary": "Precios de compra a la TIR exigida (14,0%): MC 36,99 -> 27,05; DCF 40,50 -> 31,79; bajista 28,59 -> 22,81; alcista 54,68 -> 42,48. Recalculados con lo que dice hoy la fila. Ancla del DCF renovada (CA-CD): BD/BF nuevos."
+    },
+    {
+      "ticker": "TSM",
+      "date": "2026-12-13",
+      "fields_changed": "BV, BW, BX, BY, BZ, CA, CB, CC, CD",
+      "source": "tir_exigida.py --solo (OK de Roger 13-dic-2026: decisiones sobre las filas a más de ±15% del ancla del DCF)",
+      "summary": "Precios de compra a la TIR exigida (13,0%): MC 203,85 -> 228,27; DCF 208,65 -> 228,31; bajista 160,91 -> 153,65; alcista 262,85 -> 320,67. Recalculados con lo que dice hoy la fila. Ancla del DCF renovada (CA-CD): BD/BF nuevos."
+    },
+    {
+      "ticker": "ABBNE",
+      "date": "2026-12-13",
+      "fields_changed": "BV, BW, BX, BY, BZ, CA, CB, CC, CD",
+      "source": "tir_exigida.py --solo (OK de Roger 13-dic-2026: decisiones sobre las filas a más de ±15% del ancla del DCF)",
+      "summary": "Precios de compra a la TIR exigida (12,5%): MC 29,70 -> 32,52; DCF 26,32 -> 28,53; bajista 19,23 -> 18,44; alcista 34,41 -> 40,84. Recalculados con lo que dice hoy la fila. Ancla del DCF renovada (CA-CD): BD/BF nuevos."
+    },
+    {
+      "ticker": "HLMA",
+      "date": "2026-12-13",
+      "fields_changed": "BV, BW, BX, BY, BZ, CA, CB, CC, CD",
+      "source": "tir_exigida.py --solo (OK de Roger 13-dic-2026: decisiones sobre las filas a más de ±15% del ancla del DCF)",
+      "summary": "Precios de compra a la TIR exigida (11,0%): MC 1.839,69 -> 2.004,44; DCF 1.474,49 -> 1.595,34; bajista 998,88 -> 952,75; alcista 2.023,01 -> 2.382,43. Recalculados con lo que dice hoy la fila. Ancla del DCF renovada (CA-CD): BD/BF nuevos."
+    },
+    {
+      "ticker": "FICO",
+      "date": "2026-12-13",
+      "fields_changed": "BV, BW, BX, BY, BZ, CA, CB, CC, CD",
+      "source": "tir_exigida.py --solo (OK de Roger 13-dic-2026: decisiones sobre las filas a más de ±15% del ancla del DCF)",
+      "summary": "Precios de compra a la TIR exigida (12,5%): MC 480,35 -> 526,92; DCF 294,81 -> 335,27; bajista 57,59 -> 49,03; alcista 612,07 -> 736,35. Recalculados con lo que dice hoy la fila. Ancla del DCF renovada (CA-CD): BD/BF nuevos."
+    },
+    {
+      "ticker": "MIPS",
+      "date": "2026-12-13",
+      "fields_changed": "BV, BW, BX, BY, BZ, CA, CB, CC, CD",
+      "source": "tir_exigida.py --solo (OK de Roger 13-dic-2026: decisiones sobre las filas a más de ±15% del ancla del DCF)",
+      "summary": "Precios de compra a la TIR exigida (14,0%): MC 40,35 -> 44,01; DCF 27,99 -> 31,19; bajista 8,25 -> 8,25; alcista 56,18 -> 65,61. Recalculados con lo que dice hoy la fila. Ancla del DCF renovada (CA-CD): BD/BF nuevos."
+    },
+    {
       "ticker": "ANT",
       "date": "2026-12-12",
       "fields_changed": "BV, BW, BX, BY, BZ",
@@ -865,6 +1005,279 @@
       "fields_changed": "BV, BW, BX, BY, BZ",
       "source": "tir_exigida.py --solo (Roger 12-dic: LTM de WOSG con lo general del 1S FY27; FCF 111,8 con el método del 8-sep (corrige 122,8))",
       "summary": "Precios de compra a la TIR exigida (16,5%): MC 263,80 -> 263,80; DCF 351,61 -> 350,72; bajista 238,72 -> 235,68; alcista 490,37 -> 492,44. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "TODAS",
+      "date": "2026-12-12",
+      "fields_changed": "CA, CB, CC, CD",
+      "source": "ancla_dcf.py --inicial",
+      "summary": "Alta del ancla del DCF (decisión de Roger, 12-dic-2026, opción B): FCF de partida del día en que se fijaron BD/BF, sacado del historial del Excel (git y copias). 40 filas con el FCF de hoy distinto del ancla."
+    },
+    {
+      "ticker": "DNP",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (12,0%): MC 9,23 -> 9,23; DCF 10,02 -> 8,96; bajista 6,38 -> 5,64; alcista 13,99 -> 13,07. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "JDG",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (12,5%): MC 3.886,18 -> 3.886,18; DCF 4.436,92 -> 3.984,18; bajista 2.284,74 -> 1.889,85; alcista 6.929,03 -> 6.742,75. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "SOM",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (14,0%): MC 278,67 -> 285,34; DCF 282,58 -> 316,33; bajista 211,53 -> 232,18; alcista 367,44 -> 417,30. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "EVD",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (13,0%): MC 30,33 -> 30,33; DCF 33,07 -> 30,15; bajista 22,30 -> 20,76; alcista 46,40 -> 41,72. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "CBAV",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (14,0%): MC 36,99 -> 36,99; DCF 44,26 -> 40,50; bajista 31,32 -> 28,59; alcista 58,20 -> 54,68. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "VID",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (12,0%): MC 47,96 -> 47,96; DCF 59,79 -> 55,18; bajista 42,25 -> 39,32; alcista 79,98 -> 73,40. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "FICO",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (12,5%): MC 480,35 -> 480,35; DCF 274,63 -> 294,81; bajista 49,03 -> 57,59; alcista 575,70 -> 612,07. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "TSM",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (13,0%): MC 203,85 -> 203,85; DCF 197,64 -> 208,65; bajista 153,65 -> 160,91; alcista 247,51 -> 262,85. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "NVDA",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (11,0%): MC 138,57 -> 138,57; DCF 106,93 -> 112,59; bajista 73,14 -> 76,48; alcista 147,05 -> 155,53. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "HLMA",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (11,0%): MC 1.839,69 -> 1.839,69; DCF 1.401,54 -> 1.474,49; bajista 952,75 -> 998,88; alcista 1.918,57 -> 2.023,01. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "ABBNE",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (12,5%): MC 28,78 -> 29,70; DCF 24,39 -> 26,32; bajista 17,92 -> 19,23; alcista 31,77 -> 34,41. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "RBT",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (12,5%): MC 602,90 -> 602,90; DCF 456,21 -> 476,18; bajista 283,31 -> 294,13; alcista 668,44 -> 699,99. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "MIPS",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (14,0%): MC 40,35 -> 40,35; DCF 26,87 -> 27,99; bajista 8,25 -> 8,25; alcista 53,72 -> 56,18. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "WOSG",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (16,5%): MC 263,80 -> 263,80; DCF 350,72 -> 363,24; bajista 235,68 -> 242,29; alcista 492,44 -> 512,57. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "ROKO B",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (12,5%): MC 1.111,88 -> 1.111,88; DCF 671,47 -> 649,49; bajista 353,20 -> 340,53; alcista 1.053,15 -> 1.019,72. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (10,0%): MC 179,13 -> 179,13; DCF 165,77 -> 160,83; bajista 82,15 -> 75,49; alcista 269,90 -> 269,90. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "LIFCO B",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (10,5%): MC 164,15 -> 164,15; DCF 149,46 -> 153,06; bajista 89,56 -> 91,56; alcista 222,26 -> 227,85. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "RAA",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (10,5%): MC 404,09 -> 404,09; DCF 408,30 -> 400,80; bajista 302,59 -> 297,90; alcista 530,77 -> 519,96. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "COST",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (10,0%): MC 441,12 -> 441,12; DCF 363,65 -> 368,60; bajista 284,95 -> 288,27; alcista 451,72 -> 458,53. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "VLTO",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (11,0%): MC 58,46 -> 58,46; DCF 60,54 -> 61,36; bajista 42,19 -> 42,71; alcista 81,72 -> 82,90. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "KSPI",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (14,0%): MC 75,11 -> 76,52; DCF 127,01 -> 131,12; bajista 56,96 -> 59,08; alcista 230,76 -> 235,08. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "SPOT",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (12,0%): MC 291,69 -> 284,88; DCF 266,99 -> 257,71; bajista 213,71 -> 206,68; alcista 327,09 -> 315,24. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "IP",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (13,0%): MC 27,14 -> 27,14; DCF 25,29 -> 25,01; bajista 12,78 -> 12,66; alcista 42,28 -> 41,74. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "BN",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (10,0%): MC 40,71 -> 40,71; DCF 40,42 -> 40,88; bajista 23,09 -> 23,34; alcista 61,71 -> 62,43. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "GRMN",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (11,0%): MC 154,85 -> 154,85; DCF 143,73 -> 142,47; bajista 106,49 -> 105,73; alcista 187,44 -> 185,59. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "SAP",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (12,0%): MC 98,42 -> 98,42; DCF 88,47 -> 89,16; bajista 61,53 -> 61,94; alcista 120,51 -> 121,56. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "NTO",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (11,0%): MC 25,25 -> 25,46; DCF 29,63 -> 30,11; bajista 21,95 -> 22,26; alcista 39,28 -> 40,00. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "PRY",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (12,0%): MC 58,84 -> 58,84; DCF 56,69 -> 56,25; bajista 22,03 -> 20,29; alcista 99,61 -> 99,61. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "ZS",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (14,0%): MC 41,60 -> 41,60; DCF 45,40 -> 45,72; bajista 17,60 -> 17,79; alcista 95,34 -> 95,34. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "DSGX",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (9,5%): MC 86,26 -> 86,26; DCF 70,05 -> 70,54; bajista 39,53 -> 39,75; alcista 110,36 -> 111,21. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "RCL",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (18,0%): MC 70,91 -> 70,91; DCF 72,19 -> 72,65; bajista 31,38 -> 31,66; alcista 120,31 -> 121,00. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "CHKP",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (15,0%): MC 74,01 -> 74,01; DCF 104,77 -> 105,27; bajista 85,34 -> 85,81; alcista 126,77 -> 127,31. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "CRWD",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (11,0%): MC 22,58 -> 22,58; DCF 24,08 -> 24,21; bajista 10,33 -> 10,87; alcista 44,56 -> 44,56. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "NFLX",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (12,5%): MC 41,26 -> 41,26; DCF 32,62 -> 32,76; bajista 24,50 -> 24,59; alcista 41,74 -> 41,92. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "FERG",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (13,0%): MC 118,23 -> 118,23; DCF 131,32 -> 131,78; bajista 84,74 -> 86,61; alcista 179,88 -> 179,88. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "UBER",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (15,5%): MC 53,83 -> 53,83; DCF 45,16 -> 45,28; bajista 20,95 -> 21,04; alcista 79,29 -> 79,29. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "VEEV",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (10,5%): MC 163,79 -> 163,79; DCF 163,82 -> 164,22; bajista 109,26 -> 109,43; alcista 236,99 -> 237,72. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "ABNB",
+      "date": "2026-12-12",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (ancla del DCF, opción B de Roger (12-dic); en SOM, ABBNE, KSPI, SPOT y NTO también el tipo de cambio de hoy)",
+      "summary": "Precios de compra a la TIR exigida (12,0%): MC 102,40 -> 102,40; DCF 97,06 -> 96,94; bajista 66,34 -> 66,27; alcista 135,85 -> 135,63. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
     },
     {
       "ticker": "VEEV",
