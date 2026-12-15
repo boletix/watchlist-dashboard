@@ -1,76 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-13T10:09:55+00:00",
-    "n_alerts": 5,
+    "generated_at": "2026-12-15T03:56:09+00:00",
+    "n_alerts": 0,
     "by_severity": {
-      "high": 5,
+      "high": 0,
       "medium": 0,
       "low": 0
     }
   },
-  "alerts": [
-    {
-      "type": "hunting_ground_entry",
-      "severity": "high",
-      "ticker": "ADYEN",
-      "name": "ADYEN",
-      "category": "Fintech",
-      "message": "ADYEN entered Hunting Ground (rating 7.80, EV/FCF 19.2x)",
-      "metrics": {
-        "rating_composite": 7.8,
-        "ev_fcf": 19.162142076502736,
-        "irr_best": 0.2195929635184215
-      }
-    },
-    {
-      "type": "best_irr_crossed_25",
-      "severity": "high",
-      "ticker": "CSU",
-      "name": "CSU",
-      "category": "Vertical Saas",
-      "message": "CSU Best IRR crossed 25% (23.2% → 25.1%)",
-      "metrics": {
-        "from": 0.2320692843834764,
-        "to": 0.25106512610135234
-      }
-    },
-    {
-      "type": "best_irr_crossed_25",
-      "severity": "high",
-      "ticker": "FICO",
-      "name": "FICO",
-      "category": "Vertical Saas",
-      "message": "FICO Best IRR crossed 25% (20.9% → 28.3%)",
-      "metrics": {
-        "from": 0.2085142643551703,
-        "to": 0.28262823022476424
-      }
-    },
-    {
-      "type": "asymmetry_improved",
-      "severity": "high",
-      "ticker": "NKE",
-      "name": "NKE",
-      "category": "Consumo",
-      "message": "NKE now has favorable IRR asymmetry (best 20.1%, worst -4.7%)",
-      "metrics": {
-        "irr_best": 0.200524271437041,
-        "irr_worst": -0.04653795371187108,
-        "irr_asymmetry_ratio": 4.9412445029782415
-      }
-    },
-    {
-      "type": "asymmetry_improved",
-      "severity": "high",
-      "ticker": "NVDA",
-      "name": "NVDA",
-      "category": "IA",
-      "message": "NVDA now has favorable IRR asymmetry (best 22.2%, worst 1.1%)",
-      "metrics": {
-        "irr_best": 0.22233004515664678,
-        "irr_worst": 0.010899498493062376,
-        "irr_asymmetry_ratio": 4.228610933271688
-      }
-    }
-  ]
+  "alerts": []
 }

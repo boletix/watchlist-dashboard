@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated_at": "2026-12-13T10:10:56+00:00",
+  "generated_at": "2026-12-15T03:56:53+00:00",
   "n_tickers": 75,
   "days_back": 10,
-  "n_documents": 3,
+  "n_documents": 7,
   "n_calendar_drift": 14,
   "n_financial_drift": 27,
   "n_errors": 0,
@@ -11,37 +11,81 @@
  },
  "documents": [
   {
-   "id": "news:995e49ca-09d9-3373-8245-559de8a6feea",
+   "id": "news:39310915-7448-36c2-8ad7-5bcb531f05d9",
    "source": "Noticias",
    "form": "noticia",
-   "title": "Costco CEO reveals a surprising twist in its latest sales growth",
-   "date": "2026-12-12",
-   "url": "https://www.thestreet.com/retail/costco-ceo-reveals-boost-from-tech-outages-latest-sales-growth",
+   "title": "Zscaler CEO Chaudhry on Crowdstrike Deal",
+   "date": "2026-12-14",
+   "url": "https://finance.yahoo.com/video/zscaler-ceo-chaudhry-crowdstrike-deal-224343945.html",
+   "priority": "media",
+   "ticker": "ZS",
+   "name": "ZS"
+  },
+  {
+   "id": "sec:0001477333-26-000063:8-K",
+   "source": "SEC EDGAR",
+   "form": "8-K",
+   "title": "Hecho relevante — 8-K",
+   "date": "2026-12-14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm",
+   "priority": "media",
+   "ticker": "NET",
+   "name": "NET"
+  },
+  {
+   "id": "news:dffb7e1e-21f0-3377-bb1c-05a4f3618937",
+   "source": "Noticias",
+   "form": "noticia",
+   "title": "Can Acquisitions and Margin Expansion Unlock U.S. Physical Therapy’s (USPH) Further Earnings Growth?",
+   "date": "2026-12-14",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/acquisitions-margin-expansion-unlock-u-154446959.html",
+   "priority": "media",
+   "ticker": "USPH",
+   "name": "USPH"
+  },
+  {
+   "id": "news:e8b5ddcb-61bc-33d4-8954-7aba714a00f3",
+   "source": "Noticias",
+   "form": "noticia",
+   "title": "Costco’s CFO just warned which big-ticket items are getting pricier",
+   "date": "2026-12-15",
+   "url": "https://www.thestreet.com/retail/costco-cfo-warned-furniture-mattresses-electronics-prices-rising",
    "priority": "media",
    "ticker": "COST",
    "name": "COST"
   },
   {
-   "id": "news:d6aec331-72ca-3ffd-9ce1-64ba41a7ec47",
+   "id": "news:21a7ac09-48de-336f-8230-4df418efeb89",
    "source": "Noticias",
    "form": "noticia",
-   "title": "Costco's $30 Dividend Is Paid—Now Investors May Get a Better Entry Point",
-   "date": "2026-12-12",
-   "url": "https://www.marketbeat.com/articles/costcos-30-dividend-is-paidnow-investors-may-get-a-better-entry-point/?utm_source=yahoofinance&utm_medium=yahoofinance",
+   "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight As Oracle Results Lift Sentiment Ahead Of PPI Data — ORCL, NFLX, NVAX, USAR Stocks In Focus",
+   "date": "2026-12-15",
+   "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-climb-overnight-as-oracle-results-lift-sentiment-ahead-of-ppi-data-orcl-nflx-nvax-usar-stocks-in-focus/cN5UVsdRaG3",
    "priority": "media",
-   "ticker": "COST",
-   "name": "COST"
+   "ticker": "NFLX",
+   "name": "NFLX"
   },
   {
-   "id": "news:2312a33e-7155-33b0-a599-435faccec9cb",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "Spotify Cuts 5% of Staff as Its Co-CEOs Face the Industry’s “Biggest Shift Since Piracy.” Margins Should Benefit",
-   "date": "2026-12-12",
-   "url": "https://www.tikr.com/blog/spotify-cuts-5-of-staff-as-its-co-ceos-face-the-industrys-biggest-shift-since-piracy-margins-should-benefit?ref=yahoofinance&tlnk=yf-261212-7ph86vqx",
-   "priority": "media",
+   "id": "sec:0001140361-26-048024:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1639920/000114036126048024/xslF345X06/form4.xml",
+   "priority": "baja",
    "ticker": "SPOT",
    "name": "SPOT"
+  },
+  {
+   "id": "sec:0001697820-26-000014:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-14",
+   "url": "https://www.sec.gov/Archives/edgar/data/884887/000169782026000014/xslF345X06/wk-form4_1797283354.xml",
+   "priority": "baja",
+   "ticker": "RCL",
+   "name": "RCL"
   }
  ],
  "financial_drift": [
