@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated_at": "2026-12-16T03:04:58+00:00",
+  "generated_at": "2026-12-16T18:13:51+00:00",
   "n_tickers": 75,
   "days_back": 10,
-  "n_documents": 8,
+  "n_documents": 4,
   "n_calendar_drift": 13,
   "n_financial_drift": 27,
   "n_errors": 0,
@@ -11,92 +11,48 @@
  },
  "documents": [
   {
-   "id": "sec:0000789019-26-000292:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
-   "date": "2026-12-15",
-   "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000292/xslF345X06/form4.xml",
-   "priority": "baja",
-   "ticker": "MSFT",
-   "name": "MSFT"
+   "id": "news:71437837-5abc-31ed-9661-b1d1fac4d332",
+   "source": "Noticias",
+   "form": "noticia",
+   "title": "Costco’s Dividend Yield Reads 11.6% After a $30 Special. Can Its Free Cash Flow Keep Paying the Regular Check?",
+   "date": "2026-12-16",
+   "url": "https://www.tikr.com/blog/costco-dividend-yield-30-dollar-special-dividend?ref=yahoofinancedividend&tlnk=yf-261216-vw8vw7m2",
+   "priority": "media",
+   "ticker": "COST",
+   "name": "COST"
   },
   {
-   "id": "sec:0000789019-26-000291:4",
+   "id": "sec:0001046179-26-000876:6-K",
    "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
-   "date": "2026-12-15",
-   "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000291/xslF345X06/form4.xml",
-   "priority": "baja",
-   "ticker": "MSFT",
-   "name": "MSFT"
+   "form": "6-K",
+   "title": "Hecho relevante (extranjero) — 6-K",
+   "date": "2026-12-16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000876/tsmcazagm20261216.htm",
+   "priority": "media",
+   "ticker": "TSM",
+   "name": "TSM"
   },
   {
-   "id": "sec:0001104659-26-137491:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — OWNERSHIP DOCUMENT",
-   "date": "2026-12-15",
-   "url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926137491/xslF345X06/tm2632008-5_4seq1.xml",
-   "priority": "baja",
-   "ticker": "BN",
-   "name": "BN"
+   "id": "news:a0630b9d-87f4-3cfa-80fc-7a9184878e01",
+   "source": "Noticias",
+   "form": "noticia",
+   "title": "‘Immense Market Demand for Advanced Silicon,’ Says TSMC CEO C.C. Wei. Taiwan Semiconductor Just Rose 3% as Goldman Sachs Lifts Its Target to $700",
+   "date": "2026-12-16",
+   "url": "https://247wallst.com/investing/2026/12/16/immense-market-demand-for-advanced-silicon-says-tsmc-ceo-c-c-wei-taiwan-semiconductor-just-rose-3-as-goldman-sachs-lifts-its-target-to-700/",
+   "priority": "media",
+   "ticker": "TSM",
+   "name": "TSM"
   },
   {
-   "id": "sec:0001104659-26-137490:4",
+   "id": "sec:0001193125-26-498698:8-K",
    "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — OWNERSHIP DOCUMENT",
-   "date": "2026-12-15",
-   "url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926137490/xslF345X06/tm2632008-4_4seq1.xml",
-   "priority": "baja",
-   "ticker": "BN",
-   "name": "BN"
-  },
-  {
-   "id": "sec:0001104659-26-137489:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — OWNERSHIP DOCUMENT",
-   "date": "2026-12-15",
-   "url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926137489/xslF345X06/tm2632008-3_4seq1.xml",
-   "priority": "baja",
-   "ticker": "BN",
-   "name": "BN"
-  },
-  {
-   "id": "sec:0001104659-26-137488:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — OWNERSHIP DOCUMENT",
-   "date": "2026-12-15",
-   "url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926137488/xslF345X06/tm2632008-2_4seq1.xml",
-   "priority": "baja",
-   "ticker": "BN",
-   "name": "BN"
-  },
-  {
-   "id": "sec:0001104659-26-137487:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — OWNERSHIP DOCUMENT",
-   "date": "2026-12-15",
-   "url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926137487/xslF345X06/tm2632008-1_4seq1.xml",
-   "priority": "baja",
-   "ticker": "BN",
-   "name": "BN"
-  },
-  {
-   "id": "sec:0001778564-26-000232:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — Operacion de un insider",
-   "date": "2026-12-15",
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000232/xslF345X06/form4-12152026_081202.xml",
-   "priority": "baja",
-   "ticker": "CRWD",
-   "name": "CRWD"
+   "form": "8-K",
+   "title": "Hecho relevante — 8-K",
+   "date": "2026-12-16",
+   "url": "https://www.sec.gov/Archives/edgar/data/2128626/000119312526498698/d194296d8k.htm",
+   "priority": "media",
+   "ticker": "VYLR",
+   "name": "VYLR"
   }
  ],
  "financial_drift": [
