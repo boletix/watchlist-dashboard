@@ -1,91 +1,102 @@
 {
  "meta": {
-  "generated_at": "2026-12-15T03:56:53+00:00",
+  "generated_at": "2026-12-16T03:04:58+00:00",
   "n_tickers": 75,
   "days_back": 10,
-  "n_documents": 7,
-  "n_calendar_drift": 14,
+  "n_documents": 8,
+  "n_calendar_drift": 13,
   "n_financial_drift": 27,
   "n_errors": 0,
   "seeded": false
  },
  "documents": [
   {
-   "id": "news:39310915-7448-36c2-8ad7-5bcb531f05d9",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "Zscaler CEO Chaudhry on Crowdstrike Deal",
-   "date": "2026-12-14",
-   "url": "https://finance.yahoo.com/video/zscaler-ceo-chaudhry-crowdstrike-deal-224343945.html",
-   "priority": "media",
-   "ticker": "ZS",
-   "name": "ZS"
-  },
-  {
-   "id": "sec:0001477333-26-000063:8-K",
-   "source": "SEC EDGAR",
-   "form": "8-K",
-   "title": "Hecho relevante — 8-K",
-   "date": "2026-12-14",
-   "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm",
-   "priority": "media",
-   "ticker": "NET",
-   "name": "NET"
-  },
-  {
-   "id": "news:dffb7e1e-21f0-3377-bb1c-05a4f3618937",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "Can Acquisitions and Margin Expansion Unlock U.S. Physical Therapy’s (USPH) Further Earnings Growth?",
-   "date": "2026-12-14",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/acquisitions-margin-expansion-unlock-u-154446959.html",
-   "priority": "media",
-   "ticker": "USPH",
-   "name": "USPH"
-  },
-  {
-   "id": "news:e8b5ddcb-61bc-33d4-8954-7aba714a00f3",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "Costco’s CFO just warned which big-ticket items are getting pricier",
-   "date": "2026-12-15",
-   "url": "https://www.thestreet.com/retail/costco-cfo-warned-furniture-mattresses-electronics-prices-rising",
-   "priority": "media",
-   "ticker": "COST",
-   "name": "COST"
-  },
-  {
-   "id": "news:21a7ac09-48de-336f-8230-4df418efeb89",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight As Oracle Results Lift Sentiment Ahead Of PPI Data — ORCL, NFLX, NVAX, USAR Stocks In Focus",
-   "date": "2026-12-15",
-   "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-climb-overnight-as-oracle-results-lift-sentiment-ahead-of-ppi-data-orcl-nflx-nvax-usar-stocks-in-focus/cN5UVsdRaG3",
-   "priority": "media",
-   "ticker": "NFLX",
-   "name": "NFLX"
-  },
-  {
-   "id": "sec:0001140361-26-048024:4",
+   "id": "sec:0000789019-26-000292:4",
    "source": "SEC EDGAR",
    "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-14",
-   "url": "https://www.sec.gov/Archives/edgar/data/1639920/000114036126048024/xslF345X06/form4.xml",
+   "title": "Operacion de un insider — STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
+   "date": "2026-12-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000292/xslF345X06/form4.xml",
    "priority": "baja",
-   "ticker": "SPOT",
-   "name": "SPOT"
+   "ticker": "MSFT",
+   "name": "MSFT"
   },
   {
-   "id": "sec:0001697820-26-000014:4",
+   "id": "sec:0000789019-26-000291:4",
    "source": "SEC EDGAR",
    "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-14",
-   "url": "https://www.sec.gov/Archives/edgar/data/884887/000169782026000014/xslF345X06/wk-form4_1797283354.xml",
+   "title": "Operacion de un insider — STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
+   "date": "2026-12-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000291/xslF345X06/form4.xml",
    "priority": "baja",
-   "ticker": "RCL",
-   "name": "RCL"
+   "ticker": "MSFT",
+   "name": "MSFT"
+  },
+  {
+   "id": "sec:0001104659-26-137491:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — OWNERSHIP DOCUMENT",
+   "date": "2026-12-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926137491/xslF345X06/tm2632008-5_4seq1.xml",
+   "priority": "baja",
+   "ticker": "BN",
+   "name": "BN"
+  },
+  {
+   "id": "sec:0001104659-26-137490:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — OWNERSHIP DOCUMENT",
+   "date": "2026-12-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926137490/xslF345X06/tm2632008-4_4seq1.xml",
+   "priority": "baja",
+   "ticker": "BN",
+   "name": "BN"
+  },
+  {
+   "id": "sec:0001104659-26-137489:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — OWNERSHIP DOCUMENT",
+   "date": "2026-12-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926137489/xslF345X06/tm2632008-3_4seq1.xml",
+   "priority": "baja",
+   "ticker": "BN",
+   "name": "BN"
+  },
+  {
+   "id": "sec:0001104659-26-137488:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — OWNERSHIP DOCUMENT",
+   "date": "2026-12-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926137488/xslF345X06/tm2632008-2_4seq1.xml",
+   "priority": "baja",
+   "ticker": "BN",
+   "name": "BN"
+  },
+  {
+   "id": "sec:0001104659-26-137487:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — OWNERSHIP DOCUMENT",
+   "date": "2026-12-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926137487/xslF345X06/tm2632008-1_4seq1.xml",
+   "priority": "baja",
+   "ticker": "BN",
+   "name": "BN"
+  },
+  {
+   "id": "sec:0001778564-26-000232:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — Operacion de un insider",
+   "date": "2026-12-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000232/xslF345X06/form4-12152026_081202.xml",
+   "priority": "baja",
+   "ticker": "CRWD",
+   "name": "CRWD"
   }
  ],
  "financial_drift": [
@@ -554,13 +565,6 @@
    "delta_days": 63
   },
   {
-   "ticker": "VYLR",
-   "excel": "2027-02-04",
-   "market": "2027-03-03",
-   "estimated": false,
-   "delta_days": 27
-  },
-  {
    "ticker": "HOME",
    "excel": "2027-01-20",
    "market": "2027-02-25",
@@ -839,13 +843,6 @@
    "ticker": "RBT",
    "accion": "Corregir la fecha de proximos resultados",
    "motivo": "El Excel dice 2027-02-11 y el mercado dice 2027-04-15 (63 dias de diferencia) — la del Excel era una estimacion",
-   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
-   "urls": []
-  },
-  {
-   "ticker": "VYLR",
-   "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2027-02-04 y el mercado dice 2027-03-03 (27 dias de diferencia)",
    "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
    "urls": []
   },
