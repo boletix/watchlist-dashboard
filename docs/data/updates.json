@@ -1,6 +1,6 @@
 {
   "meta": {
-    "n_updates": 583,
+    "n_updates": 587,
     "source_sheet": "Updates Log",
     "source_file": "watchlist_ratings.xlsx"
   },
@@ -837,6 +837,34 @@
       "fields_changed": "T (R2 Financials); AH (R3 Financing Source)",
       "source": "Deep dive completo del 25-ago-2026",
       "summary": "Spotify. R2 Financials 13 -> 15 y R3 Financing Source 2 -> 4. Ha demostrado lo que tenia que demostrar: que el apalancamiento operativo existia. De perdidas estructurales a un resultado operativo de 2.653 M EUR (14,6% de margen), un FCF de 3.267 (18% de margen) y un ROIC del 24%, con 6.519 M EUR de CAJA NETA. Ya no depende de nadie para financiarse. LA LECCION QUE HAY QUE LLEVARSE AL RESTO DEL LIBRO: la tesis del Drive fijaba el caso alcista en 380 $ y la accion esta en 550,72 $; fallo en una unica variable, el margen, y ella misma la habia senalado como su punto debil (los margenes operativos me generan dudas, el apalancamiento operativo es poco visible). En negocios con base de costes fija grande y margen bruto creciente, el apalancamiento operativo NO es lineal: es explosivo al cruzar el umbral de rentabilidad. Mismo error que en Airbnb (11% proyectado, 20,8% real). Y es lo que puede estar pasando AHORA con SentinelOne, que acaba de cruzar a operativo no-GAAP positivo. NO se sube MOAT ni Concentration: Spotify no es dueno de lo que vende y tres discograficas pueden decidir su margen; el -2 de concentracion esta bien puesto."
+    },
+    {
+      "ticker": "KIST",
+      "date": "2026-12-20",
+      "fields_changed": "BD, BF, BH, BI, BN, BT",
+      "source": "DECISION DE ROGER",
+      "summary": "Valoracion (OK de Roger, 20-dic-2026). FCF 2031 91,8 -> 100,7 M$ (Brent 70) y 115,3 -> 125,2 M$ (Brent 80); multiplos 4,66 -> 4,67 y 5,48 -> 5,35. Espejo del modelo por activos v6: al cerrarse la compra de Abbey y Baker (RNS 14-dic-2026), su produccion neta en 2031 pasa de 4,0 a 5,0 miles de boepd (pico de ~5.500). Por escenario: +23,2 ingresos -2,4 opex -11,9 impuestos a 70 $; +25,5 -2,4 -13,3 a 80 $. Los multiplos son los que reproducen el valor del modelo (347,5 p y 534 p), no una opinion. Sin publicar por la compania: el capex neto (~100 M$, estimacion; a 150 la TIR baja del 10,6% al 9,0%). Se revisa con la actualizacion de enero."
+    },
+    {
+      "ticker": "KIST",
+      "date": "2026-12-20",
+      "fields_changed": "BV, BW, BX, BY, BZ, CA, CB, CC, CD",
+      "source": "tir_exigida.py --solo (OK de Roger, 20-dic-2026)",
+      "summary": "Precios de compra a la TIR exigida (18,0%): MC 159,21 -> 184,00; DCF 421,83 -> 472,32; bajista 364,28 -> 407,71; alcista 482,82 -> 539,73. Recalculados con lo que dice hoy la fila. Ancla del DCF renovada (CA-CD): BD/BF nuevos."
+    },
+    {
+      "ticker": "NKE",
+      "date": "2026-12-19",
+      "fields_changed": "AP, AQ, AV, BN, BO, BP, BT",
+      "source": "8-K del 2T FY27 (17-dic-2026), Ex. 99.1",
+      "summary": "Resultados 2T FY27, solo hechos: caja 8.368 -> 7.088; deuda 7.893 -> 6.863; ventas LTM 45.891 -> 44.487; BO 17/12/2026; BP 30/03/2027 (estimada). Sin cambio de BD/BF, multiplos ni pesos."
+    },
+    {
+      "ticker": "LOTB",
+      "date": "2026-12-19",
+      "fields_changed": "BP, BT",
+      "source": "Calendario financiero de lotusbakeries.com",
+      "summary": "Fecha del anual 2026: 25/02/2027 -> 05/02/2027."
     },
     {
       "ticker": "TFF",
