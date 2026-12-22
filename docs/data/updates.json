@@ -1,6 +1,6 @@
 {
   "meta": {
-    "n_updates": 587,
+    "n_updates": 589,
     "source_sheet": "Updates Log",
     "source_file": "watchlist_ratings.xlsx"
   },
@@ -837,6 +837,20 @@
       "fields_changed": "T (R2 Financials); AH (R3 Financing Source)",
       "source": "Deep dive completo del 25-ago-2026",
       "summary": "Spotify. R2 Financials 13 -> 15 y R3 Financing Source 2 -> 4. Ha demostrado lo que tenia que demostrar: que el apalancamiento operativo existia. De perdidas estructurales a un resultado operativo de 2.653 M EUR (14,6% de margen), un FCF de 3.267 (18% de margen) y un ROIC del 24%, con 6.519 M EUR de CAJA NETA. Ya no depende de nadie para financiarse. LA LECCION QUE HAY QUE LLEVARSE AL RESTO DEL LIBRO: la tesis del Drive fijaba el caso alcista en 380 $ y la accion esta en 550,72 $; fallo en una unica variable, el margen, y ella misma la habia senalado como su punto debil (los margenes operativos me generan dudas, el apalancamiento operativo es poco visible). En negocios con base de costes fija grande y margen bruto creciente, el apalancamiento operativo NO es lineal: es explosivo al cruzar el umbral de rentabilidad. Mismo error que en Airbnb (11% proyectado, 20,8% real). Y es lo que puede estar pasando AHORA con SentinelOne, que acaba de cruzar a operativo no-GAAP positivo. NO se sube MOAT ni Concentration: Spotify no es dueno de lo que vende y tres discograficas pueden decidir su margen; el -2 de concentracion esta bien puesto."
+    },
+    {
+      "ticker": "COST",
+      "date": "2026-12-22",
+      "fields_changed": "AP, AQ, AS, AT, AU, AV, BQ, BR, BS, BN, BT",
+      "source": "10-Q 1T FY27 (SEC XBRL), OK de Roger",
+      "summary": "10-Q 1T FY27 (OK de Roger, 22-12-2026): 10-Q 0000909832-26-000185 (16-dic; trimestre a 22-nov-2026). LTM = FY26 + 1T FY27 - 1T FY26. Ingresos 303.154 -> 311.614; caja 21.301 -> 9.884 (22.333 + 865 de inversiones - 13.314 de dividendo extraordinario pendiente de pago a 22-nov); deuda 6.162 -> 6.161; FCF 8.458 -> 8.538 (OCF 16.555 - capex 7.089 - SBC 928); capex de crecimiento 3.761 -> 4.351 (7.089 - D&A 2.738); FCF normalizado 12.219 -> 12.889; NOPAT 8.799,8 -> 9.161,8; EBITDA 14.359 -> 14.880. Sin cambio: BD/BF, BH/BI, ratings. Anexo: Inversion Roger/Costco/COST_Anexo_10-Q_1T-FY27_2026-12-20.md. Ademas, Framework Notes A79 (regla de liquidez con la TIR exigida) y A83 (avisos al 22-dic)."
+    },
+    {
+      "ticker": "COST",
+      "date": "2026-12-22",
+      "fields_changed": "BV, BW, BX, BY, BZ",
+      "source": "tir_exigida.py --solo (OK de Roger, 22-dic-2026)",
+      "summary": "Precios de compra a la TIR exigida (10,0%): MC 441,12 -> 424,79; DCF 368,60 -> 345,35; bajista 288,27 -> 264,88; alcista 458,53 -> 435,40. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
     },
     {
       "ticker": "KIST",

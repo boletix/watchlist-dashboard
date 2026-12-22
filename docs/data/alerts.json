@@ -1,12 +1,38 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T15:12:05+00:00",
-    "n_alerts": 0,
+    "generated_at": "2026-12-22T20:56:57+00:00",
+    "n_alerts": 2,
     "by_severity": {
-      "high": 0,
+      "high": 1,
       "medium": 0,
-      "low": 0
+      "low": 1
     }
   },
-  "alerts": []
+  "alerts": [
+    {
+      "type": "asymmetry_improved",
+      "severity": "high",
+      "ticker": "NVDA",
+      "name": "NVDA",
+      "category": "IA",
+      "message": "NVDA now has favorable IRR asymmetry (best 20.8%, worst -0.1%)",
+      "metrics": {
+        "irr_best": 0.20795946902152496,
+        "irr_worst": -0.0009853506649973864,
+        "irr_asymmetry_ratio": 4.178896393730446
+      }
+    },
+    {
+      "type": "exited_hunting",
+      "severity": "low",
+      "ticker": "ADYEN",
+      "name": "ADYEN",
+      "category": "Fintech",
+      "message": "ADYEN exited Hunting Ground",
+      "metrics": {
+        "rating_composite": 7.8,
+        "ev_fcf": 20.41682786885246
+      }
+    }
+  ]
 }

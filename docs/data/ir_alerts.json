@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated_at": "2026-12-22T15:12:54+00:00",
+  "generated_at": "2026-12-22T20:57:45+00:00",
   "n_tickers": 75,
   "days_back": 10,
-  "n_documents": 17,
+  "n_documents": 3,
   "n_calendar_drift": 12,
   "n_financial_drift": 23,
   "n_errors": 0,
@@ -11,191 +11,37 @@
  },
  "documents": [
   {
-   "id": "news:6339268d-5f15-3f65-96a4-ee2539cd8163",
+   "id": "news:bf3eaa77-0765-3cdb-844f-b56460911d9e",
    "source": "Noticias",
    "form": "noticia",
-   "title": "Airbnb (ABNB) Surged on Accelerated Booking Growth and Guidance Hike",
-   "date": "2026-12-21",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/airbnb-abnb-surged-accelerated-booking-165744499.html",
-   "priority": "media",
-   "ticker": "ABNB",
-   "name": "ABNB"
-  },
-  {
-   "id": "news:0c0d844e-4f9d-3029-bad2-5b56381a06c8",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "International Petroleum Corporation (TSX:IPCO) Announces Share Repurchases Under Normal Course Issuer Bid",
-   "date": "2026-12-21",
-   "url": "https://canadianmarkets.news/international-petroleum-corporation-tsxipco-announces-share-repurchases-under-normal-course-issuer-bid-2/",
-   "priority": "media",
-   "ticker": "IPCO",
-   "name": "IPCO"
-  },
-  {
-   "id": "news:34908142-f9e6-3e9e-a740-fe8f37f6face",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "Volaris Group Acquires Digital Life Sciences GmbH to Expand Software Offerings in Regulated Industries (TSX:CSU)",
-   "date": "2026-12-21",
-   "url": "https://canadianmarkets.news/volaris-group-acquires-digital-life-sciences-gmbh-to-expand-software-offerings-in-regulated-industries-tsxcsu/",
-   "priority": "media",
-   "ticker": "CSU",
-   "name": "CSU"
-  },
-  {
-   "id": "sec:0001843586-26-000030:6-K",
-   "source": "SEC EDGAR",
-   "form": "6-K",
-   "title": "Hecho relevante (extranjero) — 6-K",
+   "title": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
    "date": "2026-12-22",
-   "url": "https://www.sec.gov/Archives/edgar/data/1843586/000184358626000030/otly_6k_strategic_review.htm",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-43-9b-stock-acquisition-205103974.html",
    "priority": "media",
-   "ticker": "OTLY",
-   "name": "OTLY"
+   "ticker": "ZS",
+   "name": "ZS"
   },
   {
-   "id": "news:56e64359-ac6d-3764-9d8e-132cb860de57",
+   "id": "news:2b3f5390-277b-34e5-b65a-3e87fc713301",
    "source": "Noticias",
    "form": "noticia",
-   "title": "DRI Q2 Earnings Call Highlights Uber Deal and Sales Momentum",
+   "title": "Darden Restaurants Raises Guidance as Uber Deal Adds a New Growth Catalyst",
    "date": "2026-12-22",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/dri-q2-earnings-call-highlights-110700279.html",
+   "url": "https://www.marketbeat.com/articles/darden-restaurants-raises-guidance-as-uber-deal-adds-a-new-growth-catalyst/?utm_source=yahoofinance&utm_medium=yahoofinance",
    "priority": "media",
    "ticker": "UBER",
    "name": "UBER"
   },
   {
-   "id": "news:cb78b542-6fd5-3447-8614-85584630a4eb",
+   "id": "news:70035c1a-22ba-34d5-86da-a41bcc953fa2",
    "source": "Noticias",
    "form": "noticia",
-   "title": "Nvidia CEO Jensen Huang Says 'AI Is For All Of Us.' OpenAI And Anthropic Are Tightening Access.",
+   "title": "SAP sets out to boost AI capabilities with Pigment acquisition",
    "date": "2026-12-22",
-   "url": "https://www.ibtimes.com/jensen-huang-defends-open-ai-access-3811162",
+   "url": "https://www.ciodive.com/news/sap-aims-aquire-pigment/886633/",
    "priority": "media",
-   "ticker": "ANT",
-   "name": "ANT"
-  },
-  {
-   "id": "sec:0001786925-26-000045:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-21",
-   "url": "https://www.sec.gov/Archives/edgar/data/1477333/000178692526000045/xslF345X06/wk-form4_1797892718.xml",
-   "priority": "baja",
-   "ticker": "NET",
-   "name": "NET"
-  },
-  {
-   "id": "sec:0001786951-26-000034:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-21",
-   "url": "https://www.sec.gov/Archives/edgar/data/1477333/000178695126000034/xslF345X06/wk-form4_1797892667.xml",
-   "priority": "baja",
-   "ticker": "NET",
-   "name": "NET"
-  },
-  {
-   "id": "sec:0001319245-26-000016:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — Operacion de un insider",
-   "date": "2026-12-21",
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000131924526000016/xslF345X06/form4-12212026_071215.xml",
-   "priority": "baja",
-   "ticker": "CRWD",
-   "name": "CRWD"
-  },
-  {
-   "id": "sec:0001872303-26-000015:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — Operacion de un insider",
-   "date": "2026-12-21",
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000187230326000015/xslF345X06/form4-12212026_071213.xml",
-   "priority": "baja",
-   "ticker": "CRWD",
-   "name": "CRWD"
-  },
-  {
-   "id": "sec:0001201326-26-000034:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — Operacion de un insider",
-   "date": "2026-12-21",
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000120132626000034/xslF345X06/form4-12212026_071211.xml",
-   "priority": "baja",
-   "ticker": "CRWD",
-   "name": "CRWD"
-  },
-  {
-   "id": "sec:0001220632-26-000008:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — Operacion de un insider",
-   "date": "2026-12-21",
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000122063226000008/xslF345X06/form4-12212026_071208.xml",
-   "priority": "baja",
-   "ticker": "CRWD",
-   "name": "CRWD"
-  },
-  {
-   "id": "sec:0001445832-26-000015:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — Operacion de un insider",
-   "date": "2026-12-21",
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000144583226000015/xslF345X06/form4-12212026_071206.xml",
-   "priority": "baja",
-   "ticker": "CRWD",
-   "name": "CRWD"
-  },
-  {
-   "id": "sec:0001253512-26-000017:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — Operacion de un insider",
-   "date": "2026-12-21",
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000125351226000017/xslF345X06/form4-12212026_071204.xml",
-   "priority": "baja",
-   "ticker": "CRWD",
-   "name": "CRWD"
-  },
-  {
-   "id": "sec:0001778564-26-000237:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — Operacion de un insider",
-   "date": "2026-12-21",
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000237/xslF345X06/form4-12212026_071201.xml",
-   "priority": "baja",
-   "ticker": "CRWD",
-   "name": "CRWD"
-  },
-  {
-   "id": "sec:0001193125-26-506003:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — 4",
-   "date": "2026-12-21",
-   "url": "https://www.sec.gov/Archives/edgar/data/1985487/000119312526506003/xslF345X06/ownership.xml",
-   "priority": "baja",
-   "ticker": "KSPI",
-   "name": "KSPI"
-  },
-  {
-   "id": "sec:0001193125-26-506001:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — 4",
-   "date": "2026-12-21",
-   "url": "https://www.sec.gov/Archives/edgar/data/1985487/000119312526506001/xslF345X06/ownership.xml",
-   "priority": "baja",
-   "ticker": "KSPI",
-   "name": "KSPI"
+   "ticker": "SAP",
+   "name": "SAP"
   }
  ],
  "financial_drift": [
@@ -218,11 +64,11 @@
    "ultimo_trimestre_publicado": "2026-11-30",
    "ultimos_resultados_en_excel": "2026-12-10",
    "revenue_ltm_mercado": 283198.0,
-   "revenue_ltm_excel": 303154.0,
-   "desvio_revenue": -0.0658,
+   "revenue_ltm_excel": 311614.0,
+   "desvio_revenue": -0.0912,
    "fcf_ltm_mercado": 9382.0,
-   "fcf_ltm_excel": 9382.0,
-   "desvio_fcf": 0.0,
+   "fcf_ltm_excel": 9466.0,
+   "desvio_fcf": -0.0089,
    "trimestre_nuevo": false,
    "sospecha_unidades": false,
    "severidad": "media"
@@ -619,7 +465,7 @@
   {
    "ticker": "COST",
    "accion": "CUENTAS DESFASADAS en el Excel",
-   "motivo": "ingresos LTM: Excel 303154.0 vs mercado 283198.0 (-6.6%); FCF LTM: Excel 9382.0 vs mercado 9382.0 (+0.0%)",
+   "motivo": "ingresos LTM: Excel 311614.0 vs mercado 283198.0 (-9.1%); FCF LTM: Excel 9466.0 vs mercado 9382.0 (-0.9%)",
    "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
    "urls": []
   },
