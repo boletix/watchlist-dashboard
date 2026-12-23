@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated_at": "2026-12-23T15:04:27+00:00",
+  "generated_at": "2026-12-23T20:33:24+00:00",
   "n_tickers": 75,
   "days_back": 10,
-  "n_documents": 5,
+  "n_documents": 3,
   "n_calendar_drift": 12,
   "n_financial_drift": 23,
   "n_errors": 0,
@@ -11,59 +11,37 @@
  },
  "documents": [
   {
-   "id": "news:27f1df56-f39a-3c8d-89a3-4e309488c9f0",
+   "id": "news:7501daf7-78a8-38ad-a384-69c0260a9f11",
    "source": "Noticias",
    "form": "noticia",
-   "title": "Lundin Mining Announces Executive Appointments to Support Growth Strategy (TSX:LUN)",
-   "date": "2026-12-22",
-   "url": "https://canadianmarkets.news/lundin-mining-announces-executive-appointments-to-support-growth-strategy-tsxlun/",
+   "title": "Charlie Munger Said Somebody ‘Wanted a $30,000 Bribe’ Over Costco’s First China Store and the CEO Wouldn’t Discuss Going There for ‘About 30 Years’",
+   "date": "2026-12-23",
+   "url": "https://www.barchart.com/story/news/9411423/charlie-munger-said-somebody-wanted-a-30-000-bribe-over-costcos-first-china-store-and-the-ceo-wouldnt-discuss-going-there-for-about-30-years",
    "priority": "media",
-   "ticker": "LUN",
-   "name": "LUN"
+   "ticker": "COST",
+   "name": "COST"
   },
   {
-   "id": "sec:0001046179-26-000884:6-K",
-   "source": "SEC EDGAR",
-   "form": "6-K",
-   "title": "Hecho relevante (extranjero) — 6-K",
-   "date": "2026-12-23",
-   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm",
-   "priority": "media",
-   "ticker": "TSM",
-   "name": "TSM"
-  },
-  {
-   "id": "sec:0001214659-26-015732:4",
+   "id": "sec:0001193125-26-507954:4",
    "source": "SEC EDGAR",
    "form": "4",
-   "title": "Operacion de un insider — PRIMARY DOCUMENT",
-   "date": "2026-12-22",
-   "url": "https://www.sec.gov/Archives/edgar/data/814547/000121465926015732/xslF345X06/marketforms-74581.xml",
+   "title": "Operacion de un insider — 4",
+   "date": "2026-12-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/2161815/000119312526507954/xslF345X06/ownership.xml",
    "priority": "baja",
-   "ticker": "FICO",
-   "name": "FICO"
+   "ticker": "BN",
+   "name": "BN"
   },
   {
-   "id": "sec:0001046179-26-000883:4",
+   "id": "sec:0001193125-26-507945:4",
    "source": "SEC EDGAR",
    "form": "4",
-   "title": "Operacion de un insider — FORM 4",
+   "title": "Operacion de un insider — 4",
    "date": "2026-12-23",
-   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000883/xslF345X06/wk-form4_1798023635.xml",
+   "url": "https://www.sec.gov/Archives/edgar/data/2161815/000119312526507945/xslF345X06/ownership.xml",
    "priority": "baja",
-   "ticker": "TSM",
-   "name": "TSM"
-  },
-  {
-   "id": "sec:0001046179-26-000882:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-23",
-   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000882/xslF345X06/wk-form4_1798023628.xml",
-   "priority": "baja",
-   "ticker": "TSM",
-   "name": "TSM"
+   "ticker": "BN",
+   "name": "BN"
   }
  ],
  "financial_drift": [

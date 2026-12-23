@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T15:03:37+00:00",
-    "n_alerts": 2,
+    "generated_at": "2026-12-23T20:32:30+00:00",
+    "n_alerts": 3,
     "by_severity": {
-      "high": 1,
+      "high": 2,
       "medium": 0,
       "low": 1
     }
@@ -15,11 +15,23 @@
       "ticker": "NVDA",
       "name": "NVDA",
       "category": "IA",
-      "message": "NVDA now has favorable IRR asymmetry (best 20.8%, worst -0.1%)",
+      "message": "NVDA now has favorable IRR asymmetry (best 24.1%, worst 3.6%)",
       "metrics": {
-        "irr_best": 0.20795946902152496,
-        "irr_worst": -0.0009853506649973864,
-        "irr_asymmetry_ratio": 4.178896393730446
+        "irr_best": 0.24059052858055577,
+        "irr_worst": 0.03602237991803363,
+        "irr_asymmetry_ratio": 4.091362973250443
+      }
+    },
+    {
+      "type": "best_irr_crossed_25",
+      "severity": "high",
+      "ticker": "SOM",
+      "name": "SOM",
+      "category": "construction",
+      "message": "SOM Best IRR crossed 25% (24.4% → 25.7%)",
+      "metrics": {
+        "from": 0.24436493715923868,
+        "to": 0.25660900073103954
       }
     },
     {
@@ -31,7 +43,7 @@
       "message": "ADYEN exited Hunting Ground",
       "metrics": {
         "rating_composite": 7.8,
-        "ev_fcf": 20.41682786885246
+        "ev_fcf": 20.17165938069217
       }
     }
   ]
