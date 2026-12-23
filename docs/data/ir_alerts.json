@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated_at": "2026-12-22T20:57:45+00:00",
+  "generated_at": "2026-12-23T15:04:27+00:00",
   "n_tickers": 75,
   "days_back": 10,
-  "n_documents": 3,
+  "n_documents": 5,
   "n_calendar_drift": 12,
   "n_financial_drift": 23,
   "n_errors": 0,
@@ -11,37 +11,59 @@
  },
  "documents": [
   {
-   "id": "news:bf3eaa77-0765-3cdb-844f-b56460911d9e",
+   "id": "news:27f1df56-f39a-3c8d-89a3-4e309488c9f0",
    "source": "Noticias",
    "form": "noticia",
-   "title": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
+   "title": "Lundin Mining Announces Executive Appointments to Support Growth Strategy (TSX:LUN)",
    "date": "2026-12-22",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-43-9b-stock-acquisition-205103974.html",
+   "url": "https://canadianmarkets.news/lundin-mining-announces-executive-appointments-to-support-growth-strategy-tsxlun/",
    "priority": "media",
-   "ticker": "ZS",
-   "name": "ZS"
+   "ticker": "LUN",
+   "name": "LUN"
   },
   {
-   "id": "news:2b3f5390-277b-34e5-b65a-3e87fc713301",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "Darden Restaurants Raises Guidance as Uber Deal Adds a New Growth Catalyst",
-   "date": "2026-12-22",
-   "url": "https://www.marketbeat.com/articles/darden-restaurants-raises-guidance-as-uber-deal-adds-a-new-growth-catalyst/?utm_source=yahoofinance&utm_medium=yahoofinance",
+   "id": "sec:0001046179-26-000884:6-K",
+   "source": "SEC EDGAR",
+   "form": "6-K",
+   "title": "Hecho relevante (extranjero) — 6-K",
+   "date": "2026-12-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm",
    "priority": "media",
-   "ticker": "UBER",
-   "name": "UBER"
+   "ticker": "TSM",
+   "name": "TSM"
   },
   {
-   "id": "news:70035c1a-22ba-34d5-86da-a41bcc953fa2",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "SAP sets out to boost AI capabilities with Pigment acquisition",
+   "id": "sec:0001214659-26-015732:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — PRIMARY DOCUMENT",
    "date": "2026-12-22",
-   "url": "https://www.ciodive.com/news/sap-aims-aquire-pigment/886633/",
-   "priority": "media",
-   "ticker": "SAP",
-   "name": "SAP"
+   "url": "https://www.sec.gov/Archives/edgar/data/814547/000121465926015732/xslF345X06/marketforms-74581.xml",
+   "priority": "baja",
+   "ticker": "FICO",
+   "name": "FICO"
+  },
+  {
+   "id": "sec:0001046179-26-000883:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000883/xslF345X06/wk-form4_1798023635.xml",
+   "priority": "baja",
+   "ticker": "TSM",
+   "name": "TSM"
+  },
+  {
+   "id": "sec:0001046179-26-000882:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000882/xslF345X06/wk-form4_1798023628.xml",
+   "priority": "baja",
+   "ticker": "TSM",
+   "name": "TSM"
   }
  ],
  "financial_drift": [
