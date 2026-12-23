@@ -4,10 +4,11 @@ eventos relevantes para la decisión de inversión.
 
 Triggers configurables:
 1. Empresa entra en Hunting Ground (composite≥7.5 + EV/FCF≤20)
-2. IRR asymmetry mejora significativamente (best>20% AND worst>-5%)
+2. IRR asymmetry mejora significativamente (best>20% AND worst>-5%; con el método de valoración del 23-dic-2026,
+   que cuenta la caja de 2027-31 y sube las TIR, best>23% AND worst>-1%)
 3. Composite rating sube ≥0.5 puntos
 4. EV/FCF cae ≥20% en una empresa Top Tier
-5. Best IRR cruza el 25%
+5. Best IRR cruza el 25% (28% con el método del 23-dic-2026)
 6. Empresa nueva entra al Top Tier (composite≥7.5 desde abajo)
 
 Output: docs/data/alerts.json con la lista de eventos activos.
@@ -39,6 +40,10 @@ IRR_WORST_FLOOR = -0.05      # Worst IRR > -5%
 COMPOSITE_DELTA_THRESHOLD = 0.5
 EV_FCF_DROP_THRESHOLD = 0.20  # 20% caída
 BEST_IRR_CROSS = 0.25         # Best IRR cruza 25%
+# 23-dic-2026: el método nuevo sube la TIR peor unos 4 puntos y la mejor unos 3. Los umbrales suben lo mismo, como los del
+# radar (Inversión Roger/radar/radar_config.json), para que las alertas sigan siendo igual de exigentes.
+SUBE_BEST = {"v1": 0.0, "v2": 0.03}
+SUBE_WORST = {"v1": 0.0, "v2": 0.04}
 TOP_TIER_THRESHOLD = 7.5
 
 ALERT_SEVERITIES = {
@@ -67,10 +72,32 @@ def _is_hunting(rec: dict) -> bool:
     )
 
 
-def _has_good_asymmetry(rec: dict) -> bool:
-    if rec.get("irr_best") is None or rec.get("irr_worst") is None:
+def _metodo(rec: dict | None) -> str:
+    """Método de valoración con el que se calcularon las TIR del registro. Las fotos anteriores al 23-dic-2026 no lo llevan."""
+    m = (rec or {}).get("valuation_method")
+    return m if m in SUBE_BEST else "v1"
+
+
+def _extremos(rec: dict, otra: dict | None = None) -> tuple[float | None, float | None, str]:
+    """(TIR peor, TIR mejor, método) de una foto. Si la otra foto es de otro método de valoración, las dos se miden con el
+    anterior, que se puede calcular siempre: valor por múltiplos de 2031 sobre el precio, sin la caja de 2027-31. Así un
+    cambio de método no parece una mejora de la empresa."""
+    m = _metodo(rec)
+    if m == "v1" or not otra or _metodo(otra) == m:
+        return rec.get("irr_worst"), rec.get("irr_best"), m
+    precio, r = rec.get("price"), []
+    for col in ("fve_min_repriced", "fve_max_repriced"):
+        v = rec.get(col)
+        vale = precio is not None and v is not None and precio > 0 and v > 0
+        r.append((v / precio) ** (1 / 5) - 1 if vale else None)
+    return r[0], r[1], "v1"
+
+
+def _has_good_asymmetry(rec: dict, otra: dict | None = None) -> bool:
+    peor, mejor, m = _extremos(rec, otra)
+    if mejor is None or peor is None:
         return False
-    return rec["irr_best"] > IRR_BEST_HIGH and rec["irr_worst"] > IRR_WORST_FLOOR
+    return mejor > IRR_BEST_HIGH + SUBE_BEST[m] and peor > IRR_WORST_FLOOR + SUBE_WORST[m]
 
 
 def detect_alerts(
@@ -132,9 +159,9 @@ def detect_alerts(
                 },
             })
 
-        # 2. Good IRR asymmetry
-        if _has_good_asymmetry(c):
-            was_good = _has_good_asymmetry(p) if p else False
+        # 2. Good IRR asymmetry. Si la foto anterior es de otro método de valoración, las dos se miden con el mismo.
+        if _has_good_asymmetry(c, p):
+            was_good = _has_good_asymmetry(p, c) if p else False
             if not was_good:
                 alerts.append({
                     "type": "asymmetry_improved",
@@ -203,19 +230,21 @@ def detect_alerts(
                     },
                 })
 
-        # 5. Best IRR cruza 25% al alza
-        if p and c.get("irr_best") is not None and p.get("irr_best") is not None:
-            if p["irr_best"] < BEST_IRR_CROSS <= c["irr_best"]:
+        # 5. Best IRR cruza 25% al alza (28% con el método del 23-dic-2026; las dos fotos, medidas con el mismo método)
+        antes, ahora, m = (_extremos(p, c)[1], *_extremos(c, p)[1:]) if p else (None, None, "v1")
+        if antes is not None and ahora is not None:
+            cruce = BEST_IRR_CROSS + SUBE_BEST[m]
+            if antes < cruce <= ahora:
                 alerts.append({
                     "type": "best_irr_crossed_25",
                     "severity": ALERT_SEVERITIES["best_irr_crossed_25"],
                     "ticker": ticker,
                     "name": c.get("name", ticker),
                     "category": c.get("category"),
-                    "message": f"{ticker} Best IRR crossed 25% ({p['irr_best']*100:.1f}% → {c['irr_best']*100:.1f}%)",
+                    "message": f"{ticker} Best IRR crossed {cruce*100:.0f}% ({antes*100:.1f}% → {ahora*100:.1f}%)",
                     "metrics": {
-                        "from": p["irr_best"],
-                        "to": c["irr_best"],
+                        "from": antes,
+                        "to": ahora,
                     },
                 })
 

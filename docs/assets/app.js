@@ -662,6 +662,7 @@ function openDrawer(ticker) {
           <div class="stat"><div class="stat__label">TIR MC a precio de hoy</div><div class="stat__value ${c.margin_mc >= 0 ? 'positive' : 'negative'}">${F.pct(c.irr_mc_today)}</div></div>
           <div class="stat"><div class="stat__label">TIR DCF a precio de hoy</div><div class="stat__value ${c.margin_dcf >= 0 ? 'positive' : 'negative'}">${c.irr_dcf_floor ? '&lt;' : ''}${F.pct(c.irr_dcf_today)}</div></div>
           <div class="stat"><div class="stat__label">DCF bajista / alcista</div><div class="stat__value">${buyPx(c.dcf_bear)} / ${buyPx(c.dcf_bull)}</div></div>
+          ${c.buy_price_mc_prev != null || c.buy_price_dcf_prev != null ? `<div class="stat"><div class="stat__label">Método anterior: MC / DCF</div><div class="stat__value">${buyPx(c.buy_price_mc_prev)} / ${buyPx(c.buy_price_dcf_prev)}</div></div>` : ''}
         </div>
         ${c.valuation_note ? `<div class="panel__hint" style="margin-top:8px;">${c.valuation_note}</div>` : ''}
       </div>` : ''}
@@ -1114,6 +1115,7 @@ function renderEarningsCalendar() {
 /* =====================================================================
    PRECIOS DE COMPRA A LA TIR EXIGIDA (8-nov-2026)
    BU-BZ del Excel: TIR exigida de Roger y precio al que cada método la cumple.
+   23-dic-2026: método nuevo (src/valuation_v2.py); en pequeño, los precios del anterior (CG-CJ), de respaldo.
    ===================================================================== */
 const BUY = { zone: 'todas', showAll: false };
 const BUY_ZONES = [
@@ -1156,6 +1158,7 @@ function renderBuyPanel() {
   const F = CHARTS.fmt;
   const pctS = (v) => (v == null || isNaN(v) ? '—' : (v > 0 ? '+' : '') + (v * 100).toFixed(0) + '%');
   const cls = (v) => (v == null || isNaN(v) ? '' : v >= 0 ? 'positive' : 'negative');
+  const prev = (v) => (v == null || isNaN(v) ? '' : `<div class="buy-nm">antes ${buyPx(v)}</div>`);
   let html = `
     <div class="panel__header">
       <div class="panel__title">precios de compra <em>·</em> tir exigida</div>
@@ -1179,8 +1182,8 @@ function renderBuyPanel() {
         <td><span class="buy-tk">${c.ticker}</span> <span class="buy-zone buy-zone--${c.buy_zone || 'lejos'}"></span>${c.name && c.name !== c.ticker ? `<div class="buy-nm">${c.name}</div>` : ''}</td>
         <td class="num">${F.pct(c.tir_required, 1)}</td>
         <td class="num">${buyPx(c.price)}</td>
-        <td class="num">${buyPx(c.buy_price_mc)}</td>
-        <td class="num">${buyPx(c.buy_price_dcf)}</td>
+        <td class="num">${buyPx(c.buy_price_mc)}${prev(c.buy_price_mc_prev)}</td>
+        <td class="num">${buyPx(c.buy_price_dcf)}${prev(c.buy_price_dcf_prev)}</td>
         <td class="num ${cls(g)}">${pctS(g)}</td>
         <td class="num ${cls(c.margin_mc)}">${F.pct(c.irr_mc_today, 1)}</td>
         <td class="num ${cls(c.margin_dcf)}">${dcfT}</td>
@@ -1190,7 +1193,8 @@ function renderBuyPanel() {
   html += `</tbody></table></div>
     <div class="buy-foot">
       <span>distancia: lo que tiene que moverse el precio para llegar al mayor de los dos precios de compra (negativa = tiene que bajar).</span>
-      <span>TIR hoy en verde si cumple la exigida. MC = múltiplos de salida; DCF = flujos descontados en 3 escenarios.</span>
+      <span>TIR hoy en verde si cumple la exigida. MC = múltiplos de salida en 2031 más la caja de cada año hasta entonces; DCF = la misma caja y lo que vale el negocio a partir de 2031.</span>
+      <span>método del 23-dic-2026; «antes» = precio de compra del método anterior, de respaldo.</span>
       ${rows.length > 15 ? `<button class="chip" id="buy-more">${BUY.showAll ? 'ver solo 15' : 'ver las ' + rows.length}</button>` : ''}
     </div>`;
   target.innerHTML = html;

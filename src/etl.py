@@ -132,6 +132,14 @@ COLUMN_MAP: dict[str, str] = {
     "BD del ancla": "fcf_anchor_bd",
     "BF del ancla": "fcf_anchor_bf",
     "Fecha del ancla": "fcf_anchor_date",
+    # 23-dic-2026: método de valoración nuevo (src/valuation_v2.py). Caja por acción y año de 2027-31 que llevan dentro
+    # la TIR peor y la mejor (BL y BM), y precios de compra del método anterior, de respaldo.
+    "Caja anual por acción, peor": "cash_ps_worst",
+    "Caja anual por acción, mejor": "cash_ps_best",
+    "Respaldo: compra MC": "buy_price_mc_prev",
+    "Respaldo: compra DCF": "buy_price_dcf_prev",
+    "Respaldo: bajista": "dcf_bear_prev",
+    "Respaldo: alcista": "dcf_bull_prev",
 }
 
 

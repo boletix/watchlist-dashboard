@@ -1,0 +1,3881 @@
+{
+ "_nota": "Supuestos del método de valoración oficial (src/valuation_v2.py). Los escribe sistema/motor/metodo_v2.py; fuentes: documentos de cada compañía. Para volver al método anterior, \"oficial\": \"v1\".",
+ "oficial": "v2",
+ "parametros": {
+  "suelo_mercado": 0.08,
+  "margen_mercado": 0.03,
+  "transicion": [
+   [
+    14,
+    10
+   ],
+   [
+    12,
+    7
+   ],
+   [
+    10,
+    5
+   ],
+   [
+    0,
+    3
+   ]
+  ],
+  "tope_interes_deuda": 0.07,
+  "renta_caja": {
+   "USD": 0.042,
+   "EUR": 0.024,
+   "GBP": 0.042,
+   "CHF": 0.01,
+   "SEK": 0.025,
+   "JPY": 0.025,
+   "PLN": 0.05,
+   "CAD": 0.03,
+   "DKK": 0.022,
+   "CNY": 0.018
+  },
+  "rango_normaliza": [
+   0.0,
+   0.05
+  ]
+ },
+ "empresas": {
+  "VEEV": {
+   "tipo": "Ligera",
+   "compras": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.0,
+   "interes": {
+    "pagado": 0,
+    "cobrado": 267.2,
+    "impuestos": 0.239
+   },
+   "durabilidad": 14,
+   "fuente": "10-K (SEC), 2023-2026",
+   "fuente_interes": "10-K del ejercicio cerrado el 31-ene-2026"
+  },
+  "MSFT": {
+   "tipo": "Capex de crecimiento",
+   "compras": [
+    0,
+    0,
+    0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.5,
+   "durabilidad": 14,
+   "crecimiento_2031": [
+    0.045,
+    0.055,
+    0.065
+   ],
+   "reparte_flujos": 0.5,
+   "fuente": "modelo de capex a 2031: la caja libre ya va después de todo el capex",
+   "fuente_interes": "El modelo de capex a 2031 va antes de intereses",
+   "flujos": [
+    [
+     50334.1,
+     58912.5,
+     146174.8,
+     158947.7,
+     132982.6
+    ],
+    [
+     50334.1,
+     63153.6,
+     157942.5,
+     171947.6,
+     165578.1
+    ],
+    [
+     50334.1,
+     66677.2,
+     161819.0,
+     190548.7,
+     198250.5
+    ]
+   ]
+  },
+  "ADYEN": {
+   "tipo": "Ligera",
+   "compras": [
+    0,
+    0,
+    0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.0,
+   "interes": {
+    "pagado": 0,
+    "cobrado": 285.5,
+    "impuestos": 0.238
+   },
+   "durabilidad": 13,
+   "fuente": "modelo propio: la caja neta crece año a año y no reparte",
+   "fuente_interes": "Informe anual 2025: ingresos financieros 260,8 + 24,7",
+   "modelo": {
+    "escenarios": [
+     {
+      "nombre": "Financial OS",
+      "peso": 0.25,
+      "fcf": [
+       1230.45,
+       1445.87,
+       1696.12,
+       1982.78,
+       2306.5
+      ],
+      "caja": [
+       1230.45,
+       1445.87,
+       1696.12,
+       1982.78,
+       2306.5
+      ],
+      "reparte": 0.0,
+      "fcf_multiplo": 2306.4997,
+      "multiplo": 28.0,
+      "caja_neta": 4600.0,
+      "acciones": 31.67
+     },
+     {
+      "nombre": "Cumple la guía",
+      "peso": 0.4,
+      "fcf": [
+       1219.75,
+       1405.1,
+       1616.23,
+       1852.95,
+       2114.15
+      ],
+      "caja": [
+       1219.75,
+       1405.1,
+       1616.23,
+       1852.95,
+       2114.15
+      ],
+      "reparte": 0.0,
+      "fcf_multiplo": 2114.1519,
+      "multiplo": 26.50107,
+      "caja_neta": 4600.0,
+      "acciones": 31.67
+     },
+     {
+      "nombre": "Molienda del take rate",
+      "peso": 0.25,
+      "fcf": [
+       1141.39,
+       1226.62,
+       1303.19,
+       1376.38,
+       1443.27
+      ],
+      "caja": [
+       1141.39,
+       1226.62,
+       1303.19,
+       1376.38,
+       1443.27
+      ],
+      "reparte": 0.0,
+      "fcf_multiplo": 1443.2712,
+      "multiplo": 21.27304,
+      "caja_neta": 4600.0,
+      "acciones": 31.67
+     },
+     {
+      "nombre": "Deriva de M&A",
+      "peso": 0.08,
+      "fcf": [
+       1106.35,
+       1140.85,
+       1159.76,
+       1169.46,
+       1168.59
+      ],
+      "caja": [
+       606.35,
+       640.85,
+       659.76,
+       669.46,
+       668.59
+      ],
+      "reparte": 0.0,
+      "fcf_multiplo": 1168.5918,
+      "multiplo": 19.13252,
+      "caja_neta": 4600.0,
+      "acciones": 31.67
+     },
+     {
+      "nombre": "Desplazamiento estructural",
+      "peso": 0.02,
+      "fcf": [
+       1095.21,
+       1086.7,
+       1057.39,
+       1014.87,
+       959.1
+      ],
+      "caja": [
+       1095.21,
+       1086.7,
+       1057.39,
+       1014.87,
+       959.1
+      ],
+      "reparte": 0.0,
+      "fcf_multiplo": 959.1008,
+      "multiplo": 17.5,
+      "caja_neta": 4600.0,
+      "acciones": 31.67
+     }
+    ]
+   }
+  },
+  "BN": {
+   "tipo": "Financiera",
+   "compras": [
+    0.75,
+    0.75,
+    0.75
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.25,
+   "durabilidad": 14,
+   "fuente": "modelo propio: caja neta constante; dividendo y recompras, un 25% de la caja distribuible",
+   "fuente_interes": "Decisión de Roger del 14-nov: la deuda y los intereses se quedan como están",
+   "modelo": {
+    "escenarios": [
+     {
+      "nombre": "Erosión (aseguradora castigada)",
+      "peso": 0.2,
+      "fcf": [
+       6440.27,
+       6505.17,
+       6573.06,
+       6642.6,
+       6712.47
+      ],
+      "caja": [
+       1610.07,
+       1626.29,
+       1643.26,
+       1660.65,
+       1678.12
+      ],
+      "reparte": 1.0,
+      "fcf_multiplo": 6712.4701,
+      "multiplo": 15.0,
+      "caja_neta": -17373.0,
+      "acciones": 2356.2,
+      "compras_2031": 0.75
+     },
+     {
+      "nombre": "Medio plan",
+      "peso": 0.35,
+      "fcf": [
+       6718.07,
+       7063.24,
+       7413.82,
+       7768.46,
+       8125.78
+      ],
+      "caja": [
+       1679.52,
+       1765.81,
+       1853.46,
+       1942.11,
+       2031.45
+      ],
+      "reparte": 1.0,
+      "fcf_multiplo": 8125.7812,
+      "multiplo": 18.15009,
+      "caja_neta": -17373.0,
+      "acciones": 2356.2,
+      "compras_2031": 0.75
+     },
+     {
+      "nombre": "Plan con un año de retraso",
+      "peso": 0.3,
+      "fcf": [
+       7047.53,
+       7750.79,
+       8485.93,
+       9249.48,
+       10037.92
+      ],
+      "caja": [
+       1761.88,
+       1937.7,
+       2121.48,
+       2312.37,
+       2509.48
+      ],
+      "reparte": 1.0,
+      "fcf_multiplo": 10037.9187,
+      "multiplo": 22.412,
+      "caja_neta": -17373.0,
+      "acciones": 2356.2,
+      "compras_2031": 0.75
+     },
+     {
+      "nombre": "La dirección cumple",
+      "peso": 0.15,
+      "fcf": [
+       7194.28,
+       8088.24,
+       9056.84,
+       10095.35,
+       11199.04
+      ],
+      "caja": [
+       1798.57,
+       2022.06,
+       2264.21,
+       2523.84,
+       2799.76
+      ],
+      "reparte": 1.0,
+      "fcf_multiplo": 11199.043,
+      "multiplo": 25.0,
+      "caja_neta": -17373.0,
+      "acciones": 2356.2,
+      "compras_2031": 0.75
+     }
+    ]
+   }
+  },
+  "COST": {
+   "tipo": "Capex de crecimiento",
+   "base": "reportado",
+   "compras": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.59,
+   "interes": {
+    "pagado": 81,
+    "cobrado": 711,
+    "impuestos": 0.247
+   },
+   "durabilidad": 15,
+   "fuente": "10-K (SEC), 2023-2026",
+   "fuente_interes": "10-K del 30-ago-2026: gasto 145 menos 64 de arrendamientos financieros; ingresos por intereses y otros 711"
+  },
+  "DSGX": {
+   "tipo": "Compradora",
+   "compras": [
+    0.62,
+    0.886,
+    1
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.0,
+   "interes": {
+    "pagado": 1.0,
+    "cobrado": 8.1,
+    "impuestos": 0.246
+   },
+   "durabilidad": 14,
+   "fuente": "modelo propio: 55-85% de la caja en compras (40-F: 89% en cuatro ejercicios)",
+   "fuente_interes": "40-F del 31-ene-2026: ingresos por inversiones y otros 8,1",
+   "modelo": {
+    "escenarios": [
+     {
+      "nombre": "La complejidad no para",
+      "peso": 0.25,
+      "fcf": [
+       346.03,
+       391.96,
+       444.03,
+       503.06,
+       570.0
+      ],
+      "caja": [
+       126.06,
+       142.82,
+       161.82,
+       183.36,
+       207.8
+      ],
+      "reparte": 0.0,
+      "fcf_multiplo": 570.0002,
+      "multiplo": 27.0,
+      "caja_neta": 253.8,
+      "acciones": 87.035,
+      "compras_2031": 0.6354
+     },
+     {
+      "nombre": "Continuidad",
+      "peso": 0.4,
+      "fcf": [
+       342.95,
+       385.5,
+       432.05,
+       482.8,
+       537.93
+      ],
+      "caja": [
+       136.09,
+       152.29,
+       169.91,
+       189.01,
+       209.62
+      ],
+      "reparte": 0.0,
+      "fcf_multiplo": 537.9296,
+      "multiplo": 25.93917,
+      "caja_neta": 253.8,
+      "acciones": 87.035,
+      "compras_2031": 0.6103
+     },
+     {
+      "nombre": "Desaceleración orgánica",
+      "peso": 0.15,
+      "fcf": [
+       321.04,
+       349.47,
+       378.47,
+       407.75,
+       437.02
+      ],
+      "caja": [
+       139.12,
+       150.43,
+       161.79,
+       173.1,
+       184.21
+      ],
+      "reparte": 0.0,
+      "fcf_multiplo": 437.0158,
+      "multiplo": 22.60115,
+      "caja_neta": 253.8,
+      "acciones": 87.035,
+      "compras_2031": 0.5785
+     },
+     {
+      "nombre": "El ciclo del comercio muerde",
+      "peso": 0.15,
+      "fcf": [
+       272.88,
+       272.78,
+       274.82,
+       279.03,
+       282.8
+      ],
+      "caja": [
+       123.01,
+       122.69,
+       124.79,
+       127.88,
+       129.33
+      ],
+      "reparte": 0.0,
+      "fcf_multiplo": 282.7999,
+      "multiplo": 17.5,
+      "caja_neta": 253.8,
+      "acciones": 87.035,
+      "compras_2031": 0.5427
+     },
+     {
+      "nombre": "Error de asignación de capital",
+      "peso": 0.05,
+      "fcf": [
+       346.95,
+       368.97,
+       388.74,
+       405.64,
+       419.1
+      ],
+      "caja": [
+       -598.64,
+       74.06,
+       75.11,
+       75.21,
+       74.31
+      ],
+      "reparte": 0.0,
+      "fcf_multiplo": 419.1003,
+      "multiplo": 22.00854,
+      "caja_neta": 253.8,
+      "acciones": 87.035,
+      "compras_2031": 0.8227,
+      "dilucion": 1.03
+     }
+    ]
+   }
+  },
+  "RAA": {
+   "tipo": "Ligera",
+   "compras": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.724,
+   "durabilidad": 14,
+   "fuente": "auditoría del FCF 2031 (documentos de la compañía)",
+   "fuente_interes": "Informe anual 2025, p. 104: cobra 12,2 M€ en inversión y paga 1,4 en financiación; van fuera del FCF de la fila"
+  },
+  "ZS": {
+   "tipo": "Sin caja todavía",
+   "base_flujos": "reportado",
+   "compras": [
+    0.6,
+    0.6,
+    0.4
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.0,
+   "interes": {
+    "pagado": 0,
+    "cobrado": 136.1,
+    "impuestos": 0.24
+   },
+   "durabilidad": 13,
+   "fuente": "10-K: 16, 375, 1 y 918 M$ en compras en cuatro ejercicios (328 de media) frente a la caja de cada escenario",
+   "fuente_interes": "10-K del 31-jul-2026"
+  },
+  "NTO": {
+   "tipo": "Ligera",
+   "compras": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.944,
+   "interes": {
+    "pagado": 174,
+    "cobrado": 52485,
+    "impuestos": 0.254
+   },
+   "durabilidad": 14,
+   "fuente": "auditoría del FCF 2031 (documentos de la compañía)",
+   "fuente_interes": "Informe anual a mar-2026, p. 64: intereses y dividendos cobrados, en explotación"
+  },
+  "AMZN": {
+   "tipo": "Capex de crecimiento",
+   "compras": [
+    0,
+    0,
+    0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.0,
+   "durabilidad": 14,
+   "crecimiento_2031": [
+    0.045,
+    0.055,
+    0.065
+   ],
+   "reparte_flujos": 0.0,
+   "fuente": "modelo de capex a 2031: la caja libre ya va después de todo el capex",
+   "fuente_interes": "El modelo de capex a 2031 va antes de intereses",
+   "flujos": [
+    [
+     -71374.2,
+     53086.7,
+     82709.5,
+     56824.9,
+     14056.1
+    ],
+    [
+     -68594.4,
+     72334.3,
+     77765.7,
+     95685.1,
+     55620.2
+    ],
+    [
+     -66486.6,
+     77500.9,
+     87705.2,
+     130495.4,
+     111234.8
+    ]
+   ]
+  },
+  "SU": {
+   "tipo": "Ligera",
+   "compras": [
+    0.164,
+    0.138,
+    0.133
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.589,
+   "interes": {
+    "pagado": 473,
+    "cobrado": 152,
+    "impuestos": 0.235
+   },
+   "durabilidad": 14,
+   "fuente": "auditoría del FCF 2031 (documentos de la compañía): aparte, 5.572 M€ por el 35% de la filial india en 2025, ya en la deuda",
+   "fuente_interes": "Informe anual 2025: coste neto de la deuda 321 más 152 de intereses cobrados; dentro de explotación"
+  },
+  "ITX": {
+   "tipo": "Ligera",
+   "compras": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.946,
+   "interes": {
+    "pagado": 155,
+    "cobrado": 339,
+    "impuestos": 0.224
+   },
+   "durabilidad": 15,
+   "fuente": "cuentas anuales, ejercicios a ene-2024, 2025 y 2026",
+   "fuente_interes": "Cuentas anuales a ene-2026: ingresos y gastos financieros sin los de alquileres (215)"
+  },
+  "LOTB": {
+   "tipo": "Capex de crecimiento",
+   "compras": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.652,
+   "durabilidad": 14,
+   "fuente": "auditoría del FCF 2031 (documentos de la compañía)",
+   "fuente_interes": "Informe anual 2025: paga 4,3 M€ en financiación y cobra 2,9 en inversión; van fuera del FCF de la fila"
+  },
+  "HLMA": {
+   "tipo": "Compradora",
+   "compras": [
+    0.464,
+    0.771,
+    0.87
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.229,
+   "durabilidad": 15,
+   "fuente": "auditoría del FCF 2031 (documentos de la compañía)",
+   "fuente_interes": "Informe anual a mar-2026: paga 32,6 M£ en financiación y cobra 5,8 en inversión; van fuera del FCF de la fila"
+  },
+  "FICO": {
+   "tipo": "Ligera",
+   "compras": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 1.0,
+   "interes": {
+    "pagado": 224.1,
+    "cobrado": 0,
+    "impuestos": 0.241
+   },
+   "durabilidad": 14,
+   "fuente": "auditoría del FCF 2031 (documentos de la compañía)",
+   "fuente_interes": "10-K del 30-sep-2026: 224,4 pagados menos 0,3 de arrendamientos"
+  },
+  "LIFCO B": {
+   "tipo": "Compradora",
+   "compras": [
+    0.433,
+    0.628,
+    0.707
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.312,
+   "interes": {
+    "pagado": 408,
+    "cobrado": 47,
+    "impuestos": 0.229
+   },
+   "durabilidad": 14,
+   "fuente": "auditoría del FCF 2031 (documentos de la compañía)",
+   "fuente_interes": "Informe anual 2025, en explotación (incluye los de alquileres, que no se desglosan)"
+  },
+  "EVD": {
+   "tipo": "Ligera",
+   "compras": [
+    0.361,
+    0.265,
+    0.25
+   ],
+   "capex_crec": [
+    0.109,
+    0.135,
+    0.156
+   ],
+   "capex_crec_2031": [
+    0.068,
+    0.093,
+    0.11
+   ],
+   "reparte": 0.346,
+   "interes": {
+    "pagado": 5.5,
+    "cobrado": 31.1,
+    "impuestos": 0.3
+   },
+   "normaliza": true,
+   "durabilidad": 13,
+   "fuente": "auditoría del FCF 2031 (6-nov-2026, documentos de la compañía): capex de crecimiento y compras",
+   "fuente_interes": "Informe anual 2025: cobra 31,1 y paga 8,7, de los que 3,3 son alquileres; en explotación"
+  },
+  "MNST": {
+   "tipo": "Ligera",
+   "compras": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.871,
+   "interes": {
+    "pagado": 5.3,
+    "cobrado": 85.2,
+    "impuestos": 0.232
+   },
+   "durabilidad": 13,
+   "fuente": "auditoría del FCF 2031 (documentos de la compañía): CANarchy (2022) y Bang (2023) sumaron 692 M$; nada en 2024-25",
+   "fuente_interes": "10-K de 2025: pagados 5,3; ingresos por intereses 85,2"
+  },
+  "ABNB": {
+   "tipo": "Ligera",
+   "compras": [
+    0,
+    0,
+    0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.741,
+   "interes": {
+    "pagado": 2,
+    "cobrado": 705,
+    "impuestos": 0.2
+   },
+   "durabilidad": 12,
+   "fuente": "modelo propio: sin compras; recompra con la caja",
+   "fuente_interes": "10-K de 2025: ingresos por intereses 705",
+   "modelo": {
+    "escenarios": [
+     {
+      "nombre": "Agentes de IA y regulación",
+      "peso": 0.2,
+      "fcf": [
+       3537.26,
+       3535.24,
+       3491.82,
+       3441.3,
+       3350.1
+      ],
+      "caja": [
+       3537.26,
+       3535.24,
+       3491.82,
+       3441.3,
+       3350.1
+      ],
+      "reparte": 0.741,
+      "fcf_multiplo": 3350.0994,
+      "multiplo": 16.0,
+      "caja_neta": 10219.0,
+      "acciones": 595.54
+     },
+     {
+      "nombre": "Servicios y experiencias suman",
+      "peso": 0.5,
+      "fcf": [
+       3632.14,
+       3893.9,
+       4151.17,
+       4400.55,
+       4661.2
+      ],
+      "caja": [
+       3632.14,
+       3893.9,
+       4151.17,
+       4400.55,
+       4661.2
+      ],
+      "reparte": 0.741,
+      "fcf_multiplo": 4661.2023,
+      "multiplo": 19.50562,
+      "caja_neta": 10219.0,
+      "acciones": 595.54
+     },
+     {
+      "nombre": "Nuevas verticales",
+      "peso": 0.3,
+      "fcf": [
+       3923.64,
+       4464.73,
+       5045.23,
+       5662.26,
+       6342.1
+      ],
+      "caja": [
+       3923.64,
+       4464.73,
+       5045.23,
+       5662.26,
+       6342.1
+      ],
+      "reparte": 0.741,
+      "fcf_multiplo": 6342.1037,
+      "multiplo": 24.0,
+      "caja_neta": 10219.0,
+      "acciones": 595.54
+     }
+    ]
+   }
+  },
+  "DNP": {
+   "tipo": "Capex de crecimiento",
+   "compras": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.0,
+   "durabilidad": 13,
+   "fuente": "auditoría del FCF 2031 (documentos de la compañía)",
+   "fuente_interes": "Informe anual 2025: paga 125,8 M PLN en financiación y cobra 8,1 en inversión; van fuera del FCF de la fila"
+  },
+  "VLTO": {
+   "tipo": "Ligera",
+   "compras": [
+    0.188,
+    0.176,
+    0.171
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.45,
+   "interes": {
+    "pagado": 138,
+    "cobrado": 42,
+    "impuestos": 0.199
+   },
+   "durabilidad": 14,
+   "fuente": "auditoría del FCF 2031 (documentos de la compañía): 10-Q 2026: 683 M$ en compras y 619 devueltos en nueve meses; nada comprado en 2025",
+   "fuente_interes": "10-K de 2025: pagados 138; gasto neto 96"
+  },
+  "LR": {
+   "tipo": "Compradora",
+   "compras": [
+    0.405,
+    0.636,
+    0.702
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.364,
+   "interes": {
+    "pagado": 90.5,
+    "cobrado": 75.7,
+    "impuestos": 0.259
+   },
+   "durabilidad": 13,
+   "fuente": "auditoría del FCF 2031 (documentos de la compañía): en 2024-25 gastó el 119%; el plan a 2030 pide comprar un 5% de ventas al año",
+   "fuente_interes": "Informe anual 2025: pagados 106,6 menos 16,1 de alquileres; ingresos financieros 75,7"
+  },
+  "JDG": {
+   "tipo": "Compradora",
+   "compras": [
+    0.4,
+    0.66,
+    0.85
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.34,
+   "normaliza": true,
+   "durabilidad": 13,
+   "fuente": "juicio: las compras son su prioridad declarada (nota del 1S 2026); en 2025 no compró nada y repartió el 40% de su caja",
+   "fuente_interes": "La fila ya calcula su FCF sin intereses (revisión del 1S 2026)"
+  },
+  "STMN": {
+   "tipo": "Ligera",
+   "compras": [
+    0.17,
+    0.2,
+    0.22
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.509,
+   "interes": {
+    "pagado": 7.6,
+    "cobrado": 7.5,
+    "impuestos": 0.213
+   },
+   "durabilidad": 13,
+   "fuente": "auditoría del FCF 2031 (documentos de la compañía)",
+   "fuente_interes": "Informe anual 2025, p. 207: en explotación, sin los 8,0 de alquileres"
+  },
+  "META": {
+   "tipo": "Capex de crecimiento",
+   "compras": [
+    0,
+    0,
+    0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.5,
+   "durabilidad": 12,
+   "crecimiento_2031": [
+    0.045,
+    0.055,
+    0.065
+   ],
+   "reparte_flujos": 0.5,
+   "fuente": "modelo de capex a 2031: la caja libre ya va después de todo el capex",
+   "fuente_interes": "El modelo de capex a 2031 va antes de intereses",
+   "flujos": [
+    [
+     -34493.4,
+     36109.1,
+     59309.0,
+     60100.2,
+     31635.0
+    ],
+    [
+     -33433.4,
+     44094.3,
+     74416.2,
+     79816.9,
+     53125.0
+    ],
+    [
+     -29847.9,
+     62622.0,
+     96600.6,
+     116980.8,
+     107045.7
+    ]
+   ]
+  },
+  "KKR": {
+   "tipo": "Financiera",
+   "compras": [
+    0.6,
+    0.8,
+    0.85
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.18,
+   "durabilidad": 13,
+   "fuente": "juicio: retiene casi todo para sus propias participaciones; dividendos de 768 M$ en 2025 (10-K)",
+   "fuente_interes": "La deuda de la fila es la consolidada: se revisa aparte"
+  },
+  "NET": {
+   "tipo": "Sin caja todavía",
+   "base_flujos": "reportado",
+   "compras": [
+    0.1,
+    0.1,
+    0.1
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.0,
+   "durabilidad": 13,
+   "crecimiento_2031": [
+    0.05,
+    0.12,
+    0.18
+   ],
+   "fuente": "juicio: 10% de la caja futura (10-K: 94 M$ en compras en cuatro años)",
+   "fuente_interes": "Todavía no gana caja: sus intereses de hoy no explican el FCF de 2031"
+  },
+  "CRWD": {
+   "tipo": "Sin caja todavía",
+   "compras": [
+    0.6,
+    0.5,
+    0.3
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.0,
+   "interes": {
+    "pagado": 22.5,
+    "cobrado": 195.0,
+    "impuestos": 0.24
+   },
+   "durabilidad": 12,
+   "fuente": "10-K y 10-Q: 239, 310, 382 y 1.007 M$ en compras en cuatro ejercicios (485 de media) frente a la caja de cada escenario",
+   "fuente_interes": "10-K del 31-ene-2026"
+  },
+  "GOOG": {
+   "tipo": "Capex de crecimiento",
+   "compras": [
+    0,
+    0,
+    0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.5,
+   "durabilidad": 14,
+   "crecimiento_2031": [
+    0.045,
+    0.055,
+    0.065
+   ],
+   "reparte_flujos": 0.5,
+   "fuente": "modelo de capex a 2031: la caja libre ya va después de todo el capex",
+   "fuente_interes": "El modelo de capex a 2031 va antes de intereses",
+   "flujos": [
+    [
+     -35873.7,
+     80833.8,
+     118084.2,
+     132947.9,
+     85694.1
+    ],
+    [
+     -32623.6,
+     98563.8,
+     125302.0,
+     139060.6,
+     108592.8
+    ],
+    [
+     -28128.2,
+     101457.8,
+     112969.0,
+     171547.0,
+     161441.8
+    ]
+   ]
+  },
+  "ABBNE": {
+   "tipo": "Cíclica",
+   "compras": [
+    0.158,
+    0.137,
+    0.129
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.814,
+   "interes": {
+    "pagado": 290,
+    "cobrado": 203,
+    "impuestos": 0.25
+   },
+   "normaliza": true,
+   "durabilidad": 12,
+   "fuente": "auditoría del FCF 2031 (documentos de la compañía)",
+   "fuente_interes": "Informe financiero 2025: intereses pagados 290 M$, ingresos por intereses y dividendos 203"
+  },
+  "GRMN": {
+   "tipo": "Ligera",
+   "compras": [
+    0.048,
+    0.047,
+    0.046
+   ],
+   "capex_crec": [
+    0.02,
+    0.062,
+    0.079
+   ],
+   "capex_crec_2031": [
+    0.025,
+    0.045,
+    0.058
+   ],
+   "reparte": 0.604,
+   "interes": {
+    "pagado": 0,
+    "cobrado": 128.9,
+    "impuestos": 0.174
+   },
+   "durabilidad": 12,
+   "fuente": "auditoría del FCF 2031 (documentos de la compañía) + capex de crecimiento: auditoría del FCF 2031",
+   "fuente_interes": "10-K de 2025: ingresos por intereses"
+  },
+  "KRX": {
+   "tipo": "Cíclica",
+   "compras": [
+    0.45,
+    0.445,
+    0.439
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.552,
+   "interes": {
+    "pagado": 69.4,
+    "cobrado": 0,
+    "impuestos": 0.17
+   },
+   "normaliza": true,
+   "durabilidad": 12,
+   "fuente": "auditoría del FCF 2031 (documentos de la compañía): en 2024-25 gastó el 138%; el rango solo cuenta BMC, que ya está en la deuda",
+   "fuente_interes": "Informe anual 2025: pagados 69,4 M€ en explotación; los cobrados van en inversión"
+  },
+  "KSPI": {
+   "tipo": "Financiera",
+   "compras": [
+    0.32,
+    0.32,
+    0.32
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.68,
+   "durabilidad": 10,
+   "fuente": "6-K de nueve meses de 2026: dividendos de 513.650 M y recompras de 28.368 sobre 791.780 M de tenges; el resto es capital del banco",
+   "fuente_interes": "Es un banco: los intereses son su negocio",
+   "modelo": {
+    "escenarios": [
+     {
+      "nombre": "Compounder internacional",
+      "peso": 0.2,
+      "fcf": [
+       1381775.17,
+       1723759.12,
+       2077415.71,
+       2425916.84,
+       2772489.8
+      ],
+      "caja": [
+       939607.11,
+       1172156.2,
+       1412642.68,
+       1649623.45,
+       1885293.06
+      ],
+      "reparte": 1.0,
+      "fcf_multiplo": 2772489.798,
+      "multiplo": 15.0,
+      "caja_neta": 0.0,
+      "acciones": 190.65,
+      "depreciacion": 0.03,
+      "compras_2031": 0.32
+     },
+     {
+      "nombre": "Motor doméstico, Turquía tibia",
+      "peso": 0.32,
+      "fcf": [
+       1243618.56,
+       1426307.67,
+       1597919.93,
+       1743158.83,
+       1897358.28
+      ],
+      "caja": [
+       845660.62,
+       969889.21,
+       1086585.55,
+       1185348.0,
+       1290203.63
+      ],
+      "reparte": 1.0,
+      "fcf_multiplo": 1897358.2787,
+      "multiplo": 11.90098,
+      "caja_neta": 0.0,
+      "acciones": 190.65,
+      "depreciacion": 0.05,
+      "compras_2031": 0.32
+     },
+     {
+      "nombre": "Vaca lechera sin re-rating",
+      "peso": 0.25,
+      "fcf": [
+       1155990.1,
+       1224551.78,
+       1290868.53,
+       1338456.86,
+       1375780.86
+      ],
+      "caja": [
+       786073.27,
+       832695.21,
+       877790.6,
+       910150.66,
+       935530.99
+      ],
+      "reparte": 1.0,
+      "fcf_multiplo": 1375780.8649,
+      "multiplo": 10.05397,
+      "caja_neta": 0.0,
+      "acciones": 190.65,
+      "depreciacion": 0.06,
+      "compras_2031": 0.32
+     },
+     {
+      "nombre": "Compresión regulatoria y competitiva",
+      "peso": 0.16,
+      "fcf": [
+       1003427.65,
+       933902.18,
+       896126.97,
+       845889.12,
+       795760.03
+      ],
+      "caja": [
+       682330.8,
+       635053.49,
+       609366.34,
+       575204.6,
+       541116.82
+      ],
+      "reparte": 1.0,
+      "fcf_multiplo": 795760.025,
+      "multiplo": 8.0,
+      "caja_neta": 0.0,
+      "acciones": 190.65,
+      "depreciacion": 0.08,
+      "compras_2031": 0.32
+     },
+     {
+      "nombre": "Choque de país",
+      "peso": 0.07,
+      "fcf": [
+       342224.65,
+       192359.46,
+       286995.3,
+       308346.0,
+       287628.68
+      ],
+      "caja": [
+       232712.76,
+       130804.43,
+       195156.8,
+       209675.28,
+       195587.5
+      ],
+      "reparte": 1.0,
+      "fcf_multiplo": 287628.6802,
+      "multiplo": 8.0,
+      "caja_neta": 0.0,
+      "acciones": 190.65,
+      "depreciacion": 0.17,
+      "compras_2031": 0.32
+     }
+    ]
+   }
+  },
+  "CBAV": {
+   "tipo": "Ligera",
+   "compras": [
+    0.094,
+    0.134,
+    0.151
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.826,
+   "interes": {
+    "pagado": 0.7,
+    "cobrado": 0,
+    "impuestos": 0.286
+   },
+   "durabilidad": 12,
+   "fuente": "cuentas anuales, 2023-2025",
+   "fuente_interes": "Cuentas anuales 2025: la fila resta los 0,7 M€ pagados; los 1,5 cobrados van en inversión"
+  },
+  "NVDA": {
+   "tipo": "Cíclica",
+   "compras": [
+    0.35,
+    0.35,
+    0.35
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.46,
+   "interes": {
+    "pagado": 259,
+    "cobrado": 2300,
+    "impuestos": 0.151
+   },
+   "normaliza": true,
+   "durabilidad": 13,
+   "fuente": "modelo propio; 10-K a ene-2026: 14.535 M$ en compras y 17.502 en participaciones, el 35% de su caja; dividendo y recompras netas, el 46%",
+   "fuente_interes": "10-K del 25-ene-2026",
+   "modelo": {
+    "escenarios": [
+     {
+      "nombre": "Superciclo: el techo pasa de 2030",
+      "peso": 0.15,
+      "fcf": [
+       306665.55,
+       423611.67,
+       468116.75,
+       491206.09,
+       505757.52
+      ],
+      "caja": [
+       199332.61,
+       275347.59,
+       304275.89,
+       319283.96,
+       328742.39
+      ],
+      "reparte": 0.7077,
+      "fcf_multiplo": 505757.5186,
+      "multiplo": 30.0,
+      "caja_neta": 21141.0,
+      "acciones": 24186.0,
+      "compras_2031": 0.35
+     },
+     {
+      "nombre": "Techo en 2028, aterrizaje suave",
+      "peso": 0.3,
+      "fcf": [
+       306665.55,
+       407833.73,
+       332584.89,
+       265360.2,
+       269087.14
+      ],
+      "caja": [
+       199332.61,
+       265091.92,
+       216180.18,
+       172484.13,
+       174906.64
+      ],
+      "reparte": 0.7077,
+      "fcf_multiplo": 269087.1442,
+      "multiplo": 22.89624,
+      "caja_neta": 21141.0,
+      "acciones": 24186.0,
+      "compras_2031": 0.35
+     },
+     {
+      "nombre": "Techo en 2027, caída clásica",
+      "peso": 0.3,
+      "fcf": [
+       285230.73,
+       263399.05,
+       186723.38,
+       192042.96,
+       220104.28
+      ],
+      "caja": [
+       185399.97,
+       171209.38,
+       121370.2,
+       124827.92,
+       143067.78
+      ],
+      "reparte": 0.7077,
+      "fcf_multiplo": 220104.2798,
+      "multiplo": 21.426,
+      "caja_neta": 21141.0,
+      "acciones": 24186.0,
+      "compras_2031": 0.35
+     },
+     {
+      "nombre": "Crisis de financiación (estilo 2001)",
+      "peso": 0.1,
+      "fcf": [
+       258875.25,
+       183033.86,
+       94302.22,
+       94174.26,
+       105963.11
+      ],
+      "caja": [
+       168268.91,
+       118972.01,
+       61296.44,
+       61213.27,
+       68876.02
+      ],
+      "reparte": 0.7077,
+      "fcf_multiplo": 105963.1149,
+      "multiplo": 18.0,
+      "caja_neta": -38859.0,
+      "acciones": 24186.0,
+      "compras_2031": 0.35
+     },
+     {
+      "nombre": "Comoditización: chips propios y AMD",
+      "peso": 0.15,
+      "fcf": [
+       269394.25,
+       303111.22,
+       260267.61,
+       227817.14,
+       203439.3
+      ],
+      "caja": [
+       175106.26,
+       197022.29,
+       169173.95,
+       148081.14,
+       132235.55
+      ],
+      "reparte": 0.7077,
+      "fcf_multiplo": 203439.3036,
+      "multiplo": 20.92579,
+      "caja_neta": 21141.0,
+      "acciones": 24186.0,
+      "compras_2031": 0.35
+     }
+    ]
+   }
+  },
+  "COR": {
+   "tipo": "En giro",
+   "compras": [
+    0,
+    0,
+    0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.0,
+   "normaliza": true,
+   "implicito": true,
+   "durabilidad": 12,
+   "minoritarios": 0.11,
+   "fuente": "modelo propio: sus múltiplos ya llevan el dividendo dentro",
+   "fuente_interes": "Informe anual 2025: paga 7,0 M€ en financiación y cobra 1,5 en inversión; van fuera del FCF de la fila"
+  },
+  "TSM": {
+   "tipo": "Capex de crecimiento",
+   "compras": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec": [
+    0.102,
+    0.255,
+    0.319
+   ],
+   "capex_crec_2031": [
+    0.151,
+    0.163,
+    0.207
+   ],
+   "reparte": 0.584,
+   "durabilidad": 11,
+   "fuente": "auditoría del FCF 2031 (documentos de la compañía) + capex de crecimiento: auditoría del FCF 2031",
+   "fuente_interes": "20-F: paga en financiación y cobra en inversión; van fuera del FCF de la fila"
+  },
+  "SPOT": {
+   "tipo": "Ligera",
+   "compras": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.08,
+   "interes": {
+    "pagado": 5,
+    "cobrado": 242,
+    "impuestos": 0.1
+   },
+   "durabilidad": 10,
+   "fuente": "auditoría del FCF 2031 (documentos de la compañía): sin compras desde 2023; recompras netas de 192 M€ en 2025",
+   "fuente_interes": "20-F de 2025 (euros): 36 pagados, 31 de alquileres; 242 cobrados en explotación"
+  },
+  "PRY": {
+   "tipo": "Cíclica",
+   "compras": [
+    0.16,
+    0.23,
+    0.26
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.2,
+   "interes": {
+    "pagado": 324,
+    "cobrado": 0,
+    "impuestos": 0.25
+   },
+   "normaliza": true,
+   "durabilidad": 12,
+   "fuente": "nota del 3T26: 325 M€ en compras y 271 de dividendo en doce meses sobre 1.376 de caja; Encore, Channell y Atkore ya están en la deuda",
+   "fuente_interes": "Nota del 3T26: 221 M€ netos pagados en doce meses, más ~103 de la financiación de Atkore (cierre 19-oct-2026)"
+  },
+  "JFN": {
+   "tipo": "Concesión",
+   "compras": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.564,
+   "interes": {
+    "pagado": 0.4,
+    "cobrado": 0.8,
+    "impuestos": 0.18
+   },
+   "normaliza": true,
+   "durabilidad": 13,
+   "fuente": "auditoría del FCF 2031 (documentos de la compañía)",
+   "fuente_interes": "Informe anual 2025, p. 22 y 33: en explotación"
+  },
+  "CPR": {
+   "tipo": "En giro",
+   "compras": [
+    0.136,
+    0.094,
+    0.085
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.3,
+   "normaliza": true,
+   "durabilidad": 13,
+   "fuente": "auditoría del FCF 2031 (documentos de la compañía): Courvoisier (1.110 M€, 2024) ya está en la deuda; en 2025 vendió más de lo que compró y repartió el 26%",
+   "fuente_interes": "Informe anual 2025: paga 90,2 M€ en financiación y cobra 16,0 en inversión; van fuera del FCF de la fila"
+  },
+  "SIKA": {
+   "tipo": "Cíclica",
+   "compras": [
+    0.145,
+    0.224,
+    0.303
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.247,
+   "normaliza": true,
+   "durabilidad": 12,
+   "fuente": "auditoría del FCF 2031 (documentos de la compañía)",
+   "fuente_interes": "Informe anual 2025: paga 132 M CHF en financiación; van fuera del FCF de la fila"
+  },
+  "CHKP": {
+   "tipo": "Ligera",
+   "compras": [
+    0.217,
+    0.276,
+    0.298
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.724,
+   "interes": {
+    "pagado": 0,
+    "cobrado": 114,
+    "impuestos": 0.23
+   },
+   "durabilidad": 11,
+   "fuente": "auditoría del FCF 2031 (documentos de la compañía)",
+   "fuente_interes": "20-F de 2025: ingresos de inversiones 114"
+  },
+  "TGYM": {
+   "tipo": "Ligera",
+   "compras": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.695,
+   "durabilidad": 10,
+   "fuente": "informes anuales, 2022-2024",
+   "fuente_interes": "Informe anual 2024 (último etiquetado): intereses netos en financiación; van fuera del FCF de la fila"
+  },
+  "VID": {
+   "tipo": "Cíclica",
+   "compras": [
+    0.05,
+    0.06,
+    0.1
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.695,
+   "interes": {
+    "pagado": 20.8,
+    "cobrado": 7.5,
+    "impuestos": 0.243
+   },
+   "normaliza": true,
+   "durabilidad": 10,
+   "fuente": "juicio: 6% para compras pequeñas; en 2024-25 gastó 6 M€ y cobró 230 por Italia",
+   "fuente_interes": "Cuentas anuales 2025: en explotación"
+  },
+  "TFPM": {
+   "tipo": "Regalía",
+   "compras": [
+    0,
+    0,
+    0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.17,
+   "durabilidad": 13,
+   "fuente": "la fila ya resta el agotamiento, que es reponer onzas; dividendo y recompras de 55 M$ en 2025 (40-F)",
+   "fuente_interes": "40-F de 2025: paga 3,1 M$ en financiación; van fuera del FCF de la fila"
+  },
+  "NFLX": {
+   "tipo": "Ligera",
+   "compras": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.78,
+   "interes": {
+    "pagado": 718.6,
+    "cobrado": 295,
+    "impuestos": 0.137
+   },
+   "durabilidad": 10,
+   "fuente": "auditoría del FCF 2031 (documentos de la compañía): 586 M$ en una compra en 2026; el resto, recompras",
+   "fuente_interes": "10-K de 2025: pagados 718,6; ingresos por intereses 295"
+  },
+  "NKE": {
+   "tipo": "En giro",
+   "compras": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 1.0,
+   "interes": {
+    "pagado": 323,
+    "cobrado": 278,
+    "impuestos": 0.203
+   },
+   "normaliza": true,
+   "durabilidad": 11,
+   "fuente": "10-K (SEC), 2023-2026",
+   "fuente_interes": "10-K del 31-may-2026: pagados 323; ingresos por intereses 278"
+  },
+  "MIPS": {
+   "tipo": "Ligera",
+   "compras": [
+    0.103,
+    0.072,
+    0.065
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.928,
+   "interes": {
+    "pagado": 6,
+    "cobrado": 8,
+    "impuestos": 0.21
+   },
+   "durabilidad": 10.5,
+   "fuente": "auditoría del FCF 2031 (documentos de la compañía): Koroyd (412 M SEK, 2025) fue puntual y ya está en la deuda",
+   "fuente_interes": "Informe anual 2025: ingresos financieros 8 y costes 6 (no separa intereses)"
+  },
+  "FERG": {
+   "tipo": "Cíclica",
+   "compras": [
+    0.261,
+    0.272,
+    0.264
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.728,
+   "interes": {
+    "pagado": 189,
+    "cobrado": 0,
+    "impuestos": 0.234
+   },
+   "normaliza": true,
+   "durabilidad": 11,
+   "fuente": "auditoría del FCF 2031 (documentos de la compañía): 2.257 M$ en compras en nueve meses de 2026, ya en la deuda",
+   "fuente_interes": "10-K del 31-jul-2025: pagados 189; ingresos por intereses sin importancia"
+  },
+  "S": {
+   "tipo": "Sin caja todavía",
+   "compras": [
+    0.2,
+    0.2,
+    0.2
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.0,
+   "durabilidad": 9,
+   "crecimiento_2031": [
+    0.05,
+    0.12,
+    0.18
+   ],
+   "fuente": "juicio: 20% de la caja futura (10-K: 281, 14, 124 y 249 M$ en cuatro ejercicios)",
+   "fuente_interes": "Todavía no gana caja: sus intereses de hoy no explican el FCF de 2031"
+  },
+  "TREX": {
+   "tipo": "Cíclica",
+   "compras": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 1.0,
+   "interes": {
+    "pagado": 0,
+    "cobrado": 0,
+    "impuestos": 0.264
+   },
+   "normaliza": true,
+   "durabilidad": 12,
+   "fuente": "10-K (SEC), 2022-2025",
+   "fuente_interes": "10-K de 2025: capitaliza sus intereses"
+  },
+  "SGO": {
+   "tipo": "Cíclica",
+   "compras": [
+    0.341,
+    0.481,
+    0.613
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.519,
+   "interes": {
+    "pagado": 240,
+    "cobrado": 0,
+    "impuestos": 0.25
+   },
+   "normaliza": true,
+   "durabilidad": 10,
+   "fuente": "auditoría del FCF 2031 (documentos de la compañía): en 2022-25 gastó el 78%, con operaciones grandes que ya están en la deuda; la fila crece un 5%",
+   "fuente_interes": "Informe anual 2025: 240 M€ netos pagados, sin los 102 de alquileres"
+  },
+  "TFF": {
+   "tipo": "En giro",
+   "compras": [
+    0.3,
+    0.45,
+    0.45
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.5,
+   "interes": {
+    "pagado": 8,
+    "cobrado": 0,
+    "impuestos": 0.25
+   },
+   "normaliza": true,
+   "durabilidad": 9,
+   "fuente": "informes anuales de cuatro ejercicios: 9,5 M€ al año en compras y 11,8 de dividendo, sobre 19 de caja normalizada",
+   "fuente_interes": "Informe anual a abr-2026: 8,6 M€ netos pagados; el FCF normalizado de la fila (19) va después de 8 de intereses"
+  },
+  "CELH": {
+   "tipo": "En giro",
+   "compras": [
+    0,
+    0,
+    0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.0,
+   "interes": {
+    "pagado": 45.8,
+    "cobrado": 21.1,
+    "impuestos": 0.136
+   },
+   "normaliza": true,
+   "durabilidad": 8,
+   "fuente": "modelo propio: la caja que queda es el cambio de la caja neta",
+   "fuente_interes": "10-K de 2025",
+   "modelo": {
+    "escenarios": [
+     {
+      "nombre": "S1 El peaje se lo come todo",
+      "peso": 0.15,
+      "fcf": [
+       402.58,
+       383.33,
+       363.4,
+       342.76,
+       321.41
+      ],
+      "caja": [
+       402.58,
+       383.33,
+       363.4,
+       342.76,
+       321.41
+      ],
+      "reparte": 0.0,
+      "fcf_multiplo": 321.4093,
+      "multiplo": 14.0,
+      "caja_neta": -1109.1,
+      "acciones": 252.76
+     },
+     {
+      "nombre": "S2 Digestion larga",
+      "peso": 0.2,
+      "fcf": [
+       436.93,
+       464.87,
+       494.31,
+       525.34,
+       558.03
+      ],
+      "caja": [
+       436.93,
+       464.87,
+       494.31,
+       525.34,
+       558.03
+      ],
+      "reparte": 0.0,
+      "fcf_multiplo": 585.5277,
+      "multiplo": 15.7554,
+      "caja_neta": -559.1,
+      "acciones": 274.76
+     },
+     {
+      "nombre": "S3 Casa firme, opcionalidad fuera",
+      "peso": 0.35,
+      "fcf": [
+       460.04,
+       529.25,
+       606.93,
+       694.08,
+       791.83
+      ],
+      "caja": [
+       460.04,
+       529.25,
+       606.93,
+       694.08,
+       791.83
+      ],
+      "reparte": 0.0,
+      "fcf_multiplo": 819.3281,
+      "multiplo": 17.4899,
+      "caja_neta": -559.1,
+      "acciones": 274.76
+     },
+     {
+      "nombre": "S4 La plataforma internacional funciona",
+      "peso": 0.2,
+      "fcf": [
+       477.55,
+       588.5,
+       719.65,
+       874.49,
+       1057.08
+      ],
+      "caja": [
+       477.55,
+       588.5,
+       719.65,
+       874.49,
+       1057.08
+      ],
+      "reparte": 0.0,
+      "fcf_multiplo": 1113.8252,
+      "multiplo": 19.45768,
+      "caja_neta": 25.9,
+      "acciones": 286.06
+     },
+     {
+      "nombre": "S5 Reaceleracion y re-rating",
+      "peso": 0.1,
+      "fcf": [
+       503.13,
+       661.11,
+       857.17,
+       1099.9,
+       1399.77
+      ],
+      "caja": [
+       503.13,
+       661.11,
+       857.17,
+       1099.9,
+       1399.77
+      ],
+      "reparte": 0.0,
+      "fcf_multiplo": 1456.5154,
+      "multiplo": 22.0,
+      "caja_neta": 25.9,
+      "acciones": 286.06
+     }
+    ]
+   }
+  },
+  "BFIT": {
+   "tipo": "Capex de crecimiento",
+   "compras": [
+    0,
+    0,
+    0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.0,
+   "interes": {
+    "pagado": 44.1,
+    "cobrado": 0,
+    "impuestos": 0.22
+   },
+   "durabilidad": 10,
+   "fuente": "modelo propio: FCF después de abrir clubes, con la deuda de hoy",
+   "fuente_interes": "Informe anual 2025: 44,1 M€ sin los 59,6 de alquileres; la fila va después de intereses",
+   "modelo": {
+    "escenarios": [
+     {
+      "nombre": "Bajista",
+      "peso": 0.1,
+      "fcf": [
+       180.4,
+       167.43,
+       155.29,
+       137.88,
+       120.2
+      ],
+      "caja": [
+       180.4,
+       167.43,
+       155.29,
+       137.88,
+       120.2
+      ],
+      "reparte": 0.0,
+      "fcf_multiplo": 120.2042,
+      "multiplo": 9.99881,
+      "caja_neta": -1063.0,
+      "acciones": 64.81
+     },
+     {
+      "nombre": "Conservador",
+      "peso": 0.225,
+      "fcf": [
+       211.92,
+       208.17,
+       205.92,
+       202.97,
+       199.29
+      ],
+      "caja": [
+       211.92,
+       208.17,
+       205.92,
+       202.97,
+       199.29
+      ],
+      "reparte": 0.0,
+      "fcf_multiplo": 199.2942,
+      "multiplo": 12.01863,
+      "caja_neta": -1063.0,
+      "acciones": 64.81
+     },
+     {
+      "nombre": "Base",
+      "peso": 0.45,
+      "fcf": [
+       195.94,
+       226.34,
+       256.44,
+       283.82,
+       310.32
+      ],
+      "caja": [
+       195.94,
+       226.34,
+       256.44,
+       283.82,
+       310.32
+      ],
+      "reparte": 0.0,
+      "fcf_multiplo": 310.3163,
+      "multiplo": 14.74429,
+      "caja_neta": -1063.0,
+      "acciones": 64.81
+     },
+     {
+      "nombre": "Optimista",
+      "peso": 0.225,
+      "fcf": [
+       165.76,
+       235.6,
+       310.28,
+       380.83,
+       443.67
+      ],
+      "caja": [
+       165.76,
+       235.6,
+       310.28,
+       380.83,
+       443.67
+      ],
+      "reparte": 0.0,
+      "fcf_multiplo": 443.667,
+      "multiplo": 17.99269,
+      "caja_neta": -1063.0,
+      "acciones": 64.81
+     }
+    ]
+   }
+  },
+  "VRLA": {
+   "tipo": "Cíclica",
+   "compras": [
+    0.05,
+    0.08,
+    0.12
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.45,
+   "interes": {
+    "pagado": 73.2,
+    "cobrado": 0,
+    "impuestos": 0.28
+   },
+   "normaliza": true,
+   "durabilidad": 12,
+   "fuente": "juicio: la compra de Italia (138 M€, 2024) fue puntual; el plan de nov-2026 pone la caja primero y paga parte del dividendo en acciones",
+   "fuente_interes": "Nota de resultados 2025, p. 20: intereses pagados 73,2 M€; la caja libre de la compañía va después de pagarlos"
+  },
+  "KIST": {
+   "tipo": "Se agota",
+   "compras": [
+    0,
+    0,
+    0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.0,
+   "implicito": true,
+   "durabilidad": 5,
+   "activos": {
+    "nota": "Modelo por activos v6 (campo a campo). Tras 2031, al 10%; el cierre de los campos, al 5%",
+    "escenarios": [
+     {
+      "nombre": "Estrés 60 $",
+      "peso": 0.1,
+      "caja_hoy": 161.41,
+      "flujos": [
+       [
+        0.125,
+        26.48
+       ],
+       [
+        0.75,
+        -93.08
+       ],
+       [
+        1.75,
+        -74.98
+       ],
+       [
+        2.75,
+        -8.03
+       ],
+       [
+        3.75,
+        -245.51
+       ],
+       [
+        4.75,
+        75.88
+       ]
+      ],
+      "resto": [
+       5.25,
+       -64.96
+      ]
+     },
+     {
+      "nombre": "Base prudente 70 $",
+      "peso": 0.25,
+      "caja_hoy": 161.41,
+      "flujos": [
+       [
+        0.125,
+        26.48
+       ],
+       [
+        0.75,
+        -53.97
+       ],
+       [
+        1.75,
+        -53.74
+       ],
+       [
+        2.75,
+        18.44
+       ],
+       [
+        3.75,
+        -216.97
+       ],
+       [
+        4.75,
+        100.7
+       ]
+      ],
+      "resto": [
+       5.25,
+       37.13
+      ]
+     },
+     {
+      "nombre": "Base 75 $",
+      "peso": 0.25,
+      "caja_hoy": 161.41,
+      "flujos": [
+       [
+        0.125,
+        26.48
+       ],
+       [
+        0.75,
+        -34.5
+       ],
+       [
+        1.75,
+        -43.12
+       ],
+       [
+        2.75,
+        31.58
+       ],
+       [
+        3.75,
+        -202.86
+       ],
+       [
+        4.75,
+        112.98
+       ]
+      ],
+      "resto": [
+       5.25,
+       87.92
+      ]
+     },
+     {
+      "nombre": "Esperado 80 $",
+      "peso": 0.3,
+      "caja_hoy": 161.41,
+      "flujos": [
+       [
+        0.125,
+        26.48
+       ],
+       [
+        0.75,
+        -15.09
+       ],
+       [
+        1.75,
+        -32.51
+       ],
+       [
+        2.75,
+        44.65
+       ],
+       [
+        3.75,
+        -188.83
+       ],
+       [
+        4.75,
+        125.18
+       ]
+      ],
+      "resto": [
+       5.25,
+       138.56
+      ]
+     },
+     {
+      "nombre": "Alto 90 $",
+      "peso": 0.1,
+      "caja_hoy": 161.41,
+      "flujos": [
+       [
+        0.125,
+        26.48
+       ],
+       [
+        0.75,
+        23.61
+       ],
+       [
+        1.75,
+        -12.01
+       ],
+       [
+        2.75,
+        70.64
+       ],
+       [
+        3.75,
+        -161.32
+       ],
+       [
+        4.75,
+        149.04
+       ]
+      ],
+      "resto": [
+       5.25,
+       239.13
+      ]
+     }
+    ]
+   },
+   "fuente": "modelo propio campo a campo",
+   "fuente_interes": "Modelo activo por activo",
+   "modelo": {
+    "escenarios": [
+     {
+      "nombre": "Estrés 60 $",
+      "peso": 0.1,
+      "fcf": [
+       -58.5,
+       -40.4,
+       26.5,
+       121.8,
+       75.9
+      ],
+      "caja": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "reparte": 0.0,
+      "fcf_multiplo": 75.9,
+      "multiplo": 3.38768,
+      "caja_neta": -99.95,
+      "acciones": 83.252768
+     },
+     {
+      "nombre": "Base prudente 70 $",
+      "peso": 0.25,
+      "fcf": [
+       -19.4,
+       -19.2,
+       53.0,
+       150.3,
+       100.7
+      ],
+      "caja": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "reparte": 0.0,
+      "fcf_multiplo": 100.7,
+      "multiplo": 4.66975,
+      "caja_neta": -99.95,
+      "acciones": 83.252768
+     },
+     {
+      "nombre": "Base 75 $",
+      "peso": 0.25,
+      "fcf": [
+       0.1,
+       -8.6,
+       66.1,
+       164.4,
+       113.0
+      ],
+      "caja": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "reparte": 0.0,
+      "fcf_multiplo": 113.0,
+      "multiplo": 5.06108,
+      "caja_neta": -99.95,
+      "acciones": 83.252768
+     },
+     {
+      "nombre": "Esperado 80 $",
+      "peso": 0.3,
+      "fcf": [
+       19.5,
+       2.1,
+       79.2,
+       178.5,
+       125.2
+      ],
+      "caja": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "reparte": 0.0,
+      "fcf_multiplo": 125.2,
+      "multiplo": 5.34497,
+      "caja_neta": -99.95,
+      "acciones": 83.252768
+     },
+     {
+      "nombre": "Alto 90 $",
+      "peso": 0.1,
+      "fcf": [
+       58.2,
+       22.6,
+       105.2,
+       206.0,
+       149.0
+      ],
+      "caja": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "reparte": 0.0,
+      "fcf_multiplo": 149.0,
+      "multiplo": 5.77207,
+      "caja_neta": -99.95,
+      "acciones": 83.252768
+     }
+    ]
+   }
+  },
+  "WOSG": {
+   "tipo": "En giro",
+   "compras": [
+    0.201,
+    0.235,
+    0.247
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.119,
+   "normaliza": true,
+   "durabilidad": 7,
+   "fuente": "auditoría del FCF 2031 (documentos de la compañía): en tres ejercicios gastó el 82%, con Roberto Coin; la fila apenas crece un 2%",
+   "fuente_interes": "Informe anual a may-2026: paga 12,7 M£ en financiación y cobra 1,7 en inversión; van fuera del FCF de la fila"
+  },
+  "IPCO": {
+   "tipo": "Se agota",
+   "compras": [
+    0,
+    0,
+    0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.222,
+   "durabilidad": 9,
+   "flujos": [
+    [
+     248.12,
+     248.12,
+     248.12,
+     248.12,
+     140.0
+    ],
+    [
+     353.75,
+     353.75,
+     353.75,
+     353.75,
+     230.0
+    ],
+    [
+     459.38,
+     459.38,
+     459.38,
+     459.38,
+     320.0
+    ]
+   ],
+   "reparte_flujos": 1.0,
+   "negocio_2031": [
+    1157.13,
+    1901.0,
+    2644.87
+   ],
+   "activos": {
+    "nota": "Plan de la compañía a diez años; las reservas que quedan en 2031, al 10%",
+    "deuda_2031": true,
+    "escenarios": [
+     {
+      "nombre": "Brent 65 $",
+      "peso": 0.25,
+      "flujos": [
+       [
+        1,
+        248.12
+       ],
+       [
+        2,
+        248.12
+       ],
+       [
+        3,
+        248.12
+       ],
+       [
+        4,
+        248.12
+       ],
+       [
+        5,
+        140.0
+       ]
+      ],
+      "resto": [
+       5,
+       1157.13
+      ]
+     },
+     {
+      "nombre": "Brent 75 $",
+      "peso": 0.5,
+      "flujos": [
+       [
+        1,
+        353.75
+       ],
+       [
+        2,
+        353.75
+       ],
+       [
+        3,
+        353.75
+       ],
+       [
+        4,
+        353.75
+       ],
+       [
+        5,
+        230.0
+       ]
+      ],
+      "resto": [
+       5,
+       1901.0
+      ]
+     },
+     {
+      "nombre": "Brent 85 $",
+      "peso": 0.25,
+      "flujos": [
+       [
+        1,
+        459.38
+       ],
+       [
+        2,
+        459.38
+       ],
+       [
+        3,
+        459.38
+       ],
+       [
+        4,
+        459.38
+       ],
+       [
+        5,
+        320.0
+       ]
+      ],
+      "resto": [
+       5,
+       2644.87
+      ]
+     }
+    ]
+   },
+   "fuente": "plan de la compañía, activo por activo",
+   "fuente_interes": "Modelo activo por activo"
+  },
+  "OTLY": {
+   "tipo": "Sin caja todavía",
+   "compras": [
+    0,
+    0,
+    0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.0,
+   "durabilidad": 8,
+   "crecimiento_2031": [
+    0.0,
+    0.03,
+    0.05
+   ],
+   "fuente": "consume caja",
+   "fuente_interes": "Todavía no gana caja: sus intereses de hoy no explican el FCF de 2031"
+  },
+  "CSU": {
+   "tipo": "Compradora",
+   "compras": [
+    0.418,
+    0.535,
+    0.584
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.05,
+   "durabilidad": 15,
+   "fuente": "modelo propio: lo que reinvierte cada escenario (cuentas de 2024-25: 76%, con el dividendo en el 4%)",
+   "fuente_interes": "Cuentas de 2025: paga 212 M$ en financiación; van fuera del FCF de la fila",
+   "modelo": {
+    "escenarios": [
+     {
+      "nombre": "Bajista honesto: el pool se agota",
+      "peso": 0.1,
+      "fcf": [
+       2802.53,
+       2794.52,
+       2773.51,
+       2741.44,
+       2700.0
+      ],
+      "caja": [
+       1793.62,
+       1900.27,
+       1996.93,
+       2083.49,
+       2160.0
+      ],
+      "reparte": 0.05,
+      "fcf_multiplo": 2699.9984,
+      "multiplo": 11.0,
+      "caja_neta": -1306.0,
+      "acciones": 21.19153,
+      "compras_2031": 0.2
+     },
+     {
+      "nombre": "El pool se estrecha",
+      "peso": 0.2,
+      "fcf": [
+       2972.65,
+       3050.12,
+       3109.27,
+       3152.06,
+       3180.3
+      ],
+      "caja": [
+       1605.23,
+       1769.07,
+       1927.75,
+       2080.36,
+       2226.21
+      ],
+      "reparte": 0.05,
+      "fcf_multiplo": 3180.2998,
+      "multiplo": 16.0,
+      "caja_neta": -1306.0,
+      "acciones": 21.19153,
+      "compras_2031": 0.3
+     },
+     {
+      "nombre": "Base: la máquina sigue",
+      "peso": 0.45,
+      "fcf": [
+       3192.81,
+       3448.36,
+       3721.91,
+       4014.62,
+       4327.7
+      ],
+      "caja": [
+       957.84,
+       1034.51,
+       1116.57,
+       1204.39,
+       1298.31
+      ],
+      "reparte": 0.05,
+      "fcf_multiplo": 4327.6988,
+      "multiplo": 19.79,
+      "caja_neta": -1306.0,
+      "acciones": 21.19153,
+      "compras_2031": 0.7
+     },
+     {
+      "nombre": "Alcista: despliegue grande",
+      "peso": 0.25,
+      "fcf": [
+       3419.25,
+       3856.24,
+       4357.9,
+       4934.95,
+       5600.0
+      ],
+      "caja": [
+       273.54,
+       231.37,
+       174.32,
+       98.7,
+       0.0
+      ],
+      "reparte": 0.05,
+      "fcf_multiplo": 5599.9987,
+      "multiplo": 24.0,
+      "caja_neta": -1306.0,
+      "acciones": 21.19153,
+      "compras_2031": 1.0
+     }
+    ]
+   }
+  },
+  "UBER": {
+   "tipo": "Ligera",
+   "compras": [
+    0.1,
+    0.1,
+    0.1
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.59,
+   "interes": {
+    "pagado": 369,
+    "cobrado": 743,
+    "impuestos": 0.24
+   },
+   "durabilidad": 10,
+   "fuente": "10-K 2025: 815 M$ en compras y 4.697 en recompras netas del pago en acciones, sobre 7.937 de caja. Sin Delivery Hero ni ezCater, aún sin cerrar",
+   "fuente_interes": "10-K de 2025: 386 pagados menos 17 de arrendamientos; ingresos por intereses 743"
+  },
+  "SOM": {
+   "tipo": "Cíclica",
+   "compras": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.958,
+   "interes": {
+    "pagado": 0.1,
+    "cobrado": 0.4,
+    "impuestos": 0.3
+   },
+   "normaliza": true,
+   "durabilidad": 10,
+   "fuente": "auditoría del FCF 2031 (documentos de la compañía)",
+   "fuente_interes": "Informe anual 2025, p. 50-51"
+  },
+  "IP": {
+   "tipo": "Compradora",
+   "compras": [
+    0.2,
+    0.33,
+    0.45
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.42,
+   "interes": {
+    "pagado": 29.7,
+    "cobrado": 0,
+    "impuestos": 0.298
+   },
+   "durabilidad": 12,
+   "fuente": "nota del 3T26: 55 M€ en compras, 47 en recompras y 36 de dividendo en nueve meses",
+   "fuente_interes": "Informe anual 2025: pagados 29,7 M€ en explotación; los 6,8 cobrados van en inversión"
+  },
+  "RBT": {
+   "tipo": "Ligera",
+   "compras": [
+    0.0,
+    0.248,
+    0.686
+   ],
+   "capex_crec": [
+    0.042,
+    0.091,
+    0.13
+   ],
+   "capex_crec_2031": [
+    0.041,
+    0.077,
+    0.102
+   ],
+   "reparte": 0.282,
+   "interes": {
+    "pagado": 8.5,
+    "cobrado": 7.9,
+    "impuestos": 0.247
+   },
+   "durabilidad": 14,
+   "fuente": "auditoría del FCF 2031 (documentos de la compañía): su plan a 2030 incluye compras; en 2024-25 gastó el 6% + capex de crecimiento: auditoría del FCF 2031",
+   "fuente_interes": "Informe anual 2025, p. 46: en explotación"
+  },
+  "ROKO B": {
+   "tipo": "Compradora",
+   "compras": [
+    0.352,
+    0.936,
+    1.0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.064,
+   "interes": {
+    "pagado": 64,
+    "cobrado": 10,
+    "impuestos": 0.251
+   },
+   "durabilidad": 12,
+   "fuente": "auditoría del FCF 2031 (documentos de la compañía)",
+   "fuente_interes": "Informe anual 2025: en explotación"
+  },
+  "USPH": {
+   "tipo": "Compradora",
+   "compras": [
+    0.34,
+    0.59,
+    0.674
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.41,
+   "interes": {
+    "pagado": 9.4,
+    "cobrado": 0.1,
+    "impuestos": 0.255
+   },
+   "durabilidad": 12,
+   "fuente": "auditoría del FCF 2031 (documentos de la compañía): en 2022-25 gastó el 107%; para el 5% que crece la fila basta con menos",
+   "fuente_interes": "10-K de 2025"
+  },
+  "SAP": {
+   "tipo": "Ligera",
+   "compras": [
+    0.07,
+    0.1,
+    0.11
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.756,
+   "durabilidad": 14,
+   "fuente": "20-F 2022-25: 843 M€ al año en compras netas, sobre unos 8.500 de caja media hasta 2031",
+   "fuente_interes": "Informe anual 2025: paga 574 M€ en financiación y cobra 420 en inversión; van fuera del FCF de la fila"
+  },
+  "VYLR": {
+   "tipo": "Cíclica",
+   "compras": [
+    0,
+    0,
+    0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.95,
+   "interes": {
+    "pagado": 139,
+    "cobrado": 0,
+    "impuestos": 0.23
+   },
+   "normaliza": true,
+   "durabilidad": 14,
+   "fuente": "marco a 2029 de la compañía: 3.000 M$ de recompras y dividendo, sin compras previstas",
+   "fuente_interes": "Cuentas proforma de la separación (nov-2026): 139 M$ de intereses en un año"
+  },
+  "RCL": {
+   "tipo": "Capex de crecimiento",
+   "compras": [
+    0,
+    0,
+    0
+   ],
+   "capex_crec": [
+    0.685,
+    0.584,
+    0.495
+   ],
+   "capex_crec_2031": [
+    0.663,
+    0.512,
+    0.395
+   ],
+   "reparte": 0.416,
+   "interes": {
+    "pagado": 856,
+    "cobrado": 24,
+    "impuestos": 0.1
+   },
+   "durabilidad": 10,
+   "fuente": "10-K 2025: sin compras; 824 M$ de dividendos y 1.159 de recompras. Los barcos van aparte + capex de crecimiento: 10-Q 3T26: 3.519 M$ al año en barcos",
+   "fuente_interes": "10-K de 2025: 864 pagados menos 8 de arrendamientos; 24 cobrados"
+  },
+  "EL": {
+   "tipo": "Compradora",
+   "compras": [
+    0.29,
+    0.415,
+    0.469
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.386,
+   "interes": {
+    "pagado": 120,
+    "cobrado": 0,
+    "impuestos": 0.235
+   },
+   "durabilidad": 14,
+   "fuente": "informes anuales y nota de resultados 2025, 2022-2025",
+   "fuente_interes": "Nota de resultados 2025: 226 M€ netos pagados, menos ~106 de alquileres (EBITDA de la fila)"
+  },
+  "LUN": {
+   "tipo": "Se agota",
+   "compras": [
+    0,
+    0,
+    0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.872,
+   "implicito": true,
+   "durabilidad": 10,
+   "activos": {
+    "nota": "Modelo mina a mina; tras 2031, al 7% real. Vicuña al 50% y con un 15% de descuento por riesgo",
+    "escenarios": [
+     {
+      "nombre": "Cobre 4,51 $ (media 2025)",
+      "peso": 0.25,
+      "caja_hoy": -221.0,
+      "flujos": [
+       [
+        0.5,
+        654.23
+       ],
+       [
+        1.5,
+        636.03
+       ],
+       [
+        2.5,
+        656.72
+       ],
+       [
+        2.7,
+        -3900.58
+       ],
+       [
+        3.5,
+        669.86
+       ],
+       [
+        4.5,
+        683.26
+       ]
+      ],
+      "resto": [
+       5,
+       16642.67
+      ]
+     },
+     {
+      "nombre": "Cobre 5,29 $ (media desde 2025)",
+      "peso": 0.5,
+      "caja_hoy": -221.0,
+      "flujos": [
+       [
+        0.5,
+        954.46
+       ],
+       [
+        1.5,
+        924.75
+       ],
+       [
+        2.5,
+        955.47
+       ],
+       [
+        2.7,
+        -3900.58
+       ],
+       [
+        3.5,
+        974.58
+       ],
+       [
+        4.5,
+        994.08
+       ]
+      ],
+      "resto": [
+       5,
+       21907.85
+      ]
+     },
+     {
+      "nombre": "Cobre 6,14 $ (media 2026)",
+      "peso": 0.25,
+      "caja_hoy": -221.0,
+      "flujos": [
+       [
+        0.5,
+        1327.11
+       ],
+       [
+        1.5,
+        1283.23
+       ],
+       [
+        2.5,
+        1325.76
+       ],
+       [
+        2.7,
+        -3900.58
+       ],
+       [
+        3.5,
+        1352.27
+       ],
+       [
+        4.5,
+        1379.32
+       ]
+      ],
+      "resto": [
+       5,
+       30445.71
+      ]
+     }
+    ]
+   },
+   "fuente": "modelo mina a mina",
+   "fuente_interes": "Modelo activo por activo"
+  },
+  "HOME": {
+   "tipo": "Promotora",
+   "compras": [
+    0,
+    0,
+    0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.0,
+   "implicito": true,
+   "durabilidad": 9,
+   "activos": {
+    "nota": "Reparto de cada escenario y venta en 2031 a su precio sobre activos",
+    "por_accion": true,
+    "escenarios": [
+     {
+      "nombre": "S1 Escasez",
+      "peso": 0.175,
+      "flujos": [
+       [
+        1,
+        2.58
+       ],
+       [
+        2,
+        2.58
+       ],
+       [
+        3,
+        1.31
+       ],
+       [
+        4,
+        1.31
+       ],
+       [
+        5,
+        1.31
+       ]
+      ],
+      "resto": [
+       5,
+       18.1
+      ]
+     },
+     {
+      "nombre": "S2 Base",
+      "peso": 0.35,
+      "flujos": [
+       [
+        1,
+        2.58
+       ],
+       [
+        2,
+        2.32
+       ],
+       [
+        3,
+        1.2
+       ],
+       [
+        4,
+        1.2
+       ],
+       [
+        5,
+        1.2
+       ]
+      ],
+      "resto": [
+       5,
+       13.8
+      ]
+     },
+     {
+      "nombre": "S3 Se construye",
+      "peso": 0.15,
+      "flujos": [
+       [
+        1,
+        2.58
+       ],
+       [
+        2,
+        2.06
+       ],
+       [
+        3,
+        0.79
+       ],
+       [
+        4,
+        0.79
+       ],
+       [
+        5,
+        0.79
+       ]
+      ],
+      "resto": [
+       5,
+       9.4
+      ]
+     },
+     {
+      "nombre": "S4 Tipos 5%",
+      "peso": 0.25,
+      "flujos": [
+       [
+        1,
+        1.44
+       ],
+       [
+        2,
+        0.39
+       ],
+       [
+        3,
+        0.43
+       ],
+       [
+        4,
+        0.43
+       ],
+       [
+        5,
+        0.43
+       ]
+      ],
+      "resto": [
+       5,
+       10.8
+      ]
+     },
+     {
+      "nombre": "S5 Crisis",
+      "peso": 0.075,
+      "flujos": [
+       [
+        1,
+        1.44
+       ],
+       [
+        2,
+        0.0
+       ],
+       [
+        3,
+        0.02
+       ],
+       [
+        4,
+        0.02
+       ],
+       [
+        5,
+        0.02
+       ]
+      ],
+      "resto": [
+       5,
+       6.5
+      ]
+     }
+    ]
+   },
+   "fuente": "modelo propio: lo que reparte cada escenario",
+   "fuente_interes": "Promotora: se valora por lo que reparte y por lo que vale en 2031"
+  },
+  "ANT": {
+   "tipo": "Sin caja todavía",
+   "compras": [
+    0,
+    0,
+    0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.0,
+   "durabilidad": 9,
+   "fuente": "modelo propio: la caja neta cambia año a año",
+   "fuente_interes": "Modelo propio",
+   "modelo": {
+    "escenarios": [
+     {
+      "nombre": "Frontera sostenida",
+      "peso": 0.43,
+      "fcf": [
+       -14117.0,
+       -9600.0,
+       18707.2,
+       51421.72,
+       73427.31
+      ],
+      "caja": [
+       -26037.01,
+       -2447.26,
+       25774.29,
+       59390.9,
+       83475.18
+      ],
+      "reparte": 0.0,
+      "fcf_multiplo": 73427.3107,
+      "multiplo": 22.48184,
+      "caja_neta": 230401.0,
+      "acciones": 18500.33963,
+      "dilucion": 1.02
+     },
+     {
+      "nombre": "Motor de la economía del conocimiento",
+      "peso": 0.15,
+      "fcf": [
+       2900.5,
+       35975.0,
+       84712.85,
+       128521.62,
+       177884.85
+      ],
+      "caja": [
+       -9019.51,
+       43723.35,
+       93991.52,
+       141089.99,
+       195391.37
+      ],
+      "reparte": 0.0,
+      "fcf_multiplo": 177884.85,
+      "multiplo": 30.0,
+      "caja_neta": 230401.0,
+      "acciones": 19247.753352,
+      "dilucion": 1.06121
+     },
+     {
+      "nombre": "Comoditización",
+      "peso": 0.25,
+      "fcf": [
+       -13287.0,
+       -25850.0,
+       -23875.0,
+       -11825.0,
+       11156.57
+      ],
+      "caja": [
+       -25207.01,
+       -18668.21,
+       -17346.6,
+       -5903.73,
+       16871.21
+      ],
+      "reparte": 0.0,
+      "fcf_multiplo": 11156.571,
+      "multiplo": 18.0,
+      "caja_neta": 180146.67,
+      "acciones": 18137.587873
+     },
+     {
+      "nombre": "Muro político y exceso de capacidad",
+      "peso": 0.07,
+      "fcf": [
+       -9912.0,
+       -28175.0,
+       -34000.0,
+       -28700.0,
+       -14000.0
+      ],
+      "caja": [
+       -21832.01,
+       -20875.09,
+       -27430.71,
+       -23090.79,
+       -9198.97
+      ],
+      "reparte": 0.0,
+      "fcf_multiplo": -14000.0,
+      "multiplo": 6.0,
+      "caja_neta": 127973.44,
+      "acciones": 18137.587873
+     },
+     {
+      "nombre": "Pierde la frontera",
+      "peso": 0.1,
+      "fcf": [
+       -13737.0,
+       -45700.0,
+       -66100.0,
+       -71750.0,
+       -68450.0
+      ],
+      "caja": [
+       -25657.01,
+       -38533.96,
+       -60282.65,
+       -68042.54,
+       -67124.03
+      ],
+      "reparte": 0.0,
+      "fcf_multiplo": -68450.0,
+      "multiplo": 6.0,
+      "caja_neta": -29239.19,
+      "acciones": 18137.587873
+     }
+    ]
+   }
+  }
+ }
+}

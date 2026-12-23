@@ -139,8 +139,8 @@ El módulo `src/alerts.py` detecta eventos cada vez que corre el build y puede e
 | Tipo | Severidad | Trigger |
 |---|---|---|
 | **hunting_ground_entry** | HIGH | Empresa entra en Composite≥7.5 + EV/FCF≤20 |
-| **asymmetry_improved** | HIGH | Best IRR>20% **y** Worst IRR>-5% |
-| **best_irr_crossed_25** | HIGH | Best IRR cruza el 25% al alza |
+| **asymmetry_improved** | HIGH | Best IRR>23% **y** Worst IRR>-1% (método anterior: 20% y -5%) |
+| **best_irr_crossed_25** | HIGH | Best IRR cruza el 28% al alza (método anterior: 25%) |
 | **new_top_tier** | HIGH | Nueva empresa entra en Composite≥7.5 |
 | **composite_upgrade** | MEDIUM | Rating composite sube ≥0.5 puntos |
 | **composite_downgrade** | MEDIUM | Rating composite baja ≥0.5 puntos |
@@ -355,6 +355,24 @@ Uso personal. No es investment advice.
 
 ---
 
+## Método de valoración (23-dic-2026)
+
+Los precios de compra (columnas BV y BW del Excel) y las TIR (BL y BM) salen de `src/valuation_v2.py`. Los dos métodos usan los mismos flujos de 2027-31 y la misma deuda; solo cambia cómo se valora la empresa en 2031.
+
+| Método | Valor en 2031 |
+|---|---|
+| Monte Carlo | FCF de 2031 por el múltiplo de la fila, más caja o menos deuda |
+| DCF | FCF de 2031 por el múltiplo que justifica su crecimiento, que se apaga en 3-10 años según la durabilidad, más caja o menos deuda |
+
+- La caja de cada año cuenta. Si se reparte, se cobra ese año; si se queda, se suma en 2031; si se gasta en comprar empresas o crecer, se resta.
+- Hasta 2031 se descuenta a la TIR exigida de cada empresa (BU). Después, a esa TIR menos 3 puntos, con un mínimo del 8%.
+- Las empresas que se agotan (Kistos, International Petroleum, Lundin) se valoran activo por activo, sin perpetuidad.
+- Los supuestos de cada empresa están en `data/metodo_v2.json`: tipo de negocio, compras, inversión para crecer, intereses y durabilidad. Salen de los documentos de cada compañía. Una fila nueva necesita su ficha; sin ella se valora con el método anterior y el build lo avisa.
+
+**Respaldo.** El método anterior sigue en `src/valuation.py` y sus precios de compra, en las columnas CG-CJ. Con `"oficial": "v1"` en `data/metodo_v2.json`, la web y las alertas vuelven a él con sus umbrales; en el Excel hay que recuperar BL, BM y BV-BY.
+
+---
+
 ## v2.0 — Asymmetry & Terminal Safety (2026-05-19)
 
 Refactor profundo del modelo para alinearlo con la filosofía de inversión: largo plazo, asimetría positiva, riesgo de valor terminal = 0. Todas las métricas legacy se mantienen para compatibilidad (frontend antiguo sigue funcionando); las nuevas se añaden en paralelo.
@@ -368,7 +386,7 @@ Refactor profundo del modelo para alinearlo con la filosofía de inversión: lar
 | `kill_flag` | `True` si `survival_score < 0.5` OR `r3_terminal_risk < -10` | Fuerza `quality_zone = avoid` independientemente del rating |
 | `quality_zone` | Quadrant adaptativo: el cutoff EV/FCF depende del composite (35x si ≥8.5, 25x si ≥7.5, 20x si ≥7.0, 15x resto) | Una compounder excepcional puede pagar más múltiplo; un name mediocre no |
 | `quality_adjusted_multiple` | 50/50 blend de (EV/NOPAT)/ROIC y (EV/FCF)/(g + 1/duration) | Múltiplo ajustado por calidad de reinversión |
-| `irr_worst_repriced` / `irr_best_repriced` | Replica las fórmulas Excel: `FVE = (FCF·exit_mult + Cash − Debt)/Shares`; `IRR_worst = (FVE_min/Price)^(1/5)−1`; `IRR_best = (FVE_max/Price)^(1/4)−1` | IRRs realmente dinámicos al precio post-enrichment |
+| `irr_worst_repriced` / `irr_best_repriced` | Replica las fórmulas Excel: `FVE = (FCF·exit_mult + Cash − Debt)/Shares`; `IRR_worst = (FVE_min/Price)^(1/5)−1`; `IRR_best = (FVE_max/Price)^(1/4)−1` | IRRs realmente dinámicos al precio post-enrichment. Desde el 23-dic-2026 cuentan además la caja de cada año (ver «Método de valoración») |
 | `edge_to_fair` | `(geom_mean(FVE_min, FVE_max) / price) − 1` | Upside al fair value base |
 | `suggested_weight_pct` | `min(0.25 × Kelly × survival_score, 10%)` | Propuesta de tamaño (decides tú según convicción) |
 | `rating_dispersion` | `std(R1, R2, R3)` | Alto = "contested", bajo = consenso analista |

@@ -29,6 +29,7 @@ from src.analytics import (
 )
 from src.enrich import apply_quotes, fetch_currencies, fetch_quotes
 from src.etl import load_watchlist, validate
+from src import valuation_v2
 
 log = logging.getLogger(__name__)
 
@@ -195,7 +196,14 @@ def build(
         "version": "2.0",
         "currency_mismatches": fx_issues,
         "currency_unresolved": unresolved_fx,
+        "valuation_method": valuation_v2.oficial(),
     }
+    # 23-dic-2026: una fila nueva necesita su ficha en data/metodo_v2.json (sistema/config/metodo_v2_supuestos.json); sin
+    # ella se valora con el método anterior. No rompe el build: queda avisado aquí y en el log.
+    sin_ficha = [t for t in df["ticker"] if valuation_v2.ficha(t) is None]
+    if sin_ficha:
+        meta["valuation_method_missing"] = sin_ficha
+        log.warning("Sin ficha del método de valoración nuevo (van con el anterior): %s", sin_ficha)
 
     # 7. Earnings dates
     # 12-sep-2026: hasta hoy el panel leia data/earnings.json, un fichero escrito a mano el

@@ -15,7 +15,7 @@ from typing import Any
 import numpy as np
 import pandas as pd
 
-from src import fx, valuation
+from src import fx, valuation, valuation_v2
 
 log = logging.getLogger(__name__)
 
@@ -229,9 +229,10 @@ def _buy_prices(row, fx_map=None):
 
     - buy_gap_mc / buy_gap_dcf: cuánto tiene que moverse el precio para llegar al precio de compra
       (negativo = tiene que bajar; positivo = ya está por debajo).
-    - irr_mc_today: TIR ponderada del Monte Carlo a precio de hoy, exacta desde BV:
+    - irr_mc_today: TIR del Monte Carlo a precio de hoy. Con el método del 23-dic-2026 (src/valuation_v2.py), la del valor
+      esperado de los escenarios con la caja de 2027-31 dentro; con el anterior, exacta desde BV:
       (1 + TIR) = (1 + TIR exigida) · (BV / precio)^(1/5).
-    - irr_dcf_today: TIR implícita del DCF de 3 escenarios (src/valuation.py) a precio de hoy.
+    - irr_dcf_today: TIR implícita del DCF por escenarios a precio de hoy.
     - buy_zone: "ambos" (el precio cumple tu TIR por los dos métodos), "uno", "cerca" (a menos de
       un 10% del mayor de los dos precios de compra) o "lejos".
     """
@@ -242,15 +243,18 @@ def _buy_prices(row, fx_map=None):
     bmc, bdcf = _v(row.get("buy_price_mc")), _v(row.get("buy_price_dcf"))
     if price is None or price <= 0 or h is None:
         return out
+    factor = _fx_factor(row, fx_map)
+    nuevo = factor is not None and valuation_v2.activo(row.get("ticker"))
     if bmc is not None and bmc > 0:
         out["buy_gap_mc"] = bmc / price - 1
-        out["irr_mc_today"] = valuation.tir_desde_precio_compra(bmc, price, h)
+        r = valuation_v2.tir_mc(row, price, factor) if nuevo else None
+        out["irr_mc_today"] = r if r is not None else valuation.tir_desde_precio_compra(bmc, price, h)
         out["margin_mc"] = out["irr_mc_today"] - h
     if bdcf is not None:
         out["buy_gap_dcf"] = bdcf / price - 1
-    factor = _fx_factor(row, fx_map)
     if factor is not None:
-        r, lim = valuation.tir_implicita(row, price, factor, con_limite=True)
+        r, lim = (valuation_v2.tir_dcf(row, price, h, factor, con_limite=True) if nuevo
+                  else valuation.tir_implicita(row, price, factor, con_limite=True))
         if r is not None:
             out["irr_dcf_today"] = r
             out["irr_dcf_floor"] = lim == "suelo"
@@ -264,8 +268,10 @@ def _buy_prices(row, fx_map=None):
 
 
 def _reprice_valuation(row, fx_map=None):
+    """FVE y TIR de los dos extremos de la fila a precio de hoy. FVE = valor de 2031 por múltiplo. Con el método del
+    23-dic-2026 las TIR cuentan además la caja de 2027-31 (valuation_v2.tir_extremos); sin ficha del método, no."""
     out = {"fve_min_repriced": np.nan, "fve_max_repriced": np.nan,
-           "irr_worst_repriced": np.nan, "irr_best_repriced": np.nan}
+           "irr_worst_repriced": np.nan, "irr_best_repriced": np.nan, "valuation_method": "v1"}
     _v = _safe_float
     price = _v(row.get("price")); shares = _v(row.get("shares_out_m"))
     cash = _v(row.get("cash")); debt = _v(row.get("total_debt"))
@@ -305,6 +311,10 @@ def _reprice_valuation(row, fx_map=None):
             out["irr_best_repriced"] = float((fve_max / price) ** (1 / 5) - 1)
         else:
             out["irr_best_repriced"] = -0.99
+    if valuation_v2.activo(row.get("ticker")):
+        peor, mejor = valuation_v2.tir_extremos(row, price, factor)
+        if peor is not None and mejor is not None:
+            out.update(irr_worst_repriced=float(peor), irr_best_repriced=float(mejor), valuation_method="v2")
     return out
 
 
@@ -383,9 +393,9 @@ def _kelly_fractional(row, fraction=0.25, p_win=0.55):
         return np.nan
     if best <= 0:
         return 0.0
-    a = abs(worst); b = best
-    if a < 1e-6:
-        return float(fraction * 1.0)
+    # 23-dic-2026: si el peor escenario gana dinero no hay pérdida que medir (suelo del 1%, el mismo de la asimetría).
+    # Con abs(), una empresa cuyo peor caso pasaba de +1% a +10% salía con MENOS peso.
+    a = max(-worst, 0.01); b = best
     f_star = (p_win * (b / a) - (1 - p_win)) / (b / a)
     return float(max(0.0, fraction * f_star))
 
@@ -714,7 +724,7 @@ def enrich(df, fx_map=None, usd_map=None):
     out["rating_dispersion"] = out.apply(_rating_dispersion, axis=1)
     reprice_records = [_reprice_valuation(r, fx_map) for _, r in out.iterrows()]
     for col in ["fve_min_repriced", "fve_max_repriced",
-                "irr_worst_repriced", "irr_best_repriced"]:
+                "irr_worst_repriced", "irr_best_repriced", "valuation_method"]:
         out[col] = [rec[col] for rec in reprice_records]
     out["irr_repriced_delta"] = out["irr_best_repriced"] - out["irr_best"]
     qa_records = [_quality_adjusted_multiple(r) for _, r in out.iterrows()]
