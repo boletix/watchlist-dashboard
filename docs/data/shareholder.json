@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T20:32:26+00:00",
-    "n_tickers": 75,
-    "n_with_data": 75
+    "generated_at": "2026-12-24T09:25:21+00:00",
+    "n_tickers": 87,
+    "n_with_data": 87
   },
   "companies": {
     "VEEV": {
@@ -13,10 +13,10 @@
       "currency": "USD"
     },
     "MSFT": {
-      "buyback_yield_ttm": 0.0009629408426984936,
-      "dividend_yield": 0.89,
+      "buyback_yield_ttm": 0.0007699527634038636,
+      "dividend_yield": 0.0089,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.8909629408426986,
+      "net_shareholder_return": 0.009669952763403863,
       "currency": "USD"
     },
     "ADYEN": {
@@ -28,16 +28,16 @@
     },
     "BN": {
       "buyback_yield_ttm": -0.48996283222148007,
-      "dividend_yield": 0.67,
+      "dividend_yield": 0.0067,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.18003716777851997,
+      "net_shareholder_return": -0.4832628322214801,
       "currency": "USD"
     },
     "COST": {
       "buyback_yield_ttm": -6.542775084210028e-05,
-      "dividend_yield": 0.58,
+      "dividend_yield": 0.0058,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.5799345722491579,
+      "net_shareholder_return": 0.0057345722491578995,
       "currency": "USD"
     },
     "DSGX": {
@@ -49,9 +49,9 @@
     },
     "RAA": {
       "buyback_yield_ttm": 0.0,
-      "dividend_yield": 0.0259,
+      "dividend_yield": 0.0255,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.0259,
+      "net_shareholder_return": 0.0255,
       "currency": "EUR"
     },
     "ZS": {
@@ -77,30 +77,30 @@
     },
     "SU": {
       "buyback_yield_ttm": -0.00223041738728756,
-      "dividend_yield": 0.0181,
+      "dividend_yield": 0.0178,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.015869582612712443,
+      "net_shareholder_return": 0.01556958261271244,
       "currency": "EUR"
     },
     "ITX": {
       "buyback_yield_ttm": -0.0005203037165384361,
-      "dividend_yield": 0.0203,
+      "dividend_yield": 0.0202,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.019779696283461563,
+      "net_shareholder_return": 0.019679696283461563,
       "currency": "EUR"
     },
     "LOTB": {
       "buyback_yield_ttm": 0.0005083289639197209,
-      "dividend_yield": 0.62,
+      "dividend_yield": 0.0060999999999999995,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.6205083289639197,
+      "net_shareholder_return": 0.00660832896391972,
       "currency": "EUR"
     },
     "HLMA": {
       "buyback_yield_ttm": 6.194836208734506e-05,
-      "dividend_yield": 0.7,
+      "dividend_yield": 0.006999999999999999,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.7000619483620873,
+      "net_shareholder_return": 0.007061948362087345,
       "currency": "GBp"
     },
     "FICO": {
@@ -112,16 +112,16 @@
     },
     "LIFCO B": {
       "buyback_yield_ttm": 0.0,
-      "dividend_yield": 0.91,
+      "dividend_yield": 0.0086,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.91,
+      "net_shareholder_return": 0.0086,
       "currency": "SEK"
     },
     "EVD": {
       "buyback_yield_ttm": 0.0,
-      "dividend_yield": 0.019299999999999998,
+      "dividend_yield": 0.0192,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.019299999999999998,
+      "net_shareholder_return": 0.0192,
       "currency": "EUR"
     },
     "MNST": {
@@ -147,16 +147,16 @@
     },
     "VLTO": {
       "buyback_yield_ttm": -0.004042037186742118,
-      "dividend_yield": 0.52,
+      "dividend_yield": 0.0052,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.5159579628132579,
+      "net_shareholder_return": 0.0011579628132578814,
       "currency": "USD"
     },
     "LR": {
       "buyback_yield_ttm": 0.0018982809032665696,
-      "dividend_yield": 0.0175,
+      "dividend_yield": 0.0173,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.01939828090326657,
+      "net_shareholder_return": 0.01919828090326657,
       "currency": "EUR"
     },
     "JDG": {
@@ -168,23 +168,23 @@
     },
     "STMN": {
       "buyback_yield_ttm": 2.634040570508854e-07,
-      "dividend_yield": 0.85,
+      "dividend_yield": 0.0084,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.850000263404057,
+      "net_shareholder_return": 0.00840026340405705,
       "currency": "CHF"
     },
     "META": {
       "buyback_yield_ttm": 0.0019133389649935491,
-      "dividend_yield": 0.3,
+      "dividend_yield": 0.003,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.30191333896499356,
+      "net_shareholder_return": 0.004913338964993549,
       "currency": "USD"
     },
     "KKR": {
       "buyback_yield_ttm": -0.003624806772649062,
-      "dividend_yield": 0.87,
+      "dividend_yield": 0.0087,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.8663751932273509,
+      "net_shareholder_return": 0.005075193227350937,
       "currency": "USD"
     },
     "NET": {
@@ -203,16 +203,16 @@
     },
     "GOOG": {
       "buyback_yield_ttm": 0.010072885103595119,
-      "dividend_yield": 0.32,
+      "dividend_yield": 0.0032,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.3300728851035951,
+      "net_shareholder_return": 0.013272885103595118,
       "currency": "USD"
     },
     "ABBNE": {
       "buyback_yield_ttm": 0.010907923578449916,
-      "dividend_yield": 0.013600000000000001,
+      "dividend_yield": 0.0134,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.024507923578449917,
+      "net_shareholder_return": 0.024307923578449915,
       "currency": "CHF"
     },
     "GRMN": {
@@ -224,9 +224,9 @@
     },
     "KRX": {
       "buyback_yield_ttm": 0.010253213976411582,
-      "dividend_yield": 0.62,
+      "dividend_yield": 0.0060999999999999995,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.6302532139764115,
+      "net_shareholder_return": 0.016353213976411582,
       "currency": "EUR"
     },
     "KSPI": {
@@ -238,23 +238,23 @@
     },
     "CBAV": {
       "buyback_yield_ttm": -0.0015787270454156797,
-      "dividend_yield": 0.0294,
+      "dividend_yield": 0.0296,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.02782127295458432,
+      "net_shareholder_return": 0.02802127295458432,
       "currency": "EUR"
     },
     "NVDA": {
       "buyback_yield_ttm": 0.007067859623319852,
-      "dividend_yield": 0.73,
+      "dividend_yield": 0.0073,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.7370678596233199,
+      "net_shareholder_return": 0.01436785962331985,
       "currency": "USD"
     },
     "COR": {
       "buyback_yield_ttm": 0.0,
-      "dividend_yield": 0.053399999999999996,
+      "dividend_yield": 0.050199999999999995,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.053399999999999996,
+      "net_shareholder_return": 0.050199999999999995,
       "currency": "EUR"
     },
     "TSM": {
@@ -273,16 +273,16 @@
     },
     "PRY": {
       "buyback_yield_ttm": 0.0003582043695307712,
-      "dividend_yield": 0.86,
+      "dividend_yield": 0.0086,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.8603582043695308,
+      "net_shareholder_return": 0.008958204369530771,
       "currency": "EUR"
     },
     "JFN": {
       "buyback_yield_ttm": -0.027769586990563862,
-      "dividend_yield": 0.0319,
+      "dividend_yield": 0.031400000000000004,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.004130413009436135,
+      "net_shareholder_return": 0.003630413009436142,
       "currency": "CHF"
     },
     "CPR": {
@@ -294,9 +294,9 @@
     },
     "SIKA": {
       "buyback_yield_ttm": 3.287117668061136e-05,
-      "dividend_yield": 0.0192,
+      "dividend_yield": 0.019,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.01923287117668061,
+      "net_shareholder_return": 0.01903287117668061,
       "currency": "CHF"
     },
     "CHKP": {
@@ -308,23 +308,23 @@
     },
     "TGYM": {
       "buyback_yield_ttm": -0.0006509283172220123,
-      "dividend_yield": 0.025099999999999997,
+      "dividend_yield": 0.024700000000000003,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.024449071682777986,
+      "net_shareholder_return": 0.024049071682777992,
       "currency": "EUR"
     },
     "VID": {
       "buyback_yield_ttm": -0.04930209780741115,
-      "dividend_yield": 0.0172,
+      "dividend_yield": 0.017,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": -0.03210209780741115,
+      "net_shareholder_return": -0.03230209780741115,
       "currency": "EUR"
     },
     "TFPM": {
       "buyback_yield_ttm": -0.02643961170814384,
-      "dividend_yield": 0.79,
+      "dividend_yield": 0.0079,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.7635603882918562,
+      "net_shareholder_return": -0.01853961170814384,
       "currency": "CAD"
     },
     "NFLX": {
@@ -343,9 +343,9 @@
     },
     "MIPS": {
       "buyback_yield_ttm": 0.0,
-      "dividend_yield": 0.55,
+      "dividend_yield": 0.0051,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.55,
+      "net_shareholder_return": 0.0051,
       "currency": "SEK"
     },
     "FERG": {
@@ -371,16 +371,16 @@
     },
     "SGO": {
       "buyback_yield_ttm": 0.00839634075661331,
-      "dividend_yield": 0.032,
+      "dividend_yield": 0.031400000000000004,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.04039634075661331,
+      "net_shareholder_return": 0.03979634075661331,
       "currency": "EUR"
     },
     "TFF": {
       "buyback_yield_ttm": 0.0,
-      "dividend_yield": 0.0321,
+      "dividend_yield": 0.0326,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.0321,
+      "net_shareholder_return": 0.0326,
       "currency": "EUR"
     },
     "CELH": {
@@ -399,9 +399,9 @@
     },
     "VRLA": {
       "buyback_yield_ttm": -0.0009627174751651734,
-      "dividend_yield": 0.0547,
+      "dividend_yield": 0.0542,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.053737282524834826,
+      "net_shareholder_return": 0.053237282524834825,
       "currency": "EUR"
     },
     "KIST": {
@@ -434,9 +434,9 @@
     },
     "CSU": {
       "buyback_yield_ttm": 0.0,
-      "dividend_yield": 0.21,
+      "dividend_yield": 0.0021,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.21,
+      "net_shareholder_return": 0.0021,
       "currency": "CAD"
     },
     "UBER": {
@@ -455,16 +455,16 @@
     },
     "IP": {
       "buyback_yield_ttm": 0.0033325922555425343,
-      "dividend_yield": 0.85,
+      "dividend_yield": 0.0084,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.8533325922555425,
+      "net_shareholder_return": 0.011732592255542533,
       "currency": "EUR"
     },
     "RBT": {
       "buyback_yield_ttm": -0.0009306225430299523,
-      "dividend_yield": 0.014499999999999999,
+      "dividend_yield": 0.0144,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.013569377456970047,
+      "net_shareholder_return": 0.013469377456970048,
       "currency": "EUR"
     },
     "ROKO B": {
@@ -483,16 +483,16 @@
     },
     "SAP": {
       "buyback_yield_ttm": -0.0008311295724966266,
-      "dividend_yield": 0.0131,
+      "dividend_yield": 0.013300000000000001,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.012268870427503374,
+      "net_shareholder_return": 0.012468870427503375,
       "currency": "EUR"
     },
     "VYLR": {
       "buyback_yield_ttm": 0.0,
-      "dividend_yield": 0.77,
+      "dividend_yield": 0.0077,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.77,
+      "net_shareholder_return": 0.0077,
       "currency": "USD"
     },
     "RCL": {
@@ -504,23 +504,23 @@
     },
     "EL": {
       "buyback_yield_ttm": -0.014192193636078784,
-      "dividend_yield": 0.0256,
+      "dividend_yield": 0.0252,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.011407806363921217,
+      "net_shareholder_return": 0.011007806363921216,
       "currency": "EUR"
     },
     "LUN": {
       "buyback_yield_ttm": -0.10366142878425924,
-      "dividend_yield": 0.43,
+      "dividend_yield": 0.0042,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": 0.3263385712157407,
+      "net_shareholder_return": -0.09946142878425925,
       "currency": "CAD"
     },
     "HOME": {
       "buyback_yield_ttm": -0.32233572693435775,
-      "dividend_yield": 0.0862,
+      "dividend_yield": 0.0843,
       "sbc_dilution_pct": null,
-      "net_shareholder_return": -0.23613572693435775,
+      "net_shareholder_return": -0.23803572693435776,
       "currency": "EUR"
     },
     "ANT": {
@@ -529,6 +529,90 @@
       "sbc_dilution_pct": null,
       "net_shareholder_return": 0.0,
       "currency": "USD"
+    },
+    "NEM": {
+      "buyback_yield_ttm": 7.970562770562771e-05,
+      "dividend_yield": 0.0127,
+      "sbc_dilution_pct": null,
+      "net_shareholder_return": 0.012779705627705628,
+      "currency": "EUR"
+    },
+    "RMS": {
+      "buyback_yield_ttm": 1.3859509103627616e-05,
+      "dividend_yield": 0.0151,
+      "sbc_dilution_pct": null,
+      "net_shareholder_return": 0.015113859509103628,
+      "currency": "EUR"
+    },
+    "WKL": {
+      "buyback_yield_ttm": 0.0347761368555572,
+      "dividend_yield": 0.026600000000000002,
+      "sbc_dilution_pct": null,
+      "net_shareholder_return": 0.061376136855557206,
+      "currency": "EUR"
+    },
+    "GAW": {
+      "buyback_yield_ttm": -0.0022167764828982385,
+      "dividend_yield": 0.027200000000000002,
+      "sbc_dilution_pct": null,
+      "net_shareholder_return": 0.024983223517101763,
+      "currency": "GBp"
+    },
+    "AOF": {
+      "buyback_yield_ttm": 0.0,
+      "dividend_yield": 0.026600000000000002,
+      "sbc_dilution_pct": null,
+      "net_shareholder_return": 0.026600000000000002,
+      "currency": "EUR"
+    },
+    "PUUILO": {
+      "buyback_yield_ttm": -0.0015017580986278008,
+      "dividend_yield": 0.0388,
+      "sbc_dilution_pct": null,
+      "net_shareholder_return": 0.0372982419013722,
+      "currency": "EUR"
+    },
+    "FSG": {
+      "buyback_yield_ttm": 0.0028579256167876356,
+      "dividend_yield": 0.0632,
+      "sbc_dilution_pct": null,
+      "net_shareholder_return": 0.06605792561678764,
+      "currency": "GBp"
+    },
+    "LNG": {
+      "buyback_yield_ttm": 0.05178571428571429,
+      "dividend_yield": 0.008199999999999999,
+      "sbc_dilution_pct": null,
+      "net_shareholder_return": 0.05998571428571429,
+      "currency": "USD"
+    },
+    "CW": {
+      "buyback_yield_ttm": 0.021017222945317403,
+      "dividend_yield": 0.0021,
+      "sbc_dilution_pct": null,
+      "net_shareholder_return": 0.023117222945317404,
+      "currency": "USD"
+    },
+    "PDD": {
+      "buyback_yield_ttm": -0.022447350801800908,
+      "dividend_yield": 0.0,
+      "sbc_dilution_pct": null,
+      "net_shareholder_return": -0.022447350801800908,
+      "currency": "USD"
+    },
+    "BABA": {
+      "buyback_yield_ttm": 0.021935113433136227,
+      "dividend_yield": 0.0126,
+      "sbc_dilution_pct": null,
+      "net_shareholder_return": 0.03453511343313623,
+      "currency": "USD"
+    },
+    "FFH": {
+      "buyback_yield_ttm": 0.03615769057939897,
+      "dividend_yield": 0.006999999999999999,
+      "sbc_dilution_pct": null,
+      "net_shareholder_return": 0.04315769057939897,
+      "currency": "CAD"
     }
   }
 }

@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T20:32:30+00:00",
-    "n_alerts": 3,
+    "generated_at": "2026-12-24T09:25:23+00:00",
+    "n_alerts": 6,
     "by_severity": {
-      "high": 2,
-      "medium": 0,
+      "high": 3,
+      "medium": 2,
       "low": 1
     }
   },
@@ -12,14 +12,27 @@
     {
       "type": "asymmetry_improved",
       "severity": "high",
-      "ticker": "NVDA",
-      "name": "NVDA",
-      "category": "IA",
-      "message": "NVDA now has favorable IRR asymmetry (best 24.1%, worst 3.6%)",
+      "ticker": "BABA",
+      "name": "BABA",
+      "category": "Consumo",
+      "message": "BABA now has favorable IRR asymmetry (best 24.9%, worst 1.9%)",
       "metrics": {
-        "irr_best": 0.24059052858055577,
-        "irr_worst": 0.03602237991803363,
-        "irr_asymmetry_ratio": 4.091362973250443
+        "irr_best": 0.2490438521750316,
+        "irr_worst": 0.019372097371387252,
+        "irr_asymmetry_ratio": 4.593435096072887
+      }
+    },
+    {
+      "type": "asymmetry_improved",
+      "severity": "high",
+      "ticker": "FSG",
+      "name": "FSG",
+      "category": "Real Assets",
+      "message": "FSG now has favorable IRR asymmetry (best 23.1%, worst 2.5%)",
+      "metrics": {
+        "irr_best": 0.23064169427235043,
+        "irr_worst": 0.025090896319149958,
+        "irr_asymmetry_ratio": 4.111015959064009
       }
     },
     {
@@ -28,10 +41,36 @@
       "ticker": "SOM",
       "name": "SOM",
       "category": "construction",
-      "message": "SOM Best IRR crossed 25% (24.4% → 25.7%)",
+      "message": "SOM Best IRR crossed 25% (24.4% → 26.1%)",
       "metrics": {
         "from": 0.24436493715923868,
-        "to": 0.25660900073103954
+        "to": 0.2607420811002137
+      }
+    },
+    {
+      "type": "composite_upgrade",
+      "severity": "medium",
+      "ticker": "IPCO",
+      "name": "IPCO",
+      "category": "Materials",
+      "message": "IPCO composite upgraded 1.83 → 3.62 (+1.79)",
+      "metrics": {
+        "from": 1.83,
+        "to": 3.62,
+        "delta": 1.79
+      }
+    },
+    {
+      "type": "composite_upgrade",
+      "severity": "medium",
+      "ticker": "MIPS",
+      "name": "MIPS",
+      "category": "IP owner",
+      "message": "MIPS composite upgraded 4.89 → 5.55 (+0.66)",
+      "metrics": {
+        "from": 4.89,
+        "to": 5.55,
+        "delta": 0.6600000000000001
       }
     },
     {
@@ -43,7 +82,7 @@
       "message": "ADYEN exited Hunting Ground",
       "metrics": {
         "rating_composite": 7.8,
-        "ev_fcf": 20.17165938069217
+        "ev_fcf": 20.26395810564663
       }
     }
   ]

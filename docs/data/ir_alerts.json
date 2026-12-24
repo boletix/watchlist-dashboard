@@ -1,47 +1,135 @@
 {
  "meta": {
-  "generated_at": "2026-12-23T20:33:24+00:00",
-  "n_tickers": 75,
+  "generated_at": "2026-12-24T09:26:10+00:00",
+  "n_tickers": 87,
   "days_back": 10,
-  "n_documents": 3,
-  "n_calendar_drift": 12,
-  "n_financial_drift": 23,
+  "n_documents": 11,
+  "n_calendar_drift": 15,
+  "n_financial_drift": 28,
   "n_errors": 0,
   "seeded": false
  },
  "documents": [
   {
-   "id": "news:7501daf7-78a8-38ad-a384-69c0260a9f11",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "Charlie Munger Said Somebody ‘Wanted a $30,000 Bribe’ Over Costco’s First China Store and the CEO Wouldn’t Discuss Going There for ‘About 30 Years’",
-   "date": "2026-12-23",
-   "url": "https://www.barchart.com/story/news/9411423/charlie-munger-said-somebody-wanted-a-30-000-bribe-over-costcos-first-china-store-and-the-ceo-wouldnt-discuss-going-there-for-about-30-years",
+   "id": "sec:0001104659-26-138825:6-K",
+   "source": "SEC EDGAR",
+   "form": "6-K",
+   "title": "Hecho relevante (extranjero) — FORM 6-K",
+   "date": "2026-12-18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926138825/tm2632309d1_6k.htm",
    "priority": "media",
+   "ticker": "PDD",
+   "name": "PDD"
+  },
+  {
+   "id": "sec:0001104659-26-140602:8-K",
+   "source": "SEC EDGAR",
+   "form": "8-K",
+   "title": "Hecho relevante — FORM 8-K",
+   "date": "2026-12-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926140602/tm2632608d1_8k.htm",
+   "priority": "media",
+   "ticker": "CRWD",
+   "name": "CRWD"
+  },
+  {
+   "id": "sec:0001628280-26-079474:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-16",
+   "url": "https://www.sec.gov/Archives/edgar/data/26324/000162828026079474/xslF345X06/wk-form4_1797429474.xml",
+   "priority": "baja",
+   "ticker": "CW",
+   "name": "CW"
+  },
+  {
+   "id": "sec:0001628280-26-080047:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/26324/000162828026080047/xslF345X06/wk-form4_1797541361.xml",
+   "priority": "baja",
+   "ticker": "CW",
+   "name": "CW"
+  },
+  {
+   "id": "sec:0001628280-26-080044:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/26324/000162828026080044/xslF345X06/wk-form4_1797541309.xml",
+   "priority": "baja",
+   "ticker": "CW",
+   "name": "CW"
+  },
+  {
+   "id": "sec:0000909832-26-000197:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — PRIMARY DOCUMENT",
+   "date": "2026-12-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000197/xslF345X06/form4.xml",
+   "priority": "baja",
    "ticker": "COST",
    "name": "COST"
   },
   {
-   "id": "sec:0001193125-26-507954:4",
+   "id": "sec:0000950103-26-019780:4",
    "source": "SEC EDGAR",
    "form": "4",
-   "title": "Operacion de un insider — 4",
+   "title": "Operacion de un insider — FORM 4",
    "date": "2026-12-23",
-   "url": "https://www.sec.gov/Archives/edgar/data/2161815/000119312526507954/xslF345X06/ownership.xml",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019780/xslF345X06/ownership.xml",
    "priority": "baja",
-   "ticker": "BN",
-   "name": "BN"
+   "ticker": "META",
+   "name": "META"
   },
   {
-   "id": "sec:0001193125-26-507945:4",
+   "id": "sec:0001921602-26-000014:4",
    "source": "SEC EDGAR",
    "form": "4",
-   "title": "Operacion de un insider — 4",
+   "title": "Operacion de un insider — Operacion de un insider",
    "date": "2026-12-23",
-   "url": "https://www.sec.gov/Archives/edgar/data/2161815/000119312526507945/xslF345X06/ownership.xml",
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000192160226000014/xslF345X06/form4-12232026_071210.xml",
    "priority": "baja",
-   "ticker": "BN",
-   "name": "BN"
+   "ticker": "CRWD",
+   "name": "CRWD"
+  },
+  {
+   "id": "sec:0001968270-26-000017:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — Operacion de un insider",
+   "date": "2026-12-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000196827026000017/xslF345X06/form4-12232026_071207.xml",
+   "priority": "baja",
+   "ticker": "CRWD",
+   "name": "CRWD"
+  },
+  {
+   "id": "sec:0001778564-26-000239:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — Operacion de un insider",
+   "date": "2026-12-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000239/xslF345X06/form4-12232026_071204.xml",
+   "priority": "baja",
+   "ticker": "CRWD",
+   "name": "CRWD"
+  },
+  {
+   "id": "sec:0001778610-26-000031:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — Operacion de un insider",
+   "date": "2026-12-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177861026000031/xslF345X06/form4-12232026_071201.xml",
+   "priority": "baja",
+   "ticker": "CRWD",
+   "name": "CRWD"
   }
  ],
  "financial_drift": [
@@ -132,13 +220,13 @@
   {
    "ticker": "KKR",
    "ultimo_trimestre_publicado": "2026-09-30",
-   "ultimos_resultados_en_excel": "2026-11-04",
+   "ultimos_resultados_en_excel": "2026-11-09",
    "revenue_ltm_mercado": 20346.9,
    "revenue_ltm_excel": 20346.9,
    "desvio_revenue": -0.0,
    "fcf_ltm_mercado": 2093.7,
-   "fcf_ltm_excel": 5819.1,
-   "desvio_fcf": -0.6402,
+   "fcf_ltm_excel": 5458.1,
+   "desvio_fcf": -0.6164,
    "trimestre_nuevo": false,
    "sospecha_unidades": false,
    "severidad": "media"
@@ -366,6 +454,76 @@
    "trimestre_nuevo": false,
    "sospecha_unidades": false,
    "severidad": "media"
+  },
+  {
+   "ticker": "NEM",
+   "ultimo_trimestre_publicado": "2026-09-30",
+   "ultimos_resultados_en_excel": "2026-11-05",
+   "revenue_ltm_mercado": 1337.1,
+   "revenue_ltm_excel": 1337.1,
+   "desvio_revenue": -0.0,
+   "fcf_ltm_mercado": 408.7,
+   "fcf_ltm_excel": 360.8,
+   "desvio_fcf": 0.1327,
+   "trimestre_nuevo": false,
+   "sospecha_unidades": false,
+   "severidad": "media"
+  },
+  {
+   "ticker": "LNG",
+   "ultimo_trimestre_publicado": "2026-09-30",
+   "ultimos_resultados_en_excel": "2026-10-29",
+   "revenue_ltm_mercado": 23223.0,
+   "revenue_ltm_excel": 23223.0,
+   "desvio_revenue": 0.0,
+   "fcf_ltm_mercado": 3787.0,
+   "fcf_ltm_excel": 5560.0,
+   "desvio_fcf": -0.3189,
+   "trimestre_nuevo": false,
+   "sospecha_unidades": false,
+   "severidad": "media"
+  },
+  {
+   "ticker": "PDD",
+   "ultimo_trimestre_publicado": "2026-09-30",
+   "ultimos_resultados_en_excel": "2026-11-19",
+   "revenue_ltm_mercado": 450775.7,
+   "revenue_ltm_excel": 450840.0,
+   "desvio_revenue": -0.0001,
+   "fcf_ltm_mercado": 108108.5,
+   "fcf_ltm_excel": 93534.0,
+   "desvio_fcf": 0.1558,
+   "trimestre_nuevo": false,
+   "sospecha_unidades": false,
+   "severidad": "media"
+  },
+  {
+   "ticker": "BABA",
+   "ultimo_trimestre_publicado": "2026-09-30",
+   "ultimos_resultados_en_excel": "2026-11-19",
+   "revenue_ltm_mercado": 1068695.0,
+   "revenue_ltm_excel": 1068695.0,
+   "desvio_revenue": 0.0,
+   "fcf_ltm_mercado": -42860.0,
+   "fcf_ltm_excel": -85096.0,
+   "desvio_fcf": 0.4963,
+   "trimestre_nuevo": false,
+   "sospecha_unidades": false,
+   "severidad": "media"
+  },
+  {
+   "ticker": "FFH",
+   "ultimo_trimestre_publicado": "2026-09-30",
+   "ultimos_resultados_en_excel": "2026-11-03",
+   "revenue_ltm_mercado": 28875.1,
+   "revenue_ltm_excel": 45098.0,
+   "desvio_revenue": -0.3597,
+   "fcf_ltm_mercado": -1546.6,
+   "fcf_ltm_excel": 4425.0,
+   "desvio_fcf": -1.3495,
+   "trimestre_nuevo": false,
+   "sospecha_unidades": false,
+   "severidad": "media"
   }
  ],
  "calendar_drift": [
@@ -406,10 +564,10 @@
   },
   {
    "ticker": "JFN",
-   "excel": "2027-03-25",
+   "excel": "2027-04-15",
    "market": "2027-03-30",
    "estimated": false,
-   "delta_days": 5
+   "delta_days": -16
   },
   {
    "ticker": "CHKP",
@@ -452,6 +610,27 @@
    "market": "2027-02-25",
    "estimated": false,
    "delta_days": 36
+  },
+  {
+   "ticker": "AOF",
+   "excel": "2027-01-29",
+   "market": "2027-03-10",
+   "estimated": false,
+   "delta_days": 40
+  },
+  {
+   "ticker": "FSG",
+   "excel": "2027-06-24",
+   "market": "2027-06-28",
+   "estimated": false,
+   "delta_days": 4
+  },
+  {
+   "ticker": "BABA",
+   "excel": "2027-03-18",
+   "market": "2027-02-17",
+   "estimated": false,
+   "delta_days": -29
   }
  ],
  "todo_excel": [
@@ -500,7 +679,7 @@
   {
    "ticker": "KKR",
    "accion": "CUENTAS DESFASADAS en el Excel",
-   "motivo": "ingresos LTM: Excel 20346.9 vs mercado 20346.9 (-0.0%); FCF LTM: Excel 5819.1 vs mercado 2093.7 (-64.0%)",
+   "motivo": "ingresos LTM: Excel 20346.9 vs mercado 20346.9 (-0.0%); FCF LTM: Excel 5458.1 vs mercado 2093.7 (-61.6%)",
    "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
    "urls": []
   },
@@ -617,6 +796,41 @@
    "urls": []
   },
   {
+   "ticker": "NEM",
+   "accion": "CUENTAS DESFASADAS en el Excel",
+   "motivo": "ingresos LTM: Excel 1337.1 vs mercado 1337.1 (-0.0%); FCF LTM: Excel 360.8 vs mercado 408.7 (+13.3%)",
+   "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
+   "urls": []
+  },
+  {
+   "ticker": "LNG",
+   "accion": "CUENTAS DESFASADAS en el Excel",
+   "motivo": "ingresos LTM: Excel 23223.0 vs mercado 23223.0 (+0.0%); FCF LTM: Excel 5560.0 vs mercado 3787.0 (-31.9%)",
+   "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
+   "urls": []
+  },
+  {
+   "ticker": "PDD",
+   "accion": "CUENTAS DESFASADAS en el Excel",
+   "motivo": "ingresos LTM: Excel 450840.0 vs mercado 450775.7 (-0.0%); FCF LTM: Excel 93534.0 vs mercado 108108.5 (+15.6%)",
+   "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
+   "urls": []
+  },
+  {
+   "ticker": "BABA",
+   "accion": "CUENTAS DESFASADAS en el Excel",
+   "motivo": "ingresos LTM: Excel 1068695.0 vs mercado 1068695.0 (+0.0%); FCF LTM: Excel -85096.0 vs mercado -42860.0 (+49.6%)",
+   "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
+   "urls": []
+  },
+  {
+   "ticker": "FFH",
+   "accion": "CUENTAS DESFASADAS en el Excel",
+   "motivo": "ingresos LTM: Excel 45098.0 vs mercado 28875.1 (-36.0%); FCF LTM: Excel 4425.0 vs mercado -1546.6 (-134.9%)",
+   "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
+   "urls": []
+  },
+  {
    "ticker": "VEEV",
    "accion": "Corregir la fecha de proximos resultados",
    "motivo": "El Excel dice 2027-03-03 y el mercado dice 2027-03-10 (7 dias de diferencia) — la del Excel era una estimacion",
@@ -654,7 +868,7 @@
   {
    "ticker": "JFN",
    "accion": "Corregir la fecha de proximos resultados",
-   "motivo": "El Excel dice 2027-03-25 y el mercado dice 2027-03-30 (5 dias de diferencia)",
+   "motivo": "El Excel dice 2027-04-15 y el mercado dice 2027-03-30 (-16 dias de diferencia)",
    "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
    "urls": []
   },
@@ -697,6 +911,27 @@
    "ticker": "HOME",
    "accion": "Corregir la fecha de proximos resultados",
    "motivo": "El Excel dice 2027-01-20 y el mercado dice 2027-02-25 (36 dias de diferencia)",
+   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
+   "urls": []
+  },
+  {
+   "ticker": "AOF",
+   "accion": "Corregir la fecha de proximos resultados",
+   "motivo": "El Excel dice 2027-01-29 y el mercado dice 2027-03-10 (40 dias de diferencia)",
+   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
+   "urls": []
+  },
+  {
+   "ticker": "FSG",
+   "accion": "Corregir la fecha de proximos resultados",
+   "motivo": "El Excel dice 2027-06-24 y el mercado dice 2027-06-28 (4 dias de diferencia)",
+   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
+   "urls": []
+  },
+  {
+   "ticker": "BABA",
+   "accion": "Corregir la fecha de proximos resultados",
+   "motivo": "El Excel dice 2027-03-18 y el mercado dice 2027-02-17 (-29 dias de diferencia)",
    "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
    "urls": []
   }

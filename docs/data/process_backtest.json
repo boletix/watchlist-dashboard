@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T20:33:24+00:00",
+    "generated_at": "2026-12-24T09:26:10+00:00",
     "n_snapshots": 44,
     "first_snapshot": "2026-04-19",
-    "last_snapshot": "2026-12-23",
+    "last_snapshot": "2026-12-24",
     "has_enough_data": true,
     "notice": null
   },
@@ -11,7 +11,7 @@
     {
       "ticker": "OTLY",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": -0.73,
       "rating_last": 2.37,
@@ -19,12 +19,12 @@
       "geom_first": null,
       "geom_last": 3.8122412258294043,
       "geom_delta": null,
-      "price_pct_change": -0.16383136668578713
+      "price_pct_change": -0.16642011270849988
     },
     {
       "ticker": "TFPM",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 4.98,
       "rating_last": 7.1,
@@ -32,12 +32,25 @@
       "geom_first": null,
       "geom_last": 6.994827622703241,
       "geom_delta": null,
-      "price_pct_change": 0.2117711945457803
+      "price_pct_change": 0.21067105937372665
+    },
+    {
+      "ticker": "IPCO",
+      "first_date": "2026-04-19",
+      "last_date": "2026-12-24",
+      "n_obs": 44,
+      "rating_first": 1.51,
+      "rating_last": 3.62,
+      "rating_delta": 2.1100000000000003,
+      "geom_first": null,
+      "geom_last": 4.136633824698972,
+      "geom_delta": null,
+      "price_pct_change": -0.8387241664801018
     },
     {
       "ticker": "VRLA",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 2.07,
       "rating_last": 3.96,
@@ -45,12 +58,12 @@
       "geom_first": null,
       "geom_last": 4.601650321524286,
       "geom_delta": null,
-      "price_pct_change": 6.120802853146122
+      "price_pct_change": 6.132380922759928
     },
     {
       "ticker": "BFIT",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 2.94,
       "rating_last": 4.63,
@@ -58,12 +71,12 @@
       "geom_first": null,
       "geom_last": 5.894658216883812,
       "geom_delta": null,
-      "price_pct_change": 0.023926461058374926
+      "price_pct_change": 0.036809841076896
     },
     {
       "ticker": "ZS",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 7.45,
       "rating_last": 6.2,
@@ -71,12 +84,12 @@
       "geom_first": null,
       "geom_last": 6.86586460714979,
       "geom_delta": null,
-      "price_pct_change": 1.1284899326882072
+      "price_pct_change": 1.1327591762338116
     },
     {
       "ticker": "TREX",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 3.92,
       "rating_last": 5.14,
@@ -84,12 +97,12 @@
       "geom_first": null,
       "geom_last": 5.712773583025551,
       "geom_delta": null,
-      "price_pct_change": 0.1938274684779091
+      "price_pct_change": 0.19406123797583263
     },
     {
       "ticker": "NFLX",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 4.93,
       "rating_last": 6.06,
@@ -97,12 +110,12 @@
       "geom_first": null,
       "geom_last": 6.555679097573902,
       "geom_delta": null,
-      "price_pct_change": -0.3383516210915327
+      "price_pct_change": -0.33460074376210147
     },
     {
       "ticker": "NVDA",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 5.75,
       "rating_last": 6.74,
@@ -110,12 +123,12 @@
       "geom_first": null,
       "geom_last": 7.123149986493985,
       "geom_delta": null,
-      "price_pct_change": -0.30727485946448974
+      "price_pct_change": -0.30181474279921017
     },
     {
       "ticker": "GOOG",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 6.53,
       "rating_last": 7.48,
@@ -123,12 +136,12 @@
       "geom_first": null,
       "geom_last": 8.11248507857539,
       "geom_delta": null,
-      "price_pct_change": -0.16020919557406987
+      "price_pct_change": -0.15880964898580308
     },
     {
       "ticker": "EVD",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 7.58,
       "rating_last": 6.7,
@@ -139,9 +152,22 @@
       "price_pct_change": 0.2572614107883817
     },
     {
+      "ticker": "MIPS",
+      "first_date": "2026-04-19",
+      "last_date": "2026-12-24",
+      "n_obs": 44,
+      "rating_first": 4.68,
+      "rating_last": 5.55,
+      "rating_delta": 0.8700000000000001,
+      "geom_first": null,
+      "geom_last": 6.059921641866163,
+      "geom_delta": null,
+      "price_pct_change": 0.7613227893601726
+    },
+    {
       "ticker": "META",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 6.61,
       "rating_last": 5.9,
@@ -149,12 +175,12 @@
       "geom_first": null,
       "geom_last": 6.717006867307575,
       "geom_delta": null,
-      "price_pct_change": 0.06101228743069331
+      "price_pct_change": 0.06051845711844739
     },
     {
       "ticker": "FERG",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 4.67,
       "rating_last": 5.3,
@@ -162,12 +188,12 @@
       "geom_first": null,
       "geom_last": 5.827890942070107,
       "geom_delta": null,
-      "price_pct_change": -0.07984947050845992
+      "price_pct_change": -0.0734768507367144
     },
     {
       "ticker": "PRY",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 5.24,
       "rating_last": 5.85,
@@ -180,7 +206,7 @@
     {
       "ticker": "WOSG",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 1.79,
       "rating_last": 2.33,
@@ -188,12 +214,12 @@
       "geom_first": null,
       "geom_last": 2.66375376372668,
       "geom_delta": null,
-      "price_pct_change": 0.3166823751178134
+      "price_pct_change": 0.3185673892554195
     },
     {
       "ticker": "VID",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 5.04,
       "rating_last": 5.54,
@@ -201,12 +227,12 @@
       "geom_first": null,
       "geom_last": 6.344734557153084,
       "geom_delta": null,
-      "price_pct_change": 0.16932519081911424
+      "price_pct_change": 0.16687114692173122
     },
     {
       "ticker": "VLTO",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 6.95,
       "rating_last": 7.34,
@@ -214,12 +240,12 @@
       "geom_first": null,
       "geom_last": 7.555259862835259,
       "geom_delta": null,
-      "price_pct_change": 0.27896236883886383
+      "price_pct_change": 0.2785227017246472
     },
     {
       "ticker": "NET",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 6.58,
       "rating_last": 6.2,
@@ -227,12 +253,12 @@
       "geom_first": null,
       "geom_last": 6.815751533211795,
       "geom_delta": null,
-      "price_pct_change": 0.963729497260152
+      "price_pct_change": 0.9671127136251287
     },
     {
       "ticker": "ABNB",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 7.65,
       "rating_last": 7.3,
@@ -240,12 +266,12 @@
       "geom_first": null,
       "geom_last": 7.719373848328509,
       "geom_delta": null,
-      "price_pct_change": 0.29530202861580745
+      "price_pct_change": 0.297068188945091
     },
     {
       "ticker": "SIKA",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 5.13,
       "rating_last": 5.47,
@@ -256,22 +282,9 @@
       "price_pct_change": 0.23918577004935004
     },
     {
-      "ticker": "IPCO",
-      "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
-      "n_obs": 44,
-      "rating_first": 1.51,
-      "rating_last": 1.83,
-      "rating_delta": 0.32000000000000006,
-      "geom_first": null,
-      "geom_last": 2.642535657788983,
-      "geom_delta": null,
-      "price_pct_change": -0.8389038651073729
-    },
-    {
       "ticker": "KIST",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 1.95,
       "rating_last": 2.24,
@@ -279,12 +292,12 @@
       "geom_first": null,
       "geom_last": 3.0204528362081278,
       "geom_delta": null,
-      "price_pct_change": 0.03529411764705892
+      "price_pct_change": 0.03627450980392166
     },
     {
       "ticker": "JFN",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 5.24,
       "rating_last": 5.52,
@@ -297,7 +310,7 @@
     {
       "ticker": "SPOT",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 5.27,
       "rating_last": 5.54,
@@ -305,12 +318,12 @@
       "geom_first": null,
       "geom_last": 5.919835777172119,
       "geom_delta": null,
-      "price_pct_change": 0.1424311786253991
+      "price_pct_change": 0.14187213611564742
     },
     {
       "ticker": "KKR",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 6.61,
       "rating_last": 6.87,
@@ -318,12 +331,12 @@
       "geom_first": null,
       "geom_last": 7.191032681929262,
       "geom_delta": null,
-      "price_pct_change": -0.10260615260600903
+      "price_pct_change": -0.10231658909501751
     },
     {
       "ticker": "TGYM",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 5.06,
       "rating_last": 5.3,
@@ -336,7 +349,7 @@
     {
       "ticker": "HLMA",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 7.88,
       "rating_last": 7.66,
@@ -344,12 +357,12 @@
       "geom_first": null,
       "geom_last": 7.923082272506505,
       "geom_delta": null,
-      "price_pct_change": -0.19698981850376274
+      "price_pct_change": -0.19034971226206288
     },
     {
       "ticker": "COR",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 5.5,
       "rating_last": 5.72,
@@ -357,12 +370,12 @@
       "geom_first": null,
       "geom_last": 6.240251469155713,
       "geom_delta": null,
-      "price_pct_change": -0.978721456093109
+      "price_pct_change": -0.9785382822621653
     },
     {
       "ticker": "COST",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 7.92,
       "rating_last": 8.13,
@@ -370,12 +383,12 @@
       "geom_first": null,
       "geom_last": 8.404446519130147,
       "geom_delta": null,
-      "price_pct_change": 0.04662512319775414
+      "price_pct_change": 0.046685066314056334
     },
     {
       "ticker": "MSFT",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 8.07,
       "rating_last": 7.86,
@@ -383,12 +396,12 @@
       "geom_first": null,
       "geom_last": 8.405278960561066,
       "geom_delta": null,
-      "price_pct_change": 0.08589371013375713
+      "price_pct_change": 0.08850725455632502
     },
     {
       "ticker": "CPR",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 5.23,
       "rating_last": 5.44,
@@ -399,22 +412,9 @@
       "price_pct_change": 0.05383457097792088
     },
     {
-      "ticker": "MIPS",
-      "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
-      "n_obs": 44,
-      "rating_first": 4.68,
-      "rating_last": 4.89,
-      "rating_delta": 0.20999999999999996,
-      "geom_first": null,
-      "geom_last": 5.340554627729407,
-      "geom_delta": null,
-      "price_pct_change": 0.7613227893601726
-    },
-    {
       "ticker": "NKE",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 4.88,
       "rating_last": 5.08,
@@ -422,12 +422,12 @@
       "geom_first": null,
       "geom_last": 5.549262137114937,
       "geom_delta": null,
-      "price_pct_change": -0.28850747624329465
+      "price_pct_change": -0.2828590224429842
     },
     {
       "ticker": "SGO",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 3.77,
       "rating_last": 3.97,
@@ -435,12 +435,12 @@
       "geom_first": null,
       "geom_last": 4.755425768773898,
       "geom_delta": null,
-      "price_pct_change": -0.10166992302405808
+      "price_pct_change": -0.09749511546391287
     },
     {
       "ticker": "KSPI",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 6.0,
       "rating_last": 5.81,
@@ -448,12 +448,12 @@
       "geom_first": null,
       "geom_last": 6.2454885961930895,
       "geom_delta": null,
-      "price_pct_change": 0.04734420527248551
+      "price_pct_change": 0.04687310747714779
     },
     {
       "ticker": "RAA",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 7.97,
       "rating_last": 7.78,
@@ -466,7 +466,7 @@
     {
       "ticker": "TFF",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 3.31,
       "rating_last": 3.49,
@@ -479,7 +479,7 @@
     {
       "ticker": "CBAV",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 5.84,
       "rating_last": 6.02,
@@ -487,12 +487,12 @@
       "geom_first": null,
       "geom_last": 6.593534186538024,
       "geom_delta": null,
-      "price_pct_change": 0.019230769230769162
+      "price_pct_change": 0.015384600712702756
     },
     {
       "ticker": "CHKP",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 5.11,
       "rating_last": 5.29,
@@ -500,12 +500,12 @@
       "geom_first": null,
       "geom_last": 5.6896295254312825,
       "geom_delta": null,
-      "price_pct_change": 0.35725286307822457
+      "price_pct_change": 0.3564465842813549
     },
     {
       "ticker": "AMZN",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 7.98,
       "rating_last": 7.81,
@@ -513,12 +513,12 @@
       "geom_first": null,
       "geom_last": 8.618534829999584,
       "geom_delta": null,
-      "price_pct_change": 0.08760381713325249
+      "price_pct_change": 0.09051721302989524
     },
     {
       "ticker": "MNST",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 7.41,
       "rating_last": 7.58,
@@ -526,12 +526,12 @@
       "geom_first": null,
       "geom_last": 7.668227271048216,
       "geom_delta": null,
-      "price_pct_change": -0.4233576515307914
+      "price_pct_change": -0.4212721478177267
     },
     {
       "ticker": "NTO",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 7.92,
       "rating_last": 7.76,
@@ -544,7 +544,7 @@
     {
       "ticker": "LOTB",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 8.0,
       "rating_last": 7.84,
@@ -552,12 +552,12 @@
       "geom_first": null,
       "geom_last": 8.179465331268934,
       "geom_delta": null,
-      "price_pct_change": 0.4808853118712273
+      "price_pct_change": 0.4869215291750504
     },
     {
       "ticker": "CELH",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 3.04,
       "rating_last": 3.19,
@@ -565,12 +565,12 @@
       "geom_first": null,
       "geom_last": 3.675010018089285,
       "geom_delta": null,
-      "price_pct_change": -0.005390031963375397
+      "price_pct_change": -0.001418418072639649
     },
     {
       "ticker": "ANT",
       "first_date": "2026-11-16",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 7,
       "rating_first": 3.93,
       "rating_last": 4.07,
@@ -578,12 +578,12 @@
       "geom_first": 5.37741087689105,
       "geom_last": 5.395483191436723,
       "geom_delta": 0.01807231454567315,
-      "price_pct_change": 1.0644595171954179
+      "price_pct_change": 1.066351400839316
     },
     {
       "ticker": "ADYEN",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 7.66,
       "rating_last": 7.8,
@@ -591,12 +591,12 @@
       "geom_first": null,
       "geom_last": 7.823320572923005,
       "geom_delta": null,
-      "price_pct_change": -0.14245105630045285
+      "price_pct_change": -0.1396080785781294
     },
     {
       "ticker": "ABBNE",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 6.24,
       "rating_last": 6.38,
@@ -609,7 +609,7 @@
     {
       "ticker": "DNP",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 7.35,
       "rating_last": 7.48,
@@ -622,7 +622,7 @@
     {
       "ticker": "SU",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 7.85,
       "rating_last": 7.73,
@@ -630,12 +630,12 @@
       "geom_first": null,
       "geom_last": 8.295152866277144,
       "geom_delta": null,
-      "price_pct_change": -0.15359766276854292
+      "price_pct_change": -0.15018837883152225
     },
     {
       "ticker": "S",
       "first_date": "2026-04-19",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 44,
       "rating_first": 3.93,
       "rating_last": 4.04,
@@ -643,12 +643,12 @@
       "geom_first": null,
       "geom_last": 4.92730349956623,
       "geom_delta": null,
-      "price_pct_change": 1.4478100727050802
+      "price_pct_change": 1.4479314246968715
     },
     {
       "ticker": "CSU",
       "first_date": "2026-05-24",
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "n_obs": 39,
       "rating_first": 8.55,
       "rating_last": 8.45,
@@ -656,7 +656,7 @@
       "geom_first": 8.74478579137964,
       "geom_last": 8.824512996529311,
       "geom_delta": 0.07972720514967158,
-      "price_pct_change": 0.0623845966045673
+      "price_pct_change": 0.0706615271935096
     }
   ],
   "rating_timelines": {
@@ -1135,15 +1135,15 @@
         "price": 270.5299987792969
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 8.33,
         "composite_geometric": 8.416959736660901,
         "survival_score": 0.8944444444444445,
-        "score_v2": 46.724211658934074,
-        "irr_best_repriced": 0.13626409779554616,
-        "ev_fcf": 32.37180442119473,
-        "edge_to_fair": -0.003431546477482228,
-        "price": 272.9599914550781
+        "score_v2": 46.81688647745654,
+        "irr_best_repriced": 0.13683943218480088,
+        "ev_fcf": 32.248637529530875,
+        "edge_to_fair": -0.0009059847420518352,
+        "price": 272.2699890136719
       }
     ],
     "MSFT": [
@@ -1621,15 +1621,15 @@
         "price": 452.1499938964844
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 7.86,
         "composite_geometric": 8.405278960561066,
         "survival_score": 0.8777777777777778,
-        "score_v2": 63.05105744839301,
-        "irr_best_repriced": 0.16823181847996127,
-        "ev_fcf": 29.838797915612446,
-        "edge_to_fair": 0.25838425931341935,
-        "price": 459.1050109863281
+        "score_v2": 62.99700525244087,
+        "irr_best_repriced": 0.16765985108423898,
+        "ev_fcf": 29.902034224085963,
+        "edge_to_fair": 0.255362834193275,
+        "price": 460.2099914550781
       }
     ],
     "ADYEN": [
@@ -2107,15 +2107,15 @@
         "price": 817.0999755859375
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 7.8,
         "composite_geometric": 7.823320572923005,
         "survival_score": 0.8388888888888889,
-        "score_v2": 70.58200371571547,
-        "irr_best_repriced": 0.23818315351156139,
-        "ev_fcf": 20.17165938069217,
-        "edge_to_fair": 0.43795216860931974,
-        "price": 844.5999755859375
+        "score_v2": 70.50918509910258,
+        "irr_best_repriced": 0.23736380854174233,
+        "ev_fcf": 20.26395810564663,
+        "edge_to_fair": 0.43320076883517133,
+        "price": 847.4000244140625
       }
     ],
     "BN": [
@@ -2593,15 +2593,15 @@
         "price": 41.349998474121094
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 7.97,
         "composite_geometric": 8.401872220626151,
         "survival_score": 0.8777777777777778,
-        "score_v2": 67.08484101633496,
-        "irr_best_repriced": 0.2306723388373203,
-        "ev_fcf": 18.53138287714831,
-        "edge_to_fair": 0.49219180424161646,
-        "price": 42.06999969482422
+        "score_v2": 67.50169169455931,
+        "irr_best_repriced": 0.2312744976810034,
+        "ev_fcf": 18.501386696371735,
+        "edge_to_fair": 0.4957471270717373,
+        "price": 41.970001220703125
       }
     ],
     "COST": [
@@ -3079,15 +3079,15 @@
         "price": 1041.02001953125
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 8.13,
         "composite_geometric": 8.404446519130147,
         "survival_score": 0.9500000000000001,
-        "score_v2": 45.642554324779475,
-        "irr_best_repriced": 0.006392672227075403,
-        "ev_fcf": 35.71796480440686,
-        "edge_to_fair": -0.35183115317697256,
-        "price": 1046.510009765625
+        "score_v2": 45.642460697811835,
+        "irr_best_repriced": 0.0063808352172743926,
+        "ev_fcf": 35.73413878501047,
+        "edge_to_fair": -0.3518682734740123,
+        "price": 1046.5699462890625
       }
     ],
     "DSGX": [
@@ -3565,15 +3565,15 @@
         "price": 88.75
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 7.92,
         "composite_geometric": 7.939793160387968,
         "survival_score": 0.9277777777777777,
-        "score_v2": 53.23113908709395,
-        "irr_best_repriced": 0.16687700996101895,
-        "ev_fcf": 26.454548651079136,
-        "edge_to_fair": 0.18532095153511463,
-        "price": 87.44999694824219
+        "score_v2": 53.30574804800627,
+        "irr_best_repriced": 0.16741146992236777,
+        "ev_fcf": 26.402891187050358,
+        "edge_to_fair": 0.18803797815969392,
+        "price": 87.25
       }
     ],
     "RAA": [
@@ -4051,14 +4051,14 @@
         "price": 615.5
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 7.78,
         "composite_geometric": 7.966996556972154,
         "survival_score": 0.9111111111111111,
-        "score_v2": 52.38461552681852,
-        "irr_best_repriced": 0.13627474122227456,
+        "score_v2": 46.40449937141051,
+        "irr_best_repriced": 0.09815922411126399,
         "ev_fcf": 28.645133505598622,
-        "edge_to_fair": 0.038281204009918746,
+        "edge_to_fair": -0.12193447591302109,
         "price": 632.5
       }
     ],
@@ -4537,15 +4537,15 @@
         "price": 284.45001220703125
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 6.2,
         "composite_geometric": 6.86586460714979,
         "survival_score": 0.7555555555555555,
-        "score_v2": 36.91949524092272,
-        "irr_best_repriced": 0.01513622713834406,
-        "ev_fcf": 240.86309014363545,
-        "edge_to_fair": -0.7046577291254963,
-        "price": 286.6650085449219
+        "score_v2": 36.918598770524845,
+        "irr_best_repriced": 0.014729492226450147,
+        "ev_fcf": 241.18777018325903,
+        "edge_to_fair": -0.7052489295281137,
+        "price": 287.239990234375
       }
     ],
     "NTO": [
@@ -5023,14 +5023,14 @@
         "price": 52.0
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 7.76,
         "composite_geometric": 8.002603319415776,
         "survival_score": 0.9111111111111111,
-        "score_v2": 45.17258142291158,
-        "irr_best_repriced": 0.07299899114767328,
-        "ev_fcf": 31.511073454593248,
-        "edge_to_fair": -0.17899557261645416,
+        "score_v2": 45.15966493353636,
+        "irr_best_repriced": 0.07291278544593471,
+        "ev_fcf": 31.540082585927323,
+        "edge_to_fair": -0.17930770148760544,
         "price": 53.02000045776367
       }
     ],
@@ -5509,15 +5509,15 @@
         "price": 264.3800048828125
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 7.81,
         "composite_geometric": 8.618534829999584,
         "survival_score": 0.8777777777777778,
-        "score_v2": 46.00009557239409,
-        "irr_best_repriced": 0.15380258469486174,
-        "ev_fcf": 73.64372920568634,
-        "edge_to_fair": 0.05253863048531837,
-        "price": 272.510009765625
+        "score_v2": 45.92000448826858,
+        "irr_best_repriced": 0.1531854313618316,
+        "ev_fcf": 73.84078852727522,
+        "edge_to_fair": 0.049726697128857245,
+        "price": 273.239990234375
       }
     ],
     "SU": [
@@ -5995,15 +5995,15 @@
         "price": 230.8000030517578
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 7.73,
         "composite_geometric": 8.295152866277144,
         "survival_score": 0.9111111111111111,
-        "score_v2": 46.49352517947248,
-        "irr_best_repriced": 0.08749510446822828,
-        "ev_fcf": 29.093604830917876,
-        "edge_to_fair": -0.15126426798802062,
-        "price": 235.85000610351562
+        "score_v2": 46.38331209021326,
+        "irr_best_repriced": 0.08658034661711322,
+        "ev_fcf": 29.16511111111111,
+        "edge_to_fair": -0.15466923566067414,
+        "price": 236.8000030517578
       }
     ],
     "ITX": [
@@ -6481,15 +6481,15 @@
         "price": 59.15999984741211
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 7.77,
         "composite_geometric": 7.868443522389466,
         "survival_score": 0.9166666666666666,
-        "score_v2": 47.25481855711193,
-        "irr_best_repriced": 0.0715606708660469,
-        "ev_fcf": 30.91497693655801,
-        "edge_to_fair": -0.12415936002858896,
-        "price": 59.439998626708984
+        "score_v2": 47.23106693108527,
+        "irr_best_repriced": 0.07140725217880173,
+        "ev_fcf": 30.92589740623905,
+        "edge_to_fair": -0.12474837192711852,
+        "price": 59.47999954223633
       }
     ],
     "LOTB": [
@@ -6967,15 +6967,15 @@
         "price": 14660.0
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 7.84,
         "composite_geometric": 8.179465331268934,
         "survival_score": 0.9111111111111111,
-        "score_v2": 43.63934358393521,
-        "irr_best_repriced": -0.12153229780874625,
-        "ev_fcf": 99.54624052718285,
-        "edge_to_fair": -0.6942079178058138,
-        "price": 14720.0
+        "score_v2": 43.63792721584205,
+        "irr_best_repriced": -0.12226320857116885,
+        "ev_fcf": 99.68021993410213,
+        "edge_to_fair": -0.695449292970337,
+        "price": 14780.0
       }
     ],
     "HLMA": [
@@ -7453,15 +7453,15 @@
         "price": 3576.0
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 7.66,
         "composite_geometric": 7.923082272506505,
         "survival_score": 0.9333333333333332,
-        "score_v2": 45.70677986123124,
-        "irr_best_repriced": 0.09552626421754506,
-        "ev_fcf": 34.02801211838732,
-        "edge_to_fair": -0.08312456670778434,
-        "price": 3628.0
+        "score_v2": 45.48699427060783,
+        "irr_best_repriced": 0.09370777902122318,
+        "ev_fcf": 34.2399906781636,
+        "edge_to_fair": -0.09064404811805404,
+        "price": 3658.0
       }
     ],
     "FICO": [
@@ -7939,15 +7939,15 @@
         "price": 633.1599731445312
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 7.14,
         "composite_geometric": 7.240998384725488,
         "survival_score": 0.8611111111111112,
-        "score_v2": 61.638953266269695,
-        "irr_best_repriced": 0.3426469169644658,
-        "ev_fcf": 21.655252797738246,
-        "edge_to_fair": 0.437282471504993,
-        "price": 623.3300170898438
+        "score_v2": 61.26241990712319,
+        "irr_best_repriced": 0.34174019478746154,
+        "ev_fcf": 21.71124313817882,
+        "edge_to_fair": 0.4329148241651197,
+        "price": 625.22998046875
       }
     ],
     "LIFCO B": [
@@ -8425,7 +8425,7 @@
         "price": 304.79998779296875
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 7.9,
         "composite_geometric": 8.182983002697306,
         "survival_score": 0.9111111111111111,
@@ -8911,14 +8911,14 @@
         "price": 73.30000305175781
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 6.7,
         "composite_geometric": 7.043210251031091,
         "survival_score": 0.7888888888888889,
-        "score_v2": 38.10933345291668,
-        "irr_best_repriced": -0.012428102065172253,
+        "score_v2": 44.99217954372563,
+        "irr_best_repriced": 0.1201133318476516,
         "ev_fcf": 26.77296886864085,
-        "edge_to_fair": -0.5154335642782515,
+        "edge_to_fair": -0.18569333090087348,
         "price": 75.75
       }
     ],
@@ -9397,15 +9397,15 @@
         "price": 44.29999923706055
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 7.58,
         "composite_geometric": 7.668227271048216,
         "survival_score": 0.8722222222222222,
-        "score_v2": 42.24895310575963,
-        "irr_best_repriced": 0.045444650109522144,
-        "ev_fcf": 42.30850347992738,
-        "edge_to_fair": -0.2490571649506006,
-        "price": 44.2400016784668
+        "score_v2": 42.23784313681157,
+        "irr_best_repriced": 0.04465316229930816,
+        "ev_fcf": 42.49314706475691,
+        "edge_to_fair": -0.25176326258334714,
+        "price": 44.400001525878906
       }
     ],
     "ABNB": [
@@ -9883,15 +9883,15 @@
         "price": 184.3699951171875
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 7.3,
         "composite_geometric": 7.719373848328509,
         "survival_score": 0.8166666666666668,
-        "score_v2": 45.71197637450627,
-        "irr_best_repriced": 0.11987150140646163,
-        "ev_fcf": 31.560538385449902,
-        "edge_to_fair": -0.06755999913681188,
-        "price": 183.35000610351562
+        "score_v2": 45.66810980493033,
+        "irr_best_repriced": 0.11955093058593869,
+        "ev_fcf": 31.62799744735162,
+        "edge_to_fair": -0.06882966140514735,
+        "price": 183.60000610351562
       }
     ],
     "DNP": [
@@ -10369,7 +10369,7 @@
         "price": 35.90999984741211
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 7.48,
         "composite_geometric": 8.047568403718214,
         "survival_score": 0.8555555555555555,
@@ -10855,15 +10855,15 @@
         "price": 115.44999694824219
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 7.34,
         "composite_geometric": 7.555259862835259,
         "survival_score": 0.9111111111111111,
-        "score_v2": 47.7222983421324,
-        "irr_best_repriced": 0.08580954055208856,
-        "ev_fcf": 29.02056290480863,
-        "edge_to_fair": -0.16507964727435354,
-        "price": 116.36000061035156
+        "score_v2": 47.730997249791045,
+        "irr_best_repriced": 0.08588681081200489,
+        "ev_fcf": 29.03976918547595,
+        "edge_to_fair": -0.1647925291640625,
+        "price": 116.31999969482422
       }
     ],
     "LR": [
@@ -11341,15 +11341,15 @@
         "price": 135.85000610351562
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 7.02,
         "composite_geometric": 7.307010772121282,
         "survival_score": 0.8888888888888888,
-        "score_v2": 45.509426990877,
-        "irr_best_repriced": 0.09279610129796867,
-        "ev_fcf": 30.769539394851726,
-        "edge_to_fair": -0.22377065430786924,
-        "price": 137.1999969482422
+        "score_v2": 45.40101096741189,
+        "irr_best_repriced": 0.09165787636387723,
+        "ev_fcf": 30.868231890712032,
+        "edge_to_fair": -0.2277108877898837,
+        "price": 137.89999389648438
       }
     ],
     "JDG": [
@@ -11827,15 +11827,15 @@
         "price": 3250.0
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 6.75,
         "composite_geometric": 7.178161799850738,
         "survival_score": 0.8555555555555555,
-        "score_v2": 80.21151863288041,
-        "irr_best_repriced": 0.3485534868393637,
-        "ev_fcf": 13.113499999999998,
-        "edge_to_fair": 1.0963361271479872,
-        "price": 3250.0
+        "score_v2": 80.22806851935414,
+        "irr_best_repriced": 0.348978069650263,
+        "ev_fcf": 13.18026,
+        "edge_to_fair": 1.0995662290388162,
+        "price": 3245.0
       }
     ],
     "STMN": [
@@ -12313,7 +12313,7 @@
         "price": 116.75
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 6.71,
         "composite_geometric": 7.122010647065322,
         "survival_score": 0.8888888888888888,
@@ -12799,15 +12799,15 @@
         "price": 712.4600219726562
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 5.9,
         "composite_geometric": 6.717006867307575,
         "survival_score": 0.7833333333333332,
-        "score_v2": 38.89481331304579,
-        "irr_best_repriced": 0.1392553168236973,
-        "ev_fcf": 36.116655078742795,
-        "edge_to_fair": -0.11004976837564728,
-        "price": 730.5599975585938
+        "score_v2": 38.90759208600165,
+        "irr_best_repriced": 0.13936337533431875,
+        "ev_fcf": 36.10133892089296,
+        "edge_to_fair": -0.10963536314034328,
+        "price": 730.219970703125
       }
     ],
     "KKR": [
@@ -13285,15 +13285,15 @@
         "price": 92.23999786376953
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 6.87,
         "composite_geometric": 7.191032681929262,
         "survival_score": 0.8222222222222223,
-        "score_v2": 73.65973624862337,
-        "irr_best_repriced": 0.2683718075310596,
-        "ev_fcf": 24.23878102,
-        "edge_to_fair": 0.6076504622956906,
-        "price": 92.97000122070312
+        "score_v2": 51.89598910379893,
+        "irr_best_repriced": 0.21771312559716216,
+        "ev_fcf": 26.14331321405475,
+        "edge_to_fair": 0.26554917427566993,
+        "price": 93.0
       }
     ],
     "NET": [
@@ -13771,15 +13771,15 @@
         "price": 374.8299865722656
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 6.2,
         "composite_geometric": 6.815751533211795,
         "survival_score": 0.8722222222222222,
-        "score_v2": 39.43514263891366,
-        "irr_best_repriced": -0.17451517171224679,
-        "ev_fcf": -1151.426324132492,
-        "edge_to_fair": -0.9335159912297664,
-        "price": 394.69000244140625
+        "score_v2": 39.4348030823013,
+        "irr_best_repriced": -0.1747993157843592,
+        "ev_fcf": -1153.8159195583594,
+        "edge_to_fair": -0.9336303363737547,
+        "price": 395.3699951171875
       }
     ],
     "CRWD": [
@@ -14257,15 +14257,15 @@
         "price": 255.13999938964844
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 6.57,
         "composite_geometric": 6.959804351132219,
         "survival_score": 0.8166666666666668,
-        "score_v2": 38.33132498902513,
-        "irr_best_repriced": -0.16256052788426495,
-        "ev_fcf": 691.9848531395952,
-        "edge_to_fair": -0.848820025983705,
-        "price": 256.4849853515625
+        "score_v2": 38.33077410739177,
+        "irr_best_repriced": -0.1629420325784277,
+        "ev_fcf": 693.0270036325895,
+        "edge_to_fair": -0.8491640708123713,
+        "price": 257.07000732421875
       }
     ],
     "GOOG": [
@@ -14743,15 +14743,15 @@
         "price": 278.6099853515625
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 7.48,
         "composite_geometric": 8.11248507857539,
         "survival_score": 0.9111111111111111,
-        "score_v2": 50.28654464756113,
-        "irr_best_repriced": 0.1732186572622868,
-        "ev_fcf": 49.604221112230974,
-        "edge_to_fair": 0.1557470319223817,
-        "price": 285.0249938964844
+        "score_v2": 50.228108984012195,
+        "irr_best_repriced": 0.17282295336052955,
+        "ev_fcf": 49.65662684531926,
+        "edge_to_fair": 0.15382413562016395,
+        "price": 285.5
       }
     ],
     "ABBNE": [
@@ -15229,14 +15229,14 @@
         "price": 69.19999694824219
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 6.38,
         "composite_geometric": 6.933937741369901,
         "survival_score": 0.8333333333333334,
-        "score_v2": 42.38557341536319,
-        "irr_best_repriced": 0.11657987929410807,
-        "ev_fcf": 28.88522892419602,
-        "edge_to_fair": -0.177997217858465,
+        "score_v2": 42.38646513406735,
+        "irr_best_repriced": 0.11658809932004932,
+        "ev_fcf": 28.912138870214395,
+        "edge_to_fair": -0.1779686871967434,
         "price": 70.0999984741211
       }
     ],
@@ -15715,15 +15715,15 @@
         "price": 274.5400085449219
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 6.16,
         "composite_geometric": 6.435737570130742,
         "survival_score": 0.8500000000000001,
-        "score_v2": 41.01746566995823,
-        "irr_best_repriced": 0.08759525213577535,
-        "ev_fcf": 32.54667628122586,
-        "edge_to_fair": -0.07446817561841113,
-        "price": 281.1499938964844
+        "score_v2": 40.985983753270716,
+        "irr_best_repriced": 0.08739471885137495,
+        "ev_fcf": 32.58155549832603,
+        "edge_to_fair": -0.07529043205449515,
+        "price": 281.3999938964844
       }
     ],
     "KRX": [
@@ -16201,15 +16201,15 @@
         "price": 91.25
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 6.05,
         "composite_geometric": 6.851054620628176,
         "survival_score": 0.8166666666666668,
-        "score_v2": 45.0820986257346,
-        "irr_best_repriced": 0.12696832074484654,
+        "score_v2": 44.98311415436494,
+        "irr_best_repriced": 0.12582078710572386,
         "ev_fcf": 32.66099425640126,
-        "edge_to_fair": -0.12654974723214962,
-        "price": 91.94999694824219
+        "edge_to_fair": -0.13080360660003498,
+        "price": 92.4000015258789
       }
     ],
     "KSPI": [
@@ -16687,15 +16687,15 @@
         "price": 89.20999908447266
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 5.81,
         "composite_geometric": 6.2454885961930895,
         "survival_score": 0.638888888888889,
-        "score_v2": 74.87408801924408,
-        "irr_best_repriced": 0.42489260230899084,
-        "ev_fcf": 7.30381958276531,
-        "edge_to_fair": 0.632104689136251,
-        "price": 88.93000030517578
+        "score_v2": 74.90957968864677,
+        "irr_best_repriced": 0.4266497077716217,
+        "ev_fcf": 7.275771335389605,
+        "edge_to_fair": 0.6407809865713014,
+        "price": 88.88999938964844
       }
     ],
     "CBAV": [
@@ -17173,15 +17173,15 @@
         "price": 54.0
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 6.02,
         "composite_geometric": 6.593534186538024,
         "survival_score": 0.8333333333333334,
-        "score_v2": 52.25613580920889,
-        "irr_best_repriced": 0.12131138413854725,
+        "score_v2": 52.441355764915684,
+        "irr_best_repriced": 0.12222304978404963,
         "ev_fcf": 24.628794610778446,
-        "edge_to_fair": -0.019350256471252103,
-        "price": 53.0
+        "edge_to_fair": -0.015635659885719133,
+        "price": 52.79999923706055
       }
     ],
     "NVDA": [
@@ -17659,15 +17659,15 @@
         "price": 141.22000122070312
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 6.74,
         "composite_geometric": 7.123149986493985,
         "survival_score": 0.8222222222222223,
-        "score_v2": 65.44038502902833,
-        "irr_best_repriced": 0.24089647264050595,
-        "ev_fcf": 22.86890246806079,
-        "edge_to_fair": 0.5492794611614298,
-        "price": 139.70880126953125
+        "score_v2": 65.29356915795523,
+        "irr_best_repriced": 0.2388225484819425,
+        "ev_fcf": 23.03267357379012,
+        "edge_to_fair": 0.5371634124224773,
+        "price": 140.80999755859375
       }
     ],
     "COR": [
@@ -18145,15 +18145,15 @@
         "price": 6.539999961853027
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 5.72,
         "composite_geometric": 6.240251469155713,
         "survival_score": 0.8333333333333334,
-        "score_v2": 50.38635127564907,
-        "irr_best_repriced": 0.09458173853550489,
-        "ev_fcf": 8.816233183856502,
-        "edge_to_fair": 0.10785663781681465,
-        "price": 6.96999979019165
+        "score_v2": 50.19177738379321,
+        "irr_best_repriced": 0.09270689557481993,
+        "ev_fcf": 8.899730941704036,
+        "edge_to_fair": 0.0984011810372527,
+        "price": 7.03000020980835
       }
     ],
     "TSM": [
@@ -18631,15 +18631,15 @@
         "price": 355.05999755859375
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 5.33,
         "composite_geometric": 6.087013265239291,
         "survival_score": 0.611111111111111,
-        "score_v2": 52.059373660573435,
-        "irr_best_repriced": 0.17859073679002646,
-        "ev_fcf": 22.71260914893617,
-        "edge_to_fair": 0.20101969138310238,
-        "price": 348.2327880859375
+        "score_v2": 51.282186157548004,
+        "irr_best_repriced": 0.17744520978552158,
+        "ev_fcf": 22.825027127659574,
+        "edge_to_fair": 0.19546785302241876,
+        "price": 349.8500061035156
       }
     ],
     "SPOT": [
@@ -19117,15 +19117,15 @@
         "price": 598.7899780273438
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 5.54,
         "composite_geometric": 5.919835777172119,
         "survival_score": 0.7555555555555555,
-        "score_v2": 35.17453381915789,
-        "irr_best_repriced": 0.04643181318644596,
-        "ev_fcf": 38.86184335307638,
-        "edge_to_fair": -0.18884107300925523,
-        "price": 613.0399780273438
+        "score_v2": 38.03089138258016,
+        "irr_best_repriced": 0.1203210302755856,
+        "ev_fcf": 38.81757814850071,
+        "edge_to_fair": -0.057791670315790133,
+        "price": 612.739990234375
       }
     ],
     "PRY": [
@@ -19603,7 +19603,7 @@
         "price": 104.44999694824219
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 5.85,
         "composite_geometric": 6.5530026570028586,
         "survival_score": 0.8166666666666668,
@@ -20089,7 +20089,7 @@
         "price": 260.5
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 5.52,
         "composite_geometric": 5.972412132013625,
         "survival_score": 0.8555555555555555,
@@ -20575,7 +20575,7 @@
         "price": 7.139999866485596
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 5.44,
         "composite_geometric": 5.9729448532076805,
         "survival_score": 0.8388888888888889,
@@ -21061,7 +21061,7 @@
         "price": 190.39999389648438
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 5.47,
         "composite_geometric": 6.12160809930523,
         "survival_score": 0.8166666666666668,
@@ -21547,15 +21547,15 @@
         "price": 176.25
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 5.29,
         "composite_geometric": 5.6896295254312825,
         "survival_score": 0.6944444444444445,
-        "score_v2": 43.866898494223285,
-        "irr_best_repriced": 0.08097417439093124,
-        "ev_fcf": 18.642724330357147,
-        "edge_to_fair": -0.20374190114419732,
-        "price": 185.1699981689453
+        "score_v2": 43.879779973746494,
+        "irr_best_repriced": 0.08111204143041328,
+        "ev_fcf": 18.650685267857146,
+        "edge_to_fair": -0.20326860125212431,
+        "price": 185.05999755859375
       }
     ],
     "TGYM": [
@@ -22033,7 +22033,7 @@
         "price": 14.960000038146973
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 5.3,
         "composite_geometric": 5.733221634143776,
         "survival_score": 0.7722222222222221,
@@ -22519,15 +22519,15 @@
         "price": 92.19999694824219
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 5.54,
         "composite_geometric": 6.344734557153084,
         "survival_score": 0.7888888888888889,
-        "score_v2": 48.13069050387368,
-        "irr_best_repriced": 0.12859303644724573,
-        "ev_fcf": 20.29272000544959,
-        "edge_to_fair": -0.1354242899513034,
-        "price": 95.30000305175781
+        "score_v2": 48.184916374801396,
+        "irr_best_repriced": 0.1291024147132015,
+        "ev_fcf": 20.25242946594005,
+        "edge_to_fair": -0.13360600285879298,
+        "price": 95.0999984741211
       }
     ],
     "TFPM": [
@@ -23005,15 +23005,15 @@
         "price": 43.47999954223633
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 7.1,
         "composite_geometric": 6.994827622703241,
         "survival_score": 0.8888888888888888,
-        "score_v2": 63.204797862670894,
-        "irr_best_repriced": 0.20383149198674733,
-        "ev_fcf": 19.871561496774195,
-        "edge_to_fair": 0.49470150185664874,
-        "price": 44.060001373291016
+        "score_v2": 63.213786892962666,
+        "irr_best_repriced": 0.2039736127717039,
+        "ev_fcf": 19.932386794838713,
+        "edge_to_fair": 0.495570228002177,
+        "price": 44.02000045776367
       }
     ],
     "NFLX": [
@@ -23491,15 +23491,15 @@
         "price": 61.529998779296875
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 6.06,
         "composite_geometric": 6.555679097573902,
         "survival_score": 0.7388888888888889,
-        "score_v2": 53.668504765996076,
-        "irr_best_repriced": 0.14698585138391473,
-        "ev_fcf": 25.45348780330229,
-        "edge_to_fair": 0.1446169241451789,
-        "price": 64.38500213623047
+        "score_v2": 55.85534591964066,
+        "irr_best_repriced": 0.24131514964715695,
+        "ev_fcf": 25.555404295378825,
+        "edge_to_fair": 0.3169058864327574,
+        "price": 64.75
       }
     ],
     "NKE": [
@@ -23977,15 +23977,15 @@
         "price": 31.75
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 5.08,
         "composite_geometric": 5.549262137114937,
         "survival_score": 0.8111111111111112,
-        "score_v2": 68.12597252419857,
-        "irr_best_repriced": 0.2582383490095451,
-        "ev_fcf": 32.97888498978897,
-        "edge_to_fair": 0.45613491579863297,
-        "price": 32.75
+        "score_v2": 67.99863020158756,
+        "irr_best_repriced": 0.25610753031497124,
+        "ev_fcf": 33.2368203539823,
+        "edge_to_fair": 0.44466588661705386,
+        "price": 33.0099983215332
       }
     ],
     "MIPS": [
@@ -24463,14 +24463,14 @@
         "price": 472.20001220703125
       },
       {
-        "date": "2026-12-23",
-        "rating_composite": 4.89,
-        "composite_geometric": 5.340554627729407,
-        "survival_score": 0.7555555555555555,
-        "score_v2": 32.76840897854891,
-        "irr_best_repriced": -0.1445934803139643,
-        "ev_fcf": 86.72727272727273,
-        "edge_to_fair": -0.8357279244689908,
+        "date": "2026-12-24",
+        "rating_composite": 5.55,
+        "composite_geometric": 6.059921641866163,
+        "survival_score": 0.7833333333333333,
+        "score_v2": 35.530908509365894,
+        "irr_best_repriced": -0.012604674424881168,
+        "ev_fcf": 65.15121951219513,
+        "edge_to_fair": -0.656204136457337,
         "price": 490.0
       }
     ],
@@ -24949,15 +24949,15 @@
         "price": 239.3300018310547
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 5.3,
         "composite_geometric": 5.827890942070107,
         "survival_score": 0.8111111111111112,
-        "score_v2": 45.948057000389284,
-        "irr_best_repriced": 0.11127461538929417,
-        "ev_fcf": 41.1077281496063,
-        "edge_to_fair": -0.10708143785286695,
-        "price": 239.69000244140625
+        "score_v2": 36.18883028209549,
+        "irr_best_repriced": 0.014757634014766489,
+        "ev_fcf": 41.36060433070866,
+        "edge_to_fair": -0.46482713233242123,
+        "price": 241.35000610351562
       }
     ],
     "S": [
@@ -25435,15 +25435,15 @@
         "price": 34.0099983215332
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 4.04,
         "composite_geometric": 4.92730349956623,
         "survival_score": 0.65,
-        "score_v2": 29.30331236016234,
-        "irr_best_repriced": -0.11675630983884006,
-        "ev_fcf": -49.116715739731,
+        "score_v2": 29.303304988755663,
+        "irr_best_repriced": -0.11676506706997752,
+        "ev_fcf": -49.13850963286077,
         "edge_to_fair": null,
-        "price": 34.31829833984375
+        "price": 34.31999969482422
       }
     ],
     "TREX": [
@@ -25921,15 +25921,15 @@
         "price": 48.939998626708984
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 5.14,
         "composite_geometric": 5.712773583025551,
         "survival_score": 0.8333333333333334,
-        "score_v2": 43.615282946663896,
-        "irr_best_repriced": 0.2007148530669164,
-        "ev_fcf": 28.85194854953476,
-        "edge_to_fair": -0.07600908392698413,
-        "price": 51.060001373291016
+        "score_v2": 43.61079498289775,
+        "irr_best_repriced": 0.20066435978336605,
+        "ev_fcf": 28.87932950191571,
+        "edge_to_fair": -0.07618997991930565,
+        "price": 51.06999969482422
       }
     ],
     "SGO": [
@@ -26407,15 +26407,15 @@
         "price": 71.12000274658203
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 3.97,
         "composite_geometric": 4.755425768773898,
         "survival_score": 0.7388888888888889,
-        "score_v2": 44.1912243133825,
-        "irr_best_repriced": 0.1178830035690871,
-        "ev_fcf": 17.39243408845401,
-        "edge_to_fair": -0.11786727390813834,
-        "price": 73.16000366210938
+        "score_v2": 44.10000029468728,
+        "irr_best_repriced": 0.11678945461788326,
+        "ev_fcf": 17.44607470215264,
+        "edge_to_fair": -0.12194784392725,
+        "price": 73.5
       }
     ],
     "TFF": [
@@ -26893,7 +26893,7 @@
         "price": 12.5600004196167
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 3.49,
         "composite_geometric": 4.153995281480883,
         "survival_score": 0.6999999999999998,
@@ -27379,15 +27379,15 @@
         "price": 35.79999923706055
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 3.19,
         "composite_geometric": 3.675010018089285,
         "survival_score": 0.6611111111111111,
-        "score_v2": 39.20137555531223,
-        "irr_best_repriced": 0.305178810891631,
-        "ev_fcf": 25.711585139318885,
-        "edge_to_fair": 0.13211644205092976,
-        "price": 35.060001373291016
+        "score_v2": 39.122365544729846,
+        "irr_best_repriced": 0.30413894938619046,
+        "ev_fcf": 25.81592363261094,
+        "edge_to_fair": 0.12761372592982778,
+        "price": 35.20000076293945
       }
     ],
     "BFIT": [
@@ -27865,15 +27865,15 @@
         "price": 31.899999618530273
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 4.63,
         "composite_geometric": 5.894658216883812,
         "survival_score": 0.7388888888888889,
-        "score_v2": 49.30572350777515,
-        "irr_best_repriced": 0.3343954473580285,
-        "ev_fcf": 30.581590521327016,
-        "edge_to_fair": -0.22401546057011124,
-        "price": 33.380001068115234
+        "score_v2": 49.127043452439345,
+        "irr_best_repriced": 0.33106260574224533,
+        "ev_fcf": 30.839601895734596,
+        "edge_to_fair": -0.23365783018688546,
+        "price": 33.79999923706055
       }
     ],
     "VRLA": [
@@ -28351,15 +28351,15 @@
         "price": 18.34000015258789
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 3.96,
         "composite_geometric": 4.601650321524286,
         "survival_score": 0.8000000000000002,
-        "score_v2": 48.33004233062862,
-        "irr_best_repriced": 0.2381235788809858,
+        "score_v2": 48.30351847075466,
+        "irr_best_repriced": 0.23769165654657287,
         "ev_fcf": 20.346292433537833,
-        "edge_to_fair": -0.331643731439888,
-        "price": 18.450000762939453
+        "edge_to_fair": -0.3327286812607142,
+        "price": 18.479999542236328
       }
     ],
     "KIST": [
@@ -28837,15 +28837,15 @@
         "price": 247.5
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 2.24,
         "composite_geometric": 3.0204528362081278,
         "survival_score": 0.4444444444444444,
         "score_v2": 0.0,
-        "irr_best_repriced": 0.1525295164447663,
-        "ev_fcf": 2.569831629617537,
-        "edge_to_fair": 0.6393460867403,
-        "price": 264.0
+        "irr_best_repriced": 0.1521555653145391,
+        "ev_fcf": 2.541135898812449,
+        "edge_to_fair": 0.6366882908664926,
+        "price": 264.25
       }
     ],
     "WOSG": [
@@ -29323,15 +29323,15 @@
         "price": 698.5
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 2.33,
         "composite_geometric": 2.66375376372668,
         "survival_score": 0.638888888888889,
-        "score_v2": 36.64589467164715,
-        "irr_best_repriced": 0.1287916676495341,
-        "ev_fcf": 14.723949910554563,
-        "edge_to_fair": -0.20370485189329168,
-        "price": 698.5
+        "score_v2": 36.61910255914991,
+        "irr_best_repriced": 0.128463711365694,
+        "ev_fcf": 14.770101574239714,
+        "edge_to_fair": -0.20484322951746137,
+        "price": 699.5
       }
     ],
     "IPCO": [
@@ -29809,15 +29809,15 @@
         "price": 34.65999984741211
       },
       {
-        "date": "2026-12-23",
-        "rating_composite": 1.83,
-        "composite_geometric": 2.642535657788983,
-        "survival_score": 0.45,
-        "score_v2": 0.0,
-        "irr_best_repriced": 0.12278290158841376,
-        "ev_fcf": 64.43110513609466,
-        "edge_to_fair": -0.027892982576782077,
-        "price": 35.86000061035156
+        "date": "2026-12-24",
+        "rating_composite": 3.62,
+        "composite_geometric": 4.136633824698972,
+        "survival_score": 0.65,
+        "score_v2": 41.227455268936595,
+        "irr_best_repriced": 0.1223433367561716,
+        "ev_fcf": 64.33304672189348,
+        "edge_to_fair": -0.02929385156647968,
+        "price": 35.900001525878906
       }
     ],
     "OTLY": [
@@ -30295,15 +30295,15 @@
         "price": 11.640000343322754
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 2.37,
         "composite_geometric": 3.8122412258294043,
         "survival_score": 0.5277777777777778,
-        "score_v2": 23.754277188896392,
-        "irr_best_repriced": 0.23272485969558543,
-        "ev_fcf": -13.639343106180666,
+        "score_v2": 23.754920888292432,
+        "irr_best_repriced": 0.23348957457807729,
+        "ev_fcf": -13.621643423137877,
         "edge_to_fair": null,
-        "price": 11.305000305175781
+        "price": 11.270000457763672
       }
     ],
     "CSU": [
@@ -30726,15 +30726,15 @@
         "price": 2866.659912109375
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 8.45,
         "composite_geometric": 8.824512996529311,
         "survival_score": 0.9500000000000001,
-        "score_v2": 76.75216319577845,
-        "irr_best_repriced": 0.2686622540192366,
-        "ev_fcf": 15.981465875368476,
-        "edge_to_fair": 0.9935935737563015,
-        "price": 2762.199951171875
+        "score_v2": 76.64852465278938,
+        "irr_best_repriced": 0.26661098196168853,
+        "ev_fcf": 16.103049658977806,
+        "edge_to_fair": 0.9775345041281687,
+        "price": 2783.719970703125
       }
     ],
     "UBER": [
@@ -30981,15 +30981,15 @@
         "price": 59.83000183105469
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 5.63,
         "composite_geometric": 6.50952449840326,
         "survival_score": 0.7222222222222222,
-        "score_v2": 73.89018623766954,
-        "irr_best_repriced": 0.37851702941393206,
-        "ev_fcf": 15.692175141215895,
-        "edge_to_fair": 0.7733614491270453,
-        "price": 61.095001220703125
+        "score_v2": 73.86973958777732,
+        "irr_best_repriced": 0.3779169899146485,
+        "ev_fcf": 15.717246194351366,
+        "edge_to_fair": 0.7697405707095204,
+        "price": 61.220001220703125
       }
     ],
     "SOM": [
@@ -31225,15 +31225,15 @@
         "price": 295.0
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 3.84,
         "composite_geometric": 4.51127317574847,
         "survival_score": 0.7388888888888889,
-        "score_v2": 65.65103100474457,
-        "irr_best_repriced": 0.33195638724567134,
-        "ev_fcf": 9.224547820400003,
-        "edge_to_fair": 0.8656323473217411,
-        "price": 295.0
+        "score_v2": 65.87006902873505,
+        "irr_best_repriced": 0.3369335762598301,
+        "ev_fcf": 9.223816310894126,
+        "edge_to_fair": 0.8965158535504856,
+        "price": 290.0
       }
     ],
     "IP": [
@@ -31469,7 +31469,7 @@
         "price": 40.380001068115234
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 5.38,
         "composite_geometric": 6.280681562875918,
         "survival_score": 0.8000000000000002,
@@ -31713,15 +31713,15 @@
         "price": 842.0
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 6.97,
         "composite_geometric": 7.97768692671413,
         "survival_score": 0.9111111111111111,
-        "score_v2": 65.06141639735709,
-        "irr_best_repriced": 0.17302343646977436,
-        "ev_fcf": 23.758118556701035,
-        "edge_to_fair": 0.2888646899775178,
-        "price": 835.0
+        "score_v2": 65.10674197853564,
+        "irr_best_repriced": 0.17359919709334604,
+        "ev_fcf": 23.704046391752577,
+        "edge_to_fair": 0.29195920303868816,
+        "price": 833.0
       }
     ],
     "ROKO B": [
@@ -31957,7 +31957,7 @@
         "price": 2105.0
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 6.2,
         "composite_geometric": 6.8958429065765445,
         "survival_score": 0.7666666666666666,
@@ -32201,15 +32201,15 @@
         "price": 97.6500015258789
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 3.21,
         "composite_geometric": 4.329413969276174,
         "survival_score": 0.7166666666666668,
-        "score_v2": 30.845922055166337,
-        "irr_best_repriced": 0.038720263856250825,
-        "ev_fcf": 30.682247232472317,
-        "edge_to_fair": -0.3633498649095873,
-        "price": 97.45999908447266
+        "score_v2": 30.882861681349283,
+        "irr_best_repriced": 0.03907143294453774,
+        "ev_fcf": 30.63817343173431,
+        "edge_to_fair": -0.36230298420406826,
+        "price": 97.30000305175781
       }
     ],
     "SAP": [
@@ -32445,7 +32445,7 @@
         "price": 187.1999969482422
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 7.17,
         "composite_geometric": 7.52895735275036,
         "survival_score": 0.8611111111111112,
@@ -32746,15 +32746,15 @@
         "price": 325.2300109863281
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 3.48,
         "composite_geometric": 4.818860976358266,
         "survival_score": 0.6722222222222222,
-        "score_v2": 39.64968956339129,
-        "irr_best_repriced": 0.037911578578590954,
-        "ev_fcf": 21.35084087009804,
-        "edge_to_fair": -0.5034455497224097,
-        "price": 309.0150146484375
+        "score_v2": 39.62449381045355,
+        "irr_best_repriced": 0.03748775457698217,
+        "ev_fcf": 21.369484620098042,
+        "edge_to_fair": -0.5043997674944433,
+        "price": 309.6099853515625
       }
     ],
     "VYLR": [
@@ -32902,15 +32902,15 @@
         "price": 66.87999725341797
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 6.31,
         "composite_geometric": 6.907923754356368,
         "survival_score": 0.9111111111111111,
-        "score_v2": 45.87240609694804,
-        "irr_best_repriced": 0.06380050874062826,
-        "ev_fcf": 40.17755618892509,
-        "edge_to_fair": -0.18654853808220562,
-        "price": 67.44499969482422
+        "score_v2": 45.88241135371403,
+        "irr_best_repriced": 0.06388452778320308,
+        "ev_fcf": 40.17212214983713,
+        "edge_to_fair": -0.1862468838500977,
+        "price": 67.41999816894531
       }
     ],
     "EL": [
@@ -33014,15 +33014,15 @@
         "price": 157.39999389648438
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 6.82,
         "composite_geometric": 7.49758249656084,
         "survival_score": 0.9277777777777777,
-        "score_v2": 47.733923942708195,
-        "irr_best_repriced": 0.10358052215868818,
-        "ev_fcf": 31.60449886018237,
-        "edge_to_fair": -0.0662070904123937,
-        "price": 158.6999969482422
+        "score_v2": 47.59377914443935,
+        "irr_best_repriced": 0.10236798266557379,
+        "ev_fcf": 31.745662993920973,
+        "edge_to_fair": -0.07118189240165851,
+        "price": 159.5500030517578
       }
     ],
     "LUN": [
@@ -33126,15 +33126,15 @@
         "price": 26.15999984741211
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 4.88,
         "composite_geometric": 5.969063460619136,
         "survival_score": 0.7388888888888889,
-        "score_v2": 51.10896211900282,
-        "irr_best_repriced": 0.1428261991231482,
-        "ev_fcf": 12.588318390432589,
-        "edge_to_fair": 0.21927629256280712,
-        "price": 26.049999237060547
+        "score_v2": 51.17905506955079,
+        "irr_best_repriced": 0.14354266278709826,
+        "ev_fcf": 12.574742585073038,
+        "edge_to_fair": 0.22310304752184562,
+        "price": 25.959999084472656
       }
     ],
     "HOME": [
@@ -33227,15 +33227,15 @@
         "price": 19.729999542236328
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 3.16,
         "composite_geometric": 3.8819680383281536,
         "survival_score": 0.6499999999999999,
-        "score_v2": 30.152727638248994,
-        "irr_best_repriced": 0.0912165946161777,
-        "ev_fcf": 27.696113074204945,
-        "edge_to_fair": 0.04287807336792193,
-        "price": 20.299999237060547
+        "score_v2": 29.95729173100365,
+        "irr_best_repriced": 0.08907902526000189,
+        "ev_fcf": 27.85035335689046,
+        "edge_to_fair": 0.032703614327609376,
+        "price": 20.5
       }
     ],
     "ANT": [
@@ -33306,15 +33306,171 @@
         "price": 155.07000732421875
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "rating_composite": 4.07,
         "composite_geometric": 5.395483191436723,
         "survival_score": 0.6333333333333333,
-        "score_v2": 30.54592515550649,
-        "irr_best_repriced": 0.1535144149719906,
-        "ev_fcf": -1244.785973112277,
-        "edge_to_fair": -0.44083472669962465,
-        "price": 152.77000427246094
+        "score_v2": 30.545240983093358,
+        "irr_best_repriced": 0.15330311357227788,
+        "ev_fcf": -1247.1886030703433,
+        "edge_to_fair": -0.4413466801042406,
+        "price": 152.91000366210938
+      }
+    ],
+    "NEM": [
+      {
+        "date": "2026-12-24",
+        "rating_composite": 7.04,
+        "composite_geometric": 7.611322989269047,
+        "survival_score": 0.8388888888888889,
+        "score_v2": 70.35872575218869,
+        "irr_best_repriced": 0.21269689797741698,
+        "ev_fcf": 18.820975714285716,
+        "edge_to_fair": 0.322188235382062,
+        "price": 54.45000076293945
+      }
+    ],
+    "RMS": [
+      {
+        "date": "2026-12-24",
+        "rating_composite": 8.21,
+        "composite_geometric": 8.524452043986729,
+        "survival_score": 0.9666666666666667,
+        "score_v2": 62.855994457438015,
+        "irr_best_repriced": 0.14862403601519725,
+        "ev_fcf": 27.62956159686505,
+        "edge_to_fair": 0.1953683596232456,
+        "price": 1198.0
+      }
+    ],
+    "WKL": [
+      {
+        "date": "2026-12-24",
+        "rating_composite": 6.94,
+        "composite_geometric": 7.095045061671202,
+        "survival_score": 0.8388888888888889,
+        "score_v2": 61.59451621016444,
+        "irr_best_repriced": 0.18181115454358865,
+        "ev_fcf": 19.83311778290993,
+        "edge_to_fair": 0.1510039062723687,
+        "price": 97.55999755859375
+      }
+    ],
+    "GAW": [
+      {
+        "date": "2026-12-24",
+        "rating_composite": 7.6,
+        "composite_geometric": 7.69257101298741,
+        "survival_score": 0.8805555555555555,
+        "score_v2": 61.213368737410626,
+        "irr_best_repriced": 0.14233533182639568,
+        "ev_fcf": 23.721005000000005,
+        "edge_to_fair": 0.10061246422104864,
+        "price": 14910.0
+      }
+    ],
+    "AOF": [
+      {
+        "date": "2026-12-24",
+        "rating_composite": 6.87,
+        "composite_geometric": 7.097051002590121,
+        "survival_score": 0.8083333333333335,
+        "score_v2": 61.80822186289399,
+        "irr_best_repriced": 0.1842417768304413,
+        "ev_fcf": 22.941961538461538,
+        "edge_to_fair": 0.3475135138601533,
+        "price": 85.4000015258789
+      }
+    ],
+    "PUUILO": [
+      {
+        "date": "2026-12-24",
+        "rating_composite": 6.16,
+        "composite_geometric": 6.21396721544392,
+        "survival_score": 0.7888888888888889,
+        "score_v2": 57.712416774780316,
+        "irr_best_repriced": 0.17530477204429673,
+        "ev_fcf": 24.075409836065578,
+        "edge_to_fair": 0.28001081105081815,
+        "price": 17.0
+      }
+    ],
+    "FSG": [
+      {
+        "date": "2026-12-24",
+        "rating_composite": 5.48,
+        "composite_geometric": 5.842347401535052,
+        "survival_score": 0.7166666666666667,
+        "score_v2": 65.62482607749129,
+        "irr_best_repriced": 0.22939327150097666,
+        "ev_fcf": 12.311148648648647,
+        "edge_to_fair": 0.23889831183506094,
+        "price": 432.5
+      }
+    ],
+    "LNG": [
+      {
+        "date": "2026-12-24",
+        "rating_composite": 6.12,
+        "composite_geometric": 6.469238829863669,
+        "survival_score": 0.7777777777777777,
+        "score_v2": 51.637943003847056,
+        "irr_best_repriced": 0.09387415887347983,
+        "ev_fcf": 16.806144881889765,
+        "edge_to_fair": -0.04868329026507989,
+        "price": 309.4800109863281
+      }
+    ],
+    "CW": [
+      {
+        "date": "2026-12-24",
+        "rating_composite": 6.97,
+        "composite_geometric": 7.039846819535873,
+        "survival_score": 0.888888888888889,
+        "score_v2": 43.53096582080133,
+        "irr_best_repriced": 0.07698341932334885,
+        "ev_fcf": 33.08844273504274,
+        "edge_to_fair": -0.09494802430922833,
+        "price": 506.94000244140625
+      }
+    ],
+    "PDD": [
+      {
+        "date": "2026-12-24",
+        "rating_composite": 4.91,
+        "composite_geometric": 5.722602366146102,
+        "survival_score": 0.6722222222222222,
+        "score_v2": 56.30785667585088,
+        "irr_best_repriced": 0.15764890549079003,
+        "ev_fcf": 7.5787086632044804,
+        "edge_to_fair": 0.13533590772737902,
+        "price": 89.87999725341797
+      }
+    ],
+    "BABA": [
+      {
+        "date": "2026-12-24",
+        "rating_composite": 4.86,
+        "composite_geometric": 6.118191487366962,
+        "survival_score": 0.7111111111111111,
+        "score_v2": 70.2734233022044,
+        "irr_best_repriced": 0.24957713845931428,
+        "ev_fcf": 16.705018598400002,
+        "edge_to_fair": 0.6295445866823097,
+        "price": 85.12000274658203
+      }
+    ],
+    "FFH": [
+      {
+        "date": "2026-12-24",
+        "rating_composite": 6.91,
+        "composite_geometric": 7.373870592157072,
+        "survival_score": 0.8722222222222222,
+        "score_v2": 61.683544799885226,
+        "irr_best_repriced": 0.1663905629428445,
+        "ev_fcf": 10.3570875,
+        "edge_to_fair": 0.31069591615884673,
+        "price": 2950.0
       }
     ]
   }
