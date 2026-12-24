@@ -46,8 +46,10 @@ def test_non_usd_rows_resolve_to_a_non_us_listing():
 @pytest.mark.parametrize("excel,yf", [
     ("COR", "COR.LS"),
     ("DNP", "DNP.WA"),
+    ("FFH", "FFH.TO"),   # reporta en USD: sin sufijo no resuelve en Toronto
     ("IP", "IP.MI"),     # International Paper si falta
     ("LR", "LR.PA"),     # Leroy Seafood si falta
+    ("NEM", "NEM.DE"),   # Newmont si falta (alta de Nemetschek, 23-dic-2026)
     ("SAP", "SAP.DE"),   # el ADR en USD si falta
     ("VRLA", "VRLA.PA"), # VLA.PA es Valneva: estuvo mal hasta el 2-oct-2026
 ])

@@ -1,6 +1,6 @@
 pandas>=2.1.0
 openpyxl>=3.1.0
 numpy>=1.26.0
-yfinance>=0.2.40
+yfinance>=0.2.55
 pytest>=8.0.0
 scipy>=1.11.0   # clustering de src/correlations.py (sin el, el CI lo saltaba)

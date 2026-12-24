@@ -7,6 +7,7 @@ para el panel "últimas publicaciones" y la ficha (drawer) de cada empresa.
 """
 from __future__ import annotations
 
+import datetime as dt
 import json
 import logging
 from pathlib import Path
@@ -14,6 +15,21 @@ from pathlib import Path
 log = logging.getLogger(__name__)
 
 SHEET = "Updates Log"
+
+
+def _fecha(v) -> str | None:
+    """Fecha en AAAA-MM-DD. Unas 120 líneas del registro llevan el número de serie de Excel (46260 = 2026-08-26): sin
+    convertir quedaban siempre delante y la ficha enseñaba una nota de agosto como «última publicación» (24-dic-2026)."""
+    if v is None:
+        return None
+    s = str(v).strip()
+    try:
+        n = float(s)
+    except ValueError:
+        return s[:10] or None
+    if 36526 <= n < 73051:                                     # de 2000 a 2099
+        return (dt.date(1899, 12, 30) + dt.timedelta(days=int(n))).isoformat()
+    return s[:10]
 
 
 def build_updates(xlsx_path, output_path="docs/data/updates.json") -> dict:
@@ -40,20 +56,22 @@ def build_updates(xlsx_path, output_path="docs/data/updates.json") -> dict:
         if r is None or r[0] is None:
             continue
         ticker = str(r[0]).strip()
-        fecha = str(r[1]).strip()[:10] if len(r) > 1 and r[1] is not None else None
+        fecha = _fecha(r[1]) if len(r) > 1 else None
         campos = str(r[2]).strip() if len(r) > 2 and r[2] is not None else ""
         fuente = str(r[3]).strip() if len(r) > 3 and r[3] is not None else ""
         resumen = str(r[4]).strip() if len(r) > 4 and r[4] is not None else ""
         entries.append({
             "ticker": ticker,
+            "tickers": [x.strip() for x in ticker.split(",") if x.strip()],
             "date": fecha,
             "fields_changed": campos,
             "source": fuente,
             "summary": resumen,
         })
 
-    # Más recientes primero (fecha desc)
-    entries.sort(key=lambda e: (e["date"] or "", ), reverse=True)
+    # Más recientes primero; el mismo día, la última línea escrita delante
+    entries.reverse()
+    entries.sort(key=lambda e: e["date"] or "", reverse=True)
 
     payload = {
         "meta": {

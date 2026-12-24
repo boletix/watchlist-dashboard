@@ -440,6 +440,11 @@ def _ols_slope_significance(years, values):
 
 
 def detect_moat_erosion(history_payload, df, p_threshold=0.20):
+    """Marca las empresas cuyo margen de FCF (EV/ventas entre EV/FCF) cae de forma significativa en su historial.
+
+    24-dic-2026: la comparación estaba al revés (saltaba cuando el margen SUBÍA) y también saltaba si bajaba la
+    rentabilidad por FCF, que baja con solo subir la cotización. Ahora solo cuenta el margen, y a la baja.
+    `roic_slope_5y` es en realidad la pendiente de FCF/EV: se publica, pero no marca nada."""
     out = {}
     if not history_payload or "companies" not in history_payload:
         return out
@@ -453,7 +458,7 @@ def detect_moat_erosion(history_payload, df, p_threshold=0.20):
         df_h["date"] = pd.to_datetime(df_h["date"])
         df_h = df_h.sort_values("date")
         df_h["t_years"] = (df_h["date"] - df_h["date"].iloc[0]).dt.days / 365.25
-        roic_slope, roic_p = _ols_slope_significance(
+        roic_slope, _ = _ols_slope_significance(
             df_h["t_years"].tolist(),
             [1.0 / v if v and v > 0 else float("nan") for v in df_h["ev_fcf"]])
         if "ev_sales" in df_h and "ev_fcf" in df_h:
@@ -467,13 +472,9 @@ def detect_moat_erosion(history_payload, df, p_threshold=0.20):
                 df_h["t_years"].tolist(), margin_proxy)
         else:
             margin_slope, margin_p = (float("nan"), float("nan"))
-        flag = False
-        if (not pd.isna(roic_slope) and roic_slope < 0
-                and not pd.isna(roic_p) and roic_p < p_threshold):
-            flag = True
-        if (not pd.isna(margin_slope) and margin_slope > 0
-                and not pd.isna(margin_p) and margin_p > (1 - p_threshold)):
-            flag = True
+        # p = Φ(t): cerca de 0 cuando la pendiente es claramente negativa
+        flag = (not pd.isna(margin_slope) and margin_slope < 0
+                and not pd.isna(margin_p) and margin_p < p_threshold)
         out[ticker] = {
             "moat_erosion_flag":   bool(flag),
             "roic_slope_5y":       None if pd.isna(roic_slope) else float(roic_slope),

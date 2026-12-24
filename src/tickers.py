@@ -77,6 +77,15 @@ TICKER_YF_OVERRIDE: dict[str, str] = {
     "COR": "COR.LS",     # Corticeira Amorim, Lisboa (EUR)
     "DNP": "DNP.WA",     # Dino Polska, Varsovia (PLN)
     "HOME": "HOME.MC",   # Neinor Homes, Madrid (EUR). Alta 31-oct-2026 (fila 77)
+    # 23-dic-2026: altas. Sin override, "NEM" es Newmont (minera de oro, NYSE) y "RMS"/"WKL" no resuelven en Europa.
+    "NEM": "NEM.DE",     # Nemetschek, XETRA (EUR), fila 79
+    "RMS": "RMS.PA",     # Hermès, París (EUR), fila 80
+    "WKL": "WKL.AS",     # Wolters Kluwer, Ámsterdam (EUR), fila 81
+    "GAW": "GAW.L",      # Games Workshop, Londres (peniques; reporta en libras), fila 82
+    "AOF": "AOF.DE",     # ATOSS Software, XETRA (EUR), fila 83
+    "PUUILO": "PUUILO.HE",  # Puuilo, Helsinki (EUR), fila 84
+    "FSG": "FSG.L",      # Foresight Group, Londres (peniques; reporta en libras), fila 85
+    "FFH": "FFH.TO",     # Fairfax, Toronto (CAD). Reporta en USD, fila 90
 }
 
 

@@ -99,7 +99,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 .app {
   display: grid;
-  grid-template-columns: 260px 1fr;
+  grid-template-columns: 260px minmax(0, 1fr);
   min-height: 100vh;
   position: relative;
   z-index: 2;
@@ -693,7 +693,7 @@ input[type="range"]::-webkit-slider-thumb {
   }
 }
 @media (max-width: 960px) {
-  .app { grid-template-columns: 1fr; }
+  .app { grid-template-columns: minmax(0, 1fr); }
   .sidebar { position: static; height: auto; border-right: none; border-bottom: 1px solid var(--border-0); }
   .panels { grid-template-columns: 1fr; }
   .kpis { grid-template-columns: 1fr 1fr; }
@@ -1181,6 +1181,7 @@ input[type="range"]::-webkit-slider-thumb {
 .buy-table td, .buy-table th { white-space: nowrap; }
 .buy-table tbody tr { cursor: pointer; }
 .buy-tk { font-family: var(--font-mono); color: var(--text-0); }
+.buy-warn { font-size: 10px; color: var(--accent); cursor: help; }
 .buy-nm { font-size: 10px; color: var(--text-2); max-width: 14em; overflow: hidden; text-overflow: ellipsis; }
 .buy-zone { display: inline-block; width: 7px; height: 7px; border-radius: 50%; vertical-align: 1px; background: var(--text-3); }
 .buy-zone--ambos { background: var(--positive); }
