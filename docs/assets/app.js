@@ -230,7 +230,7 @@ const TABLE_COLS = [
     label: 'Rating',
     num: true,
     fmt: (v, c) =>
-      `<span class="rating-badge tier-${c.rating_tier}">${CHARTS.fmt.rating(v)}</span>${c.moat_erosion_flag ? '<span class="moat-warn" title="Moat erosion detected">!</span>' : ''}`,
+      `<span class="rating-badge tier-${c.rating_tier}">${CHARTS.fmt.rating(v)}</span>${c.moat_erosion_flag ? '<span class="moat-warn" title="Margen de FCF a la baja en su historial">!</span>' : ''}`,
   },
   {
     key: 'composite_geometric',
@@ -525,7 +525,7 @@ function openDrawer(ticker) {
       <div class="drawer__section">
         <h3>v2.0 - Asymmetry &amp; Terminal Safety</h3>
         ${c.kill_flag ? '<div class="v2-kill">KILL FLAG - terminal risk demasiado alto, no entra en Hunting Ground</div>' : ''}
-        ${c.moat_erosion_flag ? '<div class="v2-moat">MOAT EROSION DETECTED - FCF yield / margin trend deteriorando</div>' : ''}
+        ${c.moat_erosion_flag ? '<div class="v2-moat">MARGEN DE FCF A LA BAJA en su historial: revisar si el foso se erosiona</div>' : ''}
         <div class="stat-grid">
           <div class="stat">
             <div class="stat__label">Composite Geom <em style="color:var(--accent);">(v2)</em></div>
@@ -785,7 +785,7 @@ function renderDeltasStrip() {
    ===================================================================== */
 function latestUpdateFor(ticker) {
   if (!STATE.updates || !STATE.updates.updates) return null;
-  return STATE.updates.updates.find((u) => u.ticker === ticker) || null;
+  return STATE.updates.updates.find((u) => (u.tickers || [u.ticker]).includes(ticker)) || null;
 }
 
 function renderUpdatesFeed() {
@@ -806,10 +806,11 @@ function renderUpdatesFeed() {
     <div class="updates-feed">
   `;
   ups.forEach((u) => {
-    const c = byTicker[u.ticker];
+    const tk = (u.tickers || [u.ticker]).find((x) => byTicker[x]) || u.ticker;
+    const c = byTicker[tk];
     const tier = c ? c.rating_tier : '';
     html += `
-      <div class="update-card" data-ticker="${u.ticker}">
+      <div class="update-card" data-ticker="${tk}">
         <div class="update-card__head">
           <span class="update-card__ticker">${u.ticker}</span>
           <span class="rating-badge tier-${tier}" style="font-size:9px;">${c ? CHARTS.fmt.rating(c.rating_composite) : ''}</span>
@@ -1179,7 +1180,7 @@ function renderBuyPanel() {
     const dcfT = c.irr_dcf_today == null || isNaN(c.irr_dcf_today) ? '—' : (c.irr_dcf_floor ? '&lt;' : '') + F.pct(c.irr_dcf_today, 1);
     html += `
       <tr data-ticker="${c.ticker}">
-        <td><span class="buy-tk">${c.ticker}</span> <span class="buy-zone buy-zone--${c.buy_zone || 'lejos'}"></span>${c.name && c.name !== c.ticker ? `<div class="buy-nm">${c.name}</div>` : ''}</td>
+        <td><span class="buy-tk">${c.ticker}</span> <span class="buy-zone buy-zone--${c.buy_zone || 'lejos'}"></span>${/^OJO/.test(c.valuation_note || '') ? ` <span class="buy-warn" title="${c.valuation_note.split('. MC:')[0].replace(/"/g, '&quot;')}">⚠ dudosa</span>` : ''}${c.name && c.name !== c.ticker ? `<div class="buy-nm">${c.name}</div>` : ''}</td>
         <td class="num">${F.pct(c.tir_required, 1)}</td>
         <td class="num">${buyPx(c.price)}</td>
         <td class="num">${buyPx(c.buy_price_mc)}${prev(c.buy_price_mc_prev)}</td>

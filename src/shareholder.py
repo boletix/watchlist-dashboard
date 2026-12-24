@@ -14,6 +14,17 @@ from src.tickers import to_yf
 log = logging.getLogger(__name__)
 
 
+def _dividend_yield(v):
+    """yfinance (>= 0.2.55) da la rentabilidad por dividendo en %, también por debajo del 1%: 0.89 es un 0,89%.
+
+    Hasta el 24-dic-2026 solo se dividía entre 100 por encima de 1, y Microsoft salía con un 89%."""
+    try:
+        y = float(v) / 100.0
+    except (TypeError, ValueError):
+        return None
+    return y if 0 <= y <= 0.5 else None
+
+
 def fetch_shareholder_return(yf_symbol):
     import yfinance as yf
     out = {"buyback_yield_ttm": None, "dividend_yield": None,
@@ -22,15 +33,7 @@ def fetch_shareholder_return(yf_symbol):
         t = yf.Ticker(yf_symbol)
         info = t.info or {}
         out["currency"] = info.get("currency") or "USD"
-        div_y = info.get("dividendYield")
-        if div_y is not None:
-            try:
-                div_y = float(div_y)
-                if div_y > 1:
-                    div_y = div_y / 100.0
-                out["dividend_yield"] = float(div_y)
-            except Exception:
-                pass
+        out["dividend_yield"] = _dividend_yield(info.get("dividendYield"))
         try:
             bs = t.balance_sheet
             if bs is not None and not bs.empty and "Ordinary Shares Number" in bs.index:

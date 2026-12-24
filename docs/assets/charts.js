@@ -1177,7 +1177,7 @@ function asymmetryQualityConstellationOption(companies, opts = {}) {
         const flags = [];
         if (c.pure_upside) flags.push('<span style="color:'+THEME.accent+'">PURE UPSIDE</span>');
         if (c.kill_flag) flags.push('<span style="color:'+THEME.negative+'">KILL</span>');
-        if (c.moat_erosion_flag) flags.push('<span style="color:'+THEME.accent+'">MOAT EROSION</span>');
+        if (c.moat_erosion_flag) flags.push('<span style="color:'+THEME.accent+'">MARGEN DE FCF A LA BAJA</span>');
         return `
           <div style="font-family:${THEME.font};margin-bottom:4px;">
             <span style="color:${THEME.accent};font-weight:600;">${c.ticker}</span>

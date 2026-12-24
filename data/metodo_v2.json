@@ -850,21 +850,21 @@
   "EVD": {
    "tipo": "Ligera",
    "compras": [
-    0.361,
-    0.265,
-    0.25
+    0,
+    0,
+    0
    ],
    "capex_crec": [
-    0.109,
-    0.135,
-    0.156
+    0.0,
+    0.0,
+    0.0
    ],
    "capex_crec_2031": [
-    0.068,
-    0.093,
-    0.11
+    0.0,
+    0.0,
+    0.0
    ],
-   "reparte": 0.346,
+   "reparte": 0.6,
    "interes": {
     "pagado": 5.5,
     "cobrado": 31.1,
@@ -872,7 +872,7 @@
    },
    "normaliza": true,
    "durabilidad": 13,
-   "fuente": "auditoría del FCF 2031 (6-nov-2026, documentos de la compañía): capex de crecimiento y compras",
+   "fuente": "el plan a 2030 es orgánico y el rango del 23-dic ya va después de toda la inversión; dividendo de 159 M€ en 2025",
    "fuente_interes": "Informe anual 2025: cobra 31,1 y paga 8,7, de los que 3,3 son alquileres; en explotación"
   },
   "MNST": {
@@ -3873,6 +3873,1330 @@
       "multiplo": 6.0,
       "caja_neta": -29239.19,
       "acciones": 18137.587873
+     }
+    ]
+   }
+  },
+  "NEM": {
+   "tipo": "Ligera",
+   "compras": [
+    0.2,
+    0.3,
+    0.35
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.2,
+   "interes": {
+    "pagado": 0,
+    "cobrado": 2.7,
+    "impuestos": 0.28
+   },
+   "durabilidad": 13,
+   "fuente": "juicio: 30%. En 2025 gastó el 18% (68 M€), pero hace una compra grande cada pocos años (GoCanvas, 681 M€ en 2024)",
+   "fuente_interes": "Informe anual 2025, p. 182: cobra 2,7 M€ en explotación; los 19,4 pagados van en financiación"
+  },
+  "RMS": {
+   "tipo": "Ligera",
+   "compras": [
+    0.038,
+    0.055,
+    0.062
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.658,
+   "interes": {
+    "pagado": 0,
+    "cobrado": 207,
+    "impuestos": 0.3
+   },
+   "durabilidad": 15,
+   "fuente": "informes anuales, 2023-2025",
+   "fuente_interes": "Informe anual 2025: resultado financiero neto 207 M€, dentro de explotación"
+  },
+  "WKL": {
+   "tipo": "Ligera",
+   "compras": [
+    0.164,
+    0.235,
+    0.266
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.765,
+   "interes": {
+    "pagado": 107,
+    "cobrado": 28,
+    "impuestos": 0.207
+   },
+   "durabilidad": 13,
+   "fuente": "informes anuales, 2023-2025",
+   "fuente_interes": "Informe anual 2025: en explotación"
+  },
+  "GAW": {
+   "tipo": "Ligera",
+   "compras": [
+    0,
+    0,
+    0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.872,
+   "durabilidad": 13,
+   "fuente": "modelo propio; no compra empresas y reparte casi todo en dividendos",
+   "fuente_interes": "El modelo propio va sin intereses de la caja (cobra 2,5 M£ en inversión, nota del 28-jul-2026)",
+   "modelo": {
+    "escenarios": [
+     {
+      "nombre": "La afición se enfría",
+      "peso": 0.1,
+      "fcf": [
+       178.29,
+       168.82,
+       155.38,
+       147.97,
+       145.61
+      ],
+      "caja": [
+       178.29,
+       168.82,
+       155.38,
+       147.97,
+       145.61
+      ],
+      "reparte": 0.872,
+      "fcf_multiplo": 145.6146,
+      "multiplo": 12.0,
+      "caja_neta": 182.9,
+      "acciones": 33.09
+     },
+     {
+      "nombre": "Meseta tras el auge",
+      "peso": 0.27,
+      "fcf": [
+       184.79,
+       200.29,
+       206.88,
+       213.23,
+       220.77
+      ],
+      "caja": [
+       184.79,
+       200.29,
+       206.88,
+       213.23,
+       220.77
+      ],
+      "reparte": 0.872,
+      "fcf_multiplo": 220.772,
+      "multiplo": 16.0,
+      "caja_neta": 182.9,
+      "acciones": 33.09
+     },
+     {
+      "nombre": "Sigue creciendo al ritmo de sus cuentas",
+      "peso": 0.35,
+      "fcf": [
+       191.63,
+       218.99,
+       239.08,
+       255.51,
+       271.53
+      ],
+      "caja": [
+       191.63,
+       218.99,
+       239.08,
+       255.51,
+       271.53
+      ],
+      "reparte": 0.872,
+      "fcf_multiplo": 271.5316,
+      "multiplo": 20.5,
+      "caja_neta": 182.9,
+      "acciones": 33.09
+     },
+     {
+      "nombre": "EE. UU. y Asia abren otra etapa",
+      "peso": 0.2,
+      "fcf": [
+       196.2,
+       233.43,
+       270.69,
+       301.78,
+       329.87
+      ],
+      "caja": [
+       196.2,
+       233.43,
+       270.69,
+       301.78,
+       329.87
+      ],
+      "reparte": 0.872,
+      "fcf_multiplo": 329.8686,
+      "multiplo": 23.5,
+      "caja_neta": 182.9,
+      "acciones": 33.09
+     },
+     {
+      "nombre": "Las series lo hacen masivo",
+      "peso": 0.08,
+      "fcf": [
+       194.21,
+       242.91,
+       307.3,
+       368.89,
+       416.66
+      ],
+      "caja": [
+       194.21,
+       242.91,
+       307.3,
+       368.89,
+       416.66
+      ],
+      "reparte": 0.872,
+      "fcf_multiplo": 416.6581,
+      "multiplo": 24.5,
+      "caja_neta": 182.9,
+      "acciones": 33.09
+     }
+    ]
+   }
+  },
+  "AOF": {
+   "tipo": "Ligera",
+   "compras": [
+    0,
+    0,
+    0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.633,
+   "durabilidad": 12,
+   "fuente": "modelo propio; sin compras",
+   "fuente_interes": "El modelo propio va sin intereses de la caja (cobró 1,8 M€ en 2025, informe anual p. 152)",
+   "modelo": {
+    "escenarios": [
+     {
+      "nombre": "SAP y Workday lo dan incluido",
+      "peso": 0.12,
+      "fcf": [
+       49.5,
+       46.49,
+       44.43,
+       42.78,
+       41.87
+      ],
+      "caja": [
+       49.5,
+       46.49,
+       44.43,
+       42.78,
+       41.87
+      ],
+      "reparte": 0.633,
+      "fcf_multiplo": 41.8699,
+      "multiplo": 12.0,
+      "caja_neta": 158.9,
+      "acciones": 15.83
+     },
+     {
+      "nombre": "Se queda en la zona alemana",
+      "peso": 0.28,
+      "fcf": [
+       53.55,
+       57.32,
+       60.58,
+       64.49,
+       68.24
+      ],
+      "caja": [
+       53.55,
+       57.32,
+       60.58,
+       64.49,
+       68.24
+      ],
+      "reparte": 0.633,
+      "fcf_multiplo": 68.2409,
+      "multiplo": 16.0,
+      "caja_neta": 158.9,
+      "acciones": 15.83
+     },
+     {
+      "nombre": "Crece al 9% y sube el margen",
+      "peso": 0.35,
+      "fcf": [
+       55.33,
+       62.65,
+       70.22,
+       78.52,
+       87.05
+      ],
+      "caja": [
+       55.33,
+       62.65,
+       70.22,
+       78.52,
+       87.05
+      ],
+      "reparte": 0.633,
+      "fcf_multiplo": 87.0521,
+      "multiplo": 20.5,
+      "caja_neta": 158.9,
+      "acciones": 15.83
+     },
+     {
+      "nombre": "Los agentes y el extranjero suman",
+      "peso": 0.18,
+      "fcf": [
+       56.87,
+       66.84,
+       78.7,
+       91.94,
+       106.15
+      ],
+      "caja": [
+       56.87,
+       66.84,
+       78.7,
+       91.94,
+       106.15
+      ],
+      "reparte": 0.633,
+      "fcf_multiplo": 106.1511,
+      "multiplo": 23.5,
+      "caja_neta": 158.9,
+      "acciones": 15.83
+     },
+     {
+      "nombre": "Estándar europeo de turnos",
+      "peso": 0.07,
+      "fcf": [
+       58.58,
+       71.21,
+       87.72,
+       107.11,
+       127.25
+      ],
+      "caja": [
+       58.58,
+       71.21,
+       87.72,
+       107.11,
+       127.25
+      ],
+      "reparte": 0.633,
+      "fcf_multiplo": 127.2476,
+      "multiplo": 25.5,
+      "caja_neta": 158.9,
+      "acciones": 15.83
+     }
+    ]
+   }
+  },
+  "PUUILO": {
+   "tipo": "Ligera",
+   "compras": [
+    0,
+    0,
+    0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.966,
+   "durabilidad": 10,
+   "fuente": "modelo propio; sin compras",
+   "fuente_interes": "El modelo propio va antes de los intereses de la deuda (pagó 1,6 M€ en el ejercicio a ene-2026)",
+   "modelo": {
+    "escenarios": [
+     {
+      "nombre": "Guerra de precios y Suecia se cierra",
+      "peso": 0.12,
+      "fcf": [
+       59.24,
+       61.63,
+       60.56,
+       63.48,
+       64.37
+      ],
+      "caja": [
+       59.24,
+       61.63,
+       60.56,
+       63.48,
+       64.37
+      ],
+      "reparte": 0.966,
+      "fcf_multiplo": 64.3679,
+      "multiplo": 11.0,
+      "caja_neta": -33.8,
+      "acciones": 84.4
+     },
+     {
+      "nombre": "Finlandia se llena antes de lo previsto",
+      "peso": 0.28,
+      "fcf": [
+       63.81,
+       72.68,
+       78.01,
+       86.48,
+       89.14
+      ],
+      "caja": [
+       63.81,
+       72.68,
+       78.01,
+       86.48,
+       89.14
+      ],
+      "reparte": 0.966,
+      "fcf_multiplo": 89.1371,
+      "multiplo": 15.0,
+      "caja_neta": -33.8,
+      "acciones": 84.4
+     },
+     {
+      "nombre": "Cumple el plan con un año de retraso",
+      "peso": 0.35,
+      "fcf": [
+       66.66,
+       75.61,
+       83.46,
+       92.32,
+       100.78
+      ],
+      "caja": [
+       66.66,
+       75.61,
+       83.46,
+       92.32,
+       100.78
+      ],
+      "reparte": 0.966,
+      "fcf_multiplo": 100.7816,
+      "multiplo": 18.5,
+      "caja_neta": -33.8,
+      "acciones": 84.4
+     },
+     {
+      "nombre": "Suecia funciona",
+      "peso": 0.18,
+      "fcf": [
+       69.27,
+       79.17,
+       91.73,
+       106.15,
+       122.03
+      ],
+      "caja": [
+       69.27,
+       79.17,
+       91.73,
+       106.15,
+       122.03
+      ],
+      "reparte": 0.966,
+      "fcf_multiplo": 122.0283,
+      "multiplo": 21.5,
+      "caja_neta": -33.8,
+      "acciones": 84.4
+     },
+     {
+      "nombre": "Cadena nórdica",
+      "peso": 0.07,
+      "fcf": [
+       73.02,
+       83.69,
+       103.67,
+       128.25,
+       152.08
+      ],
+      "caja": [
+       73.02,
+       83.69,
+       103.67,
+       128.25,
+       152.08
+      ],
+      "reparte": 0.966,
+      "fcf_multiplo": 152.0801,
+      "multiplo": 23.5,
+      "caja_neta": -33.8,
+      "acciones": 84.4
+     }
+    ]
+   }
+  },
+  "FSG": {
+   "tipo": "Compradora",
+   "compras": [
+    0.03,
+    0.05,
+    0.05
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.877,
+   "durabilidad": 9,
+   "fuente": "modelo propio; una compra pequeña en tres ejercicios",
+   "fuente_interes": "El modelo propio va sin intereses de la caja (cobra 1,2 M£ en inversión)",
+   "modelo": {
+    "escenarios": [
+     {
+      "nombre": "Le quitan el producto fiscal",
+      "peso": 0.12,
+      "fcf": [
+       34.56,
+       29.42,
+       24.87,
+       22.22,
+       21.88
+      ],
+      "caja": [
+       32.83,
+       27.94,
+       23.62,
+       21.11,
+       20.78
+      ],
+      "reparte": 0.9232,
+      "fcf_multiplo": 21.8784,
+      "multiplo": 7.0,
+      "caja_neta": 28.8,
+      "acciones": 112.5,
+      "compras_2031": 0.05
+     },
+     {
+      "nombre": "El fondo europeo se queda corto",
+      "peso": 0.3,
+      "fcf": [
+       36.49,
+       35.83,
+       36.25,
+       36.89,
+       37.54
+      ],
+      "caja": [
+       34.67,
+       34.04,
+       34.44,
+       35.05,
+       35.66
+      ],
+      "reparte": 0.9232,
+      "fcf_multiplo": 37.5375,
+      "multiplo": 10.0,
+      "caja_neta": 28.8,
+      "acciones": 112.5,
+      "compras_2031": 0.05
+     },
+     {
+      "nombre": "Crece, pero no dobla",
+      "peso": 0.35,
+      "fcf": [
+       37.59,
+       40.79,
+       44.6,
+       47.88,
+       50.87
+      ],
+      "caja": [
+       35.71,
+       38.75,
+       42.37,
+       45.49,
+       48.33
+      ],
+      "reparte": 0.9232,
+      "fcf_multiplo": 50.8725,
+      "multiplo": 12.0,
+      "caja_neta": 28.8,
+      "acciones": 112.5,
+      "compras_2031": 0.05
+     },
+     {
+      "nombre": "Cumple el doble, con dos años de retraso",
+      "peso": 0.17,
+      "fcf": [
+       38.49,
+       46.17,
+       56.14,
+       62.64,
+       68.83
+      ],
+      "caja": [
+       36.57,
+       43.86,
+       53.34,
+       59.51,
+       65.39
+      ],
+      "reparte": 0.9232,
+      "fcf_multiplo": 68.8344,
+      "multiplo": 14.0,
+      "caja_neta": 28.8,
+      "acciones": 112.5,
+      "compras_2031": 0.05
+     },
+     {
+      "nombre": "Cumple y lo compran",
+      "peso": 0.06,
+      "fcf": [
+       40.6,
+       52.67,
+       67.49,
+       75.81,
+       82.66
+      ],
+      "caja": [
+       38.57,
+       50.03,
+       64.12,
+       72.02,
+       78.52
+      ],
+      "reparte": 0.9232,
+      "fcf_multiplo": 82.656,
+      "multiplo": 16.0,
+      "caja_neta": 28.8,
+      "acciones": 112.5,
+      "compras_2031": 0.05
+     }
+    ]
+   }
+  },
+  "LNG": {
+   "tipo": "Capex de crecimiento",
+   "compras": [
+    0.47,
+    0.47,
+    0.47
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.53,
+   "durabilidad": 11,
+   "fuente": "modelo propio; su objetivo (de 206,9 a 175 M de acciones y dividendo al +10%) pide el 53% de la caja de 2027-31; el resto, ampliaciones y deuda",
+   "fuente_interes": "Caja distribuible, después de intereses: la fila no resta la deuda, así que no hay nada que corregir",
+   "modelo": {
+    "escenarios": [
+     {
+      "nombre": "Exceso de GNL y contratos renegociados",
+      "peso": 0.12,
+      "fcf": [
+       5203.24,
+       4080.63,
+       3608.67,
+       3235.71,
+       3283.71
+      ],
+      "caja": [
+       2757.72,
+       2162.73,
+       1912.6,
+       1714.93,
+       1740.37
+      ],
+      "reparte": 1.0,
+      "fcf_multiplo": 3283.7082,
+      "multiplo": 9.0,
+      "caja_neta": 0.0,
+      "acciones": 206.9,
+      "compras_2031": 0.47
+     },
+     {
+      "nombre": "Exceso de GNL: aguantan solo los contratos",
+      "peso": 0.28,
+      "fcf": [
+       5532.53,
+       4471.88,
+       4106.35,
+       3901.6,
+       4136.82
+      ],
+      "caja": [
+       2932.24,
+       2370.1,
+       2176.36,
+       2067.85,
+       2192.51
+      ],
+      "reparte": 1.0,
+      "fcf_multiplo": 4136.8166,
+      "multiplo": 11.0,
+      "caja_neta": 0.0,
+      "acciones": 206.9,
+      "compras_2031": 0.47
+     },
+     {
+      "nombre": "Plan de la compañía",
+      "peso": 0.37,
+      "fcf": [
+       5816.35,
+       4933.17,
+       4585.6,
+       4479.0,
+       4744.89
+      ],
+      "caja": [
+       3082.66,
+       2614.58,
+       2430.37,
+       2373.87,
+       2514.79
+      ],
+      "reparte": 1.0,
+      "fcf_multiplo": 4744.8938,
+      "multiplo": 13.0,
+      "caja_neta": 0.0,
+      "acciones": 206.9,
+      "compras_2031": 0.47
+     },
+     {
+      "nombre": "Márgenes altos y Corpus fase 1",
+      "peso": 0.17,
+      "fcf": [
+       6260.74,
+       5959.92,
+       5572.91,
+       5581.01,
+       5824.43
+      ],
+      "caja": [
+       3318.19,
+       3158.76,
+       2953.64,
+       2957.93,
+       3086.95
+      ],
+      "reparte": 1.0,
+      "fcf_multiplo": 5824.425,
+      "multiplo": 14.0,
+      "caja_neta": 0.0,
+      "acciones": 206.9,
+      "compras_2031": 0.47
+     },
+     {
+      "nombre": "Escasez prolongada",
+      "peso": 0.06,
+      "fcf": [
+       6788.98,
+       6487.31,
+       6326.23,
+       6389.41,
+       6671.86
+      ],
+      "caja": [
+       3598.16,
+       3438.28,
+       3352.9,
+       3386.39,
+       3536.09
+      ],
+      "reparte": 1.0,
+      "fcf_multiplo": 6671.8625,
+      "multiplo": 14.0,
+      "caja_neta": 0.0,
+      "acciones": 206.9,
+      "compras_2031": 0.47
+     }
+    ]
+   }
+  },
+  "CW": {
+   "tipo": "Ligera",
+   "compras": [
+    0.18,
+    0.26,
+    0.29
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.67,
+   "interes": {
+    "pagado": 42,
+    "cobrado": 0,
+    "impuestos": 0.23
+   },
+   "durabilidad": 13,
+   "fuente": "modelo propio; 10-K 2021-25: 508 M$ en compras (26% de la caja) y 1.319 devueltos (67%)",
+   "fuente_interes": "10-K de 2025: pagados 42 M$; los cobrados no se desglosan",
+   "modelo": {
+    "escenarios": [
+     {
+      "nombre": "Recorte de defensa y nuclear retrasada",
+      "peso": 0.12,
+      "fcf": [
+       559.01,
+       560.36,
+       571.33,
+       586.74,
+       601.41
+      ],
+      "caja": [
+       413.67,
+       414.66,
+       422.78,
+       434.19,
+       445.05
+      ],
+      "reparte": 0.9054,
+      "fcf_multiplo": 601.4137,
+      "multiplo": 16.0,
+      "caja_neta": -676.0,
+      "acciones": 36.85,
+      "compras_2031": 0.26
+     },
+     {
+      "nombre": "Crece al 5-6%",
+      "peso": 0.23,
+      "fcf": [
+       569.64,
+       593.54,
+       630.06,
+       661.46,
+       703.53
+      ],
+      "caja": [
+       421.53,
+       439.22,
+       466.25,
+       489.48,
+       520.61
+      ],
+      "reparte": 0.9054,
+      "fcf_multiplo": 703.5254,
+      "multiplo": 18.0,
+      "caja_neta": -676.0,
+      "acciones": 36.85,
+      "compras_2031": 0.26
+     },
+     {
+      "nombre": "Crece al 9%",
+      "peso": 0.38,
+      "fcf": [
+       584.13,
+       643.75,
+       708.3,
+       783.4,
+       857.99
+      ],
+      "caja": [
+       432.26,
+       476.37,
+       524.14,
+       579.71,
+       634.91
+      ],
+      "reparte": 0.9054,
+      "fcf_multiplo": 857.9871,
+      "multiplo": 22.0,
+      "caja_neta": -676.0,
+      "acciones": 36.85,
+      "compras_2031": 0.26
+     },
+     {
+      "nombre": "Crece al 12% con AP1000",
+      "peso": 0.2,
+      "fcf": [
+       583.8,
+       664.61,
+       757.87,
+       862.45,
+       980.88
+      ],
+      "caja": [
+       432.01,
+       491.81,
+       560.82,
+       638.21,
+       725.85
+      ],
+      "reparte": 0.9054,
+      "fcf_multiplo": 980.8832,
+      "multiplo": 25.0,
+      "caja_neta": -676.0,
+      "acciones": 36.85,
+      "compras_2031": 0.26
+     },
+     {
+      "nombre": "Renacimiento nuclear completo",
+      "peso": 0.07,
+      "fcf": [
+       580.49,
+       671.95,
+       804.44,
+       962.27,
+       1130.22
+      ],
+      "caja": [
+       429.56,
+       497.24,
+       595.29,
+       712.08,
+       836.36
+      ],
+      "reparte": 0.9054,
+      "fcf_multiplo": 1130.2154,
+      "multiplo": 27.0,
+      "caja_neta": -676.0,
+      "acciones": 36.85,
+      "compras_2031": 0.26
+     }
+    ]
+   }
+  },
+  "PDD": {
+   "tipo": "Ligera",
+   "compras": [
+    0,
+    0,
+    0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.0,
+   "durabilidad": 10,
+   "fuente": "modelo propio: solo cuenta la parte de la caja que puede salir de China (25-57% según el escenario; tope del 57% fijado por Roger el 24-dic-2026)",
+   "fuente_interes": "El modelo propio va sin intereses: la caja y la deuda se cuentan aparte",
+   "modelo": {
+    "escenarios": [
+     {
+      "nombre": "El Estado y los rivales le quitan el margen",
+      "peso": 0.15,
+      "fcf": [
+       54161,
+       42638,
+       39427,
+       41005,
+       36731
+      ],
+      "caja": [
+       13540,
+       10660,
+       9857,
+       10251,
+       9183
+      ],
+      "fcf_multiplo": 36731,
+      "multiplo": 5.5,
+      "acciones": 1474.3,
+      "caja_neta": 112000,
+      "reparte": 0
+     },
+     {
+      "nombre": "Madura y no reparte",
+      "peso": 0.3,
+      "fcf": [
+       67524,
+       60637,
+       65944,
+       71248,
+       72251
+      ],
+      "caja": [
+       27010,
+       24255,
+       26378,
+       28499,
+       28901
+      ],
+      "fcf_multiplo": 72251,
+      "multiplo": 6.25,
+      "acciones": 1474.3,
+      "caja_neta": 179000,
+      "reparte": 0
+     },
+     {
+      "nombre": "Crece al 6% y mantiene el margen",
+      "peso": 0.3,
+      "fcf": [
+       74424,
+       74812,
+       83344,
+       93806,
+       101774
+      ],
+      "caja": [
+       42422,
+       42643,
+       47506,
+       53469,
+       58011
+      ],
+      "fcf_multiplo": 101774,
+      "multiplo": 8.25,
+      "acciones": 1474.3,
+      "caja_neta": 255000,
+      "reparte": 0
+     },
+     {
+      "nombre": "Construye otra Pinduoduo",
+      "peso": 0.17,
+      "fcf": [
+       73596,
+       78626,
+       98972,
+       124224,
+       137539
+      ],
+      "caja": [
+       41949,
+       44817,
+       56414,
+       70808,
+       78397
+      ],
+      "fcf_multiplo": 137539,
+      "multiplo": 9.5,
+      "acciones": 1474.3,
+      "caja_neta": 255000,
+      "reparte": 0
+     },
+     {
+      "nombre": "Empieza a repartir",
+      "peso": 0.08,
+      "fcf": [
+       77640,
+       80264,
+       89501,
+       99193,
+       106466
+      ],
+      "caja": [
+       44255,
+       45751,
+       51015,
+       56540,
+       60685
+      ],
+      "fcf_multiplo": 106466,
+      "multiplo": 12.0,
+      "acciones": 1474.3,
+      "caja_neta": 255000,
+      "reparte": 0.5
+     }
+    ]
+   }
+  },
+  "BABA": {
+   "tipo": "Capex de crecimiento",
+   "compras": [
+    0,
+    0,
+    0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.25,
+   "durabilidad": 11,
+   "fuente": "modelo propio: quema caja en 2027 y reparte el 25%",
+   "fuente_interes": "El modelo propio va sin intereses: la caja y la deuda se cuentan aparte",
+   "modelo": {
+    "escenarios": [
+     {
+      "nombre": "La IA no paga y el comercio se encoge",
+      "peso": 0.17,
+      "fcf": [
+       -66844,
+       26098,
+       57999,
+       62976,
+       55025
+      ],
+      "caja": [
+       -66844,
+       26098,
+       57999,
+       62976,
+       55025
+      ],
+      "fcf_multiplo": 55025,
+      "multiplo": 9.0,
+      "acciones": 2504.4,
+      "caja_neta": 263188,
+      "reparte": 0.25
+     },
+     {
+      "nombre": "Nube normal y guerra sin fin",
+      "peso": 0.28,
+      "fcf": [
+       -73548,
+       20736,
+       73300,
+       88065,
+       94194
+      ],
+      "caja": [
+       -73548,
+       20736,
+       73300,
+       88065,
+       94194
+      ],
+      "fcf_multiplo": 94194,
+      "multiplo": 11.0,
+      "acciones": 2504.4,
+      "caja_neta": 316446,
+      "reparte": 0.25
+     },
+     {
+      "nombre": "El comercio se recupera y la nube cumple a medias",
+      "peso": 0.3,
+      "fcf": [
+       -82837,
+       25319,
+       97609,
+       124976,
+       140949
+      ],
+      "caja": [
+       -82837,
+       25319,
+       97609,
+       124976,
+       140949
+      ],
+      "fcf_multiplo": 140949,
+      "multiplo": 13.0,
+      "acciones": 2504.4,
+      "caja_neta": 371349,
+      "reparte": 0.25
+     },
+     {
+      "nombre": "Cumple su plan de nube",
+      "peso": 0.18,
+      "fcf": [
+       -115402,
+       -15936,
+       107209,
+       176297,
+       219727
+      ],
+      "caja": [
+       -115402,
+       -15936,
+       107209,
+       176297,
+       219727
+      ],
+      "fcf_multiplo": 219727,
+      "multiplo": 15.0,
+      "acciones": 2504.4,
+      "caja_neta": 423458,
+      "reparte": 0.25
+     },
+     {
+      "nombre": "La plataforma de IA de China",
+      "peso": 0.07,
+      "fcf": [
+       -131916,
+       -31121,
+       97062,
+       199720,
+       267984
+      ],
+      "caja": [
+       -131916,
+       -31121,
+       97062,
+       199720,
+       267984
+      ],
+      "fcf_multiplo": 267984,
+      "multiplo": 17.0,
+      "acciones": 2504.4,
+      "caja_neta": 475482,
+      "reparte": 0.25
+     }
+    ]
+   }
+  },
+  "FFH": {
+   "tipo": "Financiera",
+   "compras": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 1.0,
+   "durabilidad": 13,
+   "fuente": "modelo propio: la caja es solo el dividendo (15 $ por acción en 2026); las recompras ya van en las acciones de 2031",
+   "fuente_interes": "Aseguradora: el interés de la deuda ya está en el beneficio; deuda y caja de la fila a cero",
+   "modelo": {
+    "escenarios": [
+     {
+      "nombre": "Ciclo blando y apuestas caras",
+      "peso": 0.2,
+      "fcf": [
+       593.7,
+       1946.3,
+       1670.9,
+       1862.3,
+       1890.7
+      ],
+      "caja": [
+       330.0,
+       330.0,
+       330.0,
+       340.0,
+       350.0
+      ],
+      "reparte": 1.0,
+      "fcf_multiplo": 2847.6,
+      "multiplo": 11.90309,
+      "caja_neta": 0,
+      "acciones": 19.9866
+     },
+     {
+      "nombre": "Base: el interés se aplana y los bancos suman",
+      "peso": 0.55,
+      "fcf": [
+       3232.9,
+       3291.8,
+       2968.4,
+       2900.8,
+       2991.2
+      ],
+      "caja": [
+       330.0,
+       350.0,
+       370.0,
+       390.0,
+       410.0
+      ],
+      "reparte": 1.0,
+      "fcf_multiplo": 4930.2,
+      "multiplo": 10.6234,
+      "caja_neta": 0,
+      "acciones": 18.7044
+     },
+     {
+      "nombre": "Compounder confirmado",
+      "peso": 0.25,
+      "fcf": [
+       3915.0,
+       3915.4,
+       4082.5,
+       4069.5,
+       4409.2
+      ],
+      "caja": [
+       350.0,
+       390.0,
+       430.0,
+       470.0,
+       520.0
+      ],
+      "reparte": 1.0,
+      "fcf_multiplo": 7999.4,
+      "multiplo": 9.71861,
+      "caja_neta": 0,
+      "acciones": 18.1891
      }
     ]
    }
