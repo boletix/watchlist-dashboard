@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated_at": "2026-12-24T09:26:10+00:00",
+  "generated_at": "2026-12-24T15:04:40+00:00",
   "n_tickers": 87,
   "days_back": 10,
-  "n_documents": 11,
+  "n_documents": 1,
   "n_calendar_drift": 15,
   "n_financial_drift": 28,
   "n_errors": 0,
@@ -11,125 +11,15 @@
  },
  "documents": [
   {
-   "id": "sec:0001104659-26-138825:6-K",
-   "source": "SEC EDGAR",
-   "form": "6-K",
-   "title": "Hecho relevante (extranjero) — FORM 6-K",
-   "date": "2026-12-18",
-   "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926138825/tm2632309d1_6k.htm",
+   "id": "news:47527732-ffd0-3490-829f-b970852e3806",
+   "source": "Noticias",
+   "form": "noticia",
+   "title": "AI Ate the Buybacks: Alphabet and Meta Went From $66 Billion to Zero",
+   "date": "2026-12-24",
+   "url": "https://247wallst.com/investing/2026/12/24/ai-ate-the-buybacks-alphabet-and-meta-went-from-66-billion-to-zero/",
    "priority": "media",
-   "ticker": "PDD",
-   "name": "PDD"
-  },
-  {
-   "id": "sec:0001104659-26-140602:8-K",
-   "source": "SEC EDGAR",
-   "form": "8-K",
-   "title": "Hecho relevante — FORM 8-K",
-   "date": "2026-12-23",
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926140602/tm2632608d1_8k.htm",
-   "priority": "media",
-   "ticker": "CRWD",
-   "name": "CRWD"
-  },
-  {
-   "id": "sec:0001628280-26-079474:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-16",
-   "url": "https://www.sec.gov/Archives/edgar/data/26324/000162828026079474/xslF345X06/wk-form4_1797429474.xml",
-   "priority": "baja",
-   "ticker": "CW",
-   "name": "CW"
-  },
-  {
-   "id": "sec:0001628280-26-080047:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-17",
-   "url": "https://www.sec.gov/Archives/edgar/data/26324/000162828026080047/xslF345X06/wk-form4_1797541361.xml",
-   "priority": "baja",
-   "ticker": "CW",
-   "name": "CW"
-  },
-  {
-   "id": "sec:0001628280-26-080044:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-17",
-   "url": "https://www.sec.gov/Archives/edgar/data/26324/000162828026080044/xslF345X06/wk-form4_1797541309.xml",
-   "priority": "baja",
-   "ticker": "CW",
-   "name": "CW"
-  },
-  {
-   "id": "sec:0000909832-26-000197:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — PRIMARY DOCUMENT",
-   "date": "2026-12-23",
-   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000197/xslF345X06/form4.xml",
-   "priority": "baja",
-   "ticker": "COST",
-   "name": "COST"
-  },
-  {
-   "id": "sec:0000950103-26-019780:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-23",
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019780/xslF345X06/ownership.xml",
-   "priority": "baja",
    "ticker": "META",
    "name": "META"
-  },
-  {
-   "id": "sec:0001921602-26-000014:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — Operacion de un insider",
-   "date": "2026-12-23",
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000192160226000014/xslF345X06/form4-12232026_071210.xml",
-   "priority": "baja",
-   "ticker": "CRWD",
-   "name": "CRWD"
-  },
-  {
-   "id": "sec:0001968270-26-000017:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — Operacion de un insider",
-   "date": "2026-12-23",
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000196827026000017/xslF345X06/form4-12232026_071207.xml",
-   "priority": "baja",
-   "ticker": "CRWD",
-   "name": "CRWD"
-  },
-  {
-   "id": "sec:0001778564-26-000239:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — Operacion de un insider",
-   "date": "2026-12-23",
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000239/xslF345X06/form4-12232026_071204.xml",
-   "priority": "baja",
-   "ticker": "CRWD",
-   "name": "CRWD"
-  },
-  {
-   "id": "sec:0001778610-26-000031:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — Operacion de un insider",
-   "date": "2026-12-23",
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177861026000031/xslF345X06/form4-12232026_071201.xml",
-   "priority": "baja",
-   "ticker": "CRWD",
-   "name": "CRWD"
   }
  ],
  "financial_drift": [
