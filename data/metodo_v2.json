@@ -1197,9 +1197,14 @@
     0.0
    ],
    "reparte": 0.18,
+   "interes": {
+    "pagado": 440,
+    "cobrado": 0,
+    "impuestos": 0.2
+   },
    "durabilidad": 13,
    "fuente": "juicio: retiene casi todo para sus propias participaciones; dividendos de 768 M$ en 2025 (10-K)",
-   "fuente_interes": "La deuda de la fila es la consolidada: se revisa aparte"
+   "fuente_interes": "Deuda propia 9.337 M$ (nota del 3T26). Intereses de doce meses: estimados en 440, entre ~350 (cupón medio del 3% tras impuestos) y ~550 (interés neto 334 más lo que cobra la caja). Lo que rinden la caja y las inversiones sumadas aparte ya está quitado del FCF"
   },
   "NET": {
    "tipo": "Sin caja todavía",
@@ -5200,6 +5205,259 @@
      }
     ]
    }
+  },
+  "BX": {
+   "tipo": "Financiera",
+   "compras": [
+    0.1,
+    0.1,
+    0.15
+   ],
+   "capex_crec": [
+    0,
+    0,
+    0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.85,
+   "interes": {
+    "pagado": 536,
+    "cobrado": 0,
+    "impuestos": 0.1
+   },
+   "durabilidad": 13,
+   "fuente": "política declarada: repartir en torno al 85% del beneficio repartible (nota del 3T26); compra poco (juicio 10-15%)",
+   "fuente_interes": "3T26: intereses pagados de doce meses 536 M$ (segmentos). Lo que rinden la caja y las inversiones sumadas aparte ya está quitado del FCF"
+  },
+  "APO": {
+   "tipo": "Financiera",
+   "compras": [
+    0.4,
+    0.5,
+    0.6
+   ],
+   "capex_crec": [
+    0,
+    0,
+    0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.45,
+   "interes": {
+    "pagado": 187,
+    "cobrado": 0,
+    "impuestos": 0.2
+   },
+   "durabilidad": 12,
+   "fuente": "3T26, doce meses: 1.400 M$ de recompras y 1.300 M$ de dividendos (netas del pago en acciones, ~45%); el resto, a Athene y compras (juicio)",
+   "fuente_interes": "3T26: intereses de la matriz de doce meses 187 M$. La deuda de Athene es negocio asegurador y su interés ya está en el beneficio"
+  },
+  "BOL": {
+   "tipo": "Ligera",
+   "compras": [
+    0.0,
+    0.2,
+    0.3
+   ],
+   "capex_crec": [
+    0,
+    0,
+    0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.2,
+   "durabilidad": 11,
+   "negocio_2031": [
+    3000,
+    8470,
+    12560
+   ],
+   "fuente": "juicio: reinvierte la caja en sus participaciones; reparte poco. El valor de 2031 es el de las participaciones con descuento de holding (35/30/20%) y -20% / +7% / +12% al año",
+   "fuente_interes": "El FCF de la fila va sin los intereses de la caja, que se suma aparte; el grupo tiene caja neta"
+  },
+  "WY": {
+   "tipo": "Cíclica",
+   "compras": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec": [
+    0.15,
+    0.15,
+    0.2
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.75,
+   "interes": {
+    "pagado": 270,
+    "cobrado": 15,
+    "impuestos": 0.1
+   },
+   "durabilidad": 14,
+   "fuente": "objetivo declarado: devolver al accionista el 75-80% del FAD ajustado (10-K de 2025); Monticello y compras de monte, el resto (juicio)",
+   "fuente_interes": "doce meses a sep-2026: intereses pagados ~270 M$ y cobrados ~15 M$"
+  },
+  "FRPH": {
+   "tipo": "Capex de crecimiento",
+   "compras": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.0,
+   "interes": {
+    "pagado": 0,
+    "cobrado": 3,
+    "impuestos": 0.23
+   },
+   "durabilidad": 12,
+   "fuente": "no paga dividendo (10-Q); la caja de 2027-31 se va entera en promoción e intereses (juicio)",
+   "fuente_interes": "El FCF de la fila es el NOI menos gastos generales e impuestos, antes de intereses: la deuda prorrata se resta entera"
+  },
+  "JOE": {
+   "tipo": "Capex de crecimiento",
+   "compras": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec": [
+    0.2,
+    0.2,
+    0.25
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.5,
+   "interes": {
+    "pagado": 17,
+    "cobrado": 0,
+    "impuestos": 0.22
+   },
+   "durabilidad": 12,
+   "fuente": "nueve meses de 2026: 27 M$ de dividendos y 27 M$ de recompras (~50% de la caja); promoción, ~20% (juicio)",
+   "fuente_interes": "doce meses a sep-2026: intereses ~17 M$"
+  },
+  "PLD": {
+   "tipo": "Capex de crecimiento",
+   "compras": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec": [
+    0.25,
+    0.25,
+    0.25
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.75,
+   "interes": {
+    "pagado": 0,
+    "cobrado": 130,
+    "impuestos": 0.05
+   },
+   "durabilidad": 13,
+   "fuente": "nueve meses de 2026: 3.022 M$ de dividendos (~4.000 M$ al año, el 75% de la caja); la promoción se paga sobre todo con deuda y ventas (juicio)",
+   "fuente_interes": "El FCF de la fila va antes de intereses: la deuda (36.800 M$) se resta entera"
+  },
+  "DRM": {
+   "tipo": "Capex de crecimiento",
+   "compras": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.5,
+   "interes": {
+    "pagado": 43,
+    "cobrado": 0,
+    "impuestos": 0.265
+   },
+   "durabilidad": 11,
+   "negocio_2031": [
+    2110,
+    3202,
+    4167
+   ],
+   "fuente": "juicio: reparte cerca de la mitad del flujo (dividendo de 0,70 C$ y recompras) y el resto va a promoción. El valor de 2031 es el de sus activos (gestora, suelo, alquileres, pisos), no un múltiplo del flujo: 20 / 44,6 / 66,4 C$ por acción",
+   "fuente_interes": "doce meses a sep-2026: ~43 M C$ de intereses (standalone); el FCF va después de intereses"
+  },
+  "HHH": {
+   "tipo": "Capex de crecimiento",
+   "compras": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.0,
+   "interes": {
+    "pagado": 250,
+    "cobrado": 91,
+    "impuestos": 0.23
+   },
+   "durabilidad": 12,
+   "negocio_2031": [
+    8765,
+    13111,
+    18193
+   ],
+   "fuente": "no paga dividendo (10-K); la caja se reinvierte en la aseguradora y en promoción (juicio). El valor de 2031 es el de sus activos (suelo, alquileres, torres, Vantage) menos gastos y comisión de Pershing: 46,5 / 119 / 204 $ por acción",
+   "fuente_interes": "intereses en efectivo de doce meses ~297 M$ (cuento 250 dentro del FCF); intereses cobrados por las ciudades 91 M$"
   }
  }
 }

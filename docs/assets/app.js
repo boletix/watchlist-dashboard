@@ -221,6 +221,13 @@ function renderSidebar() {
 /* =====================================================================
    RENDER: table
    ===================================================================== */
+// 25-dic-2026: calidad nueva (24 preguntas), oficial. La nota es 80% de ella y 20% de R1-R3.
+function moatTrend(v) {
+  const cls = v === 'se ensancha' ? 'positive' : v === 'se erosiona' ? 'negative' : 'text-2';
+  return v ? `<span style="color:var(--${cls});font-size:11px;white-space:nowrap;">${v}</span>` : '—';
+}
+const escText = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
 const TABLE_COLS = [
   { key: 'composite_rank', label: '#', num: true, fmt: (v) => v ?? '—' },
   { key: 'ticker', label: 'Ticker', fmt: (v) => v },
@@ -249,6 +256,8 @@ const TABLE_COLS = [
     label: 'Kill',
     fmt: (v) => v ? '<span style="color:var(--negative);font-family:var(--font-mono);font-size:10px;">KILL</span>' : '',
   },
+  { key: 'quality_v3', label: 'Calidad', num: true, fmt: (v) => CHARTS.fmt.rating(v) },
+  { key: 'moat_trend', label: 'Foso', fmt: (v) => moatTrend(v) },
   { key: 'rating_1', label: 'R1', num: true, fmt: (v) => CHARTS.fmt.rating(v) },
   { key: 'rating_2', label: 'R2', num: true, fmt: (v) => CHARTS.fmt.rating(v) },
   { key: 'rating_3', label: 'R3', num: true, fmt: (v) => CHARTS.fmt.rating(v) },
@@ -521,6 +530,20 @@ function openDrawer(ticker) {
           </div>`;
       })()}
 
+      ${c.quality_v3 != null ? `
+      <div class="drawer__section">
+        <h3>Calidad <em style="color:var(--text-2);font-size:10px;font-weight:400;">· 24 preguntas${c.quality_v3_date ? ' · ' + String(c.quality_v3_date).slice(0, 10) : ''}</em></h3>
+        <div class="stat-grid">
+          <div class="stat"><div class="stat__label">Nota de la watchlist</div><div class="stat__value">${F.rating(c.rating_composite)}</div></div>
+          <div class="stat"><div class="stat__label">El foso hoy</div><div class="stat__value">${moatTrend(c.moat_trend)}</div></div>
+          <div class="stat"><div class="stat__label">Calidad nueva (80%)</div><div class="stat__value">${F.rating(c.quality_v3)}</div></div>
+          <div class="stat"><div class="stat__label">Calidad antigua, R1-R3 (20%)</div><div class="stat__value">${F.rating(c.rating_composite_prev)}</div></div>
+          <div class="stat"><div class="stat__label">Caballo: el negocio</div><div class="stat__value">${F.rating(c.quality_business)}</div></div>
+          <div class="stat"><div class="stat__label">Jinete: cultura y mando</div><div class="stat__value">${F.rating(c.quality_management)}</div></div>
+        </div>
+        ${c.next_earnings_watch ? `<div class="panel__hint" style="margin-top:8px;"><strong>Qué mirar en la próxima presentación.</strong> ${escText(c.next_earnings_watch)}</div>` : ''}
+      </div>` : ''}
+
       <!-- v2.0 BANNER: composite geometric + flags destacados -->
       <div class="drawer__section">
         <h3>v2.0 - Asymmetry &amp; Terminal Safety</h3>
@@ -668,17 +691,17 @@ function openDrawer(ticker) {
       </div>` : ''}
 
             <div class="drawer__section">
-        <h3>R1 — Structural Quality Breakdown</h3>
+        <h3>R1 — Structural Quality Breakdown <em style="color:var(--text-2);font-size:10px;font-weight:400;">· nota antigua</em></h3>
         ${r1Dims.map(ratingBar).join('')}
       </div>
 
       <div class="drawer__section">
-        <h3>R2 — Economic Quality Breakdown</h3>
+        <h3>R2 — Economic Quality Breakdown <em style="color:var(--text-2);font-size:10px;font-weight:400;">· nota antigua</em></h3>
         ${r2Dims.map(ratingBar).join('')}
       </div>
 
       <div class="drawer__section">
-        <h3>R3 — Durability Breakdown</h3>
+        <h3>R3 — Durability Breakdown <em style="color:var(--text-2);font-size:10px;font-weight:400;">· nota antigua</em></h3>
         ${r3Dims.map(ratingBar).join('')}
       </div>
     </div>

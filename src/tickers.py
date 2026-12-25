@@ -86,6 +86,8 @@ TICKER_YF_OVERRIDE: dict[str, str] = {
     "PUUILO": "PUUILO.HE",  # Puuilo, Helsinki (EUR), fila 84
     "FSG": "FSG.L",      # Foresight Group, Londres (peniques; reporta en libras), fila 85
     "FFH": "FFH.TO",     # Fairfax, Toronto (CAD). Reporta en USD, fila 90
+    "BOL": "BOL.PA",     # Bolloré, París (EUR), fila 92. Sin sufijo no resuelve; BOL.ST es Boliden
+    "DRM": "DRM.TO",     # Dream Unlimited, Toronto (CAD, reporta en CAD), fila 98. Sin sufijo no resuelve
 }
 
 

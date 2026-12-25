@@ -44,8 +44,10 @@ def test_non_usd_rows_resolve_to_a_non_us_listing():
 
 
 @pytest.mark.parametrize("excel,yf", [
+    ("BOL", "BOL.PA"),   # BOL.ST es Boliden (alta de Bolloré, 24-dic-2026)
     ("COR", "COR.LS"),
     ("DNP", "DNP.WA"),
+    ("DRM", "DRM.TO"),   # alta de Dream Unlimited, 24-dic-2026
     ("FFH", "FFH.TO"),   # reporta en USD: sin sufijo no resuelve en Toronto
     ("IP", "IP.MI"),     # International Paper si falta
     ("LR", "LR.PA"),     # Leroy Seafood si falta

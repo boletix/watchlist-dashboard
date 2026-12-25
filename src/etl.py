@@ -31,6 +31,10 @@ log = logging.getLogger(__name__)
 W_RATING_1 = 0.20
 W_RATING_2 = 0.40
 W_RATING_3 = 0.40
+# 24-dic-2026 (Roger): la calidad nueva (24 preguntas, columna CK) pesa el 80% y la de arriba (columna CN), el 20%.
+# La empresa que aún no tiene la nota nueva conserva la de arriba. Los pesos del Excel están en Framework Notes, E100 y E101.
+W_CALIDAD_NUEVA = 0.80
+W_CALIDAD_ANTIGUA = 0.20
 
 # Mapa de nombres de columna Excel → snake_case estable.
 # Se matchea por substring en el header aplanado (insensible a mayúsculas/saltos).
@@ -140,7 +144,24 @@ COLUMN_MAP: dict[str, str] = {
     "Respaldo: compra DCF": "buy_price_dcf_prev",
     "Respaldo: bajista": "dcf_bear_prev",
     "Respaldo: alcista": "dcf_bull_prev",
+    # 24-dic-2026: calidad nueva (CK-CQ), escrita por sistema/motor/calidad.py. Vacía en las empresas sin puntuar.
+    "Calidad nueva (0-10)": "quality_v3",
+    "Caballo: negocio": "quality_business",
+    "Jinete: cultura y mando": "quality_management",
+    "Calidad antigua (0-10)": "rating_composite_prev",
+    "El foso hoy": "moat_trend",
+    "Qué mirar en la próxima presentación": "next_earnings_watch",
+    "Fecha de la calidad nueva": "quality_v3_date",
 }
+
+
+def expected_composite(df: pd.DataFrame) -> pd.Series:
+    """La nota compuesta que debe llevar la columna AN: 20/40/40 de R1-R3 y, si hay calidad nueva, 80% nueva + 20% esa."""
+    old = W_RATING_1 * df["rating_1"] + W_RATING_2 * df["rating_2"] + W_RATING_3 * df["rating_3"]
+    if "quality_v3" not in df.columns:
+        return old
+    new = pd.to_numeric(df["quality_v3"], errors="coerce")
+    return (W_CALIDAD_NUEVA * new + W_CALIDAD_ANTIGUA * old).where(new.notna(), old)
 
 
 def _flatten_columns(df: pd.DataFrame) -> pd.DataFrame:
@@ -292,17 +313,13 @@ def validate(df: pd.DataFrame) -> list[str]:
     # 3. Integridad composite = media ponderada de R1, R2 y R3, tolerancia 0.05
     if all(c in df.columns for c in ["rating_1", "rating_2", "rating_3", "rating_composite"]):
         # Ponderacion desde 21-ago-2026: 20% R1 + 40% R2 + 40% R3 (antes media simple).
+        # Desde 24-dic-2026, 80% calidad nueva + 20% esa media donde hay calidad nueva.
         # Ver hoja "Framework Notes" del Excel y la formula de la columna AN.
-        expected = (
-            W_RATING_1 * df["rating_1"]
-            + W_RATING_2 * df["rating_2"]
-            + W_RATING_3 * df["rating_3"]
-        )
-        delta = (df["rating_composite"] - expected).abs()
+        delta = (df["rating_composite"] - expected_composite(df)).abs()
         bad = df[delta > 0.05]
         if len(bad):
             issues.append(
-                "Composite ≠ media ponderada 20/40/40 de (R1,R2,R3) en: "
+                "Composite ≠ 20/40/40 de (R1,R2,R3) u 80/20 con la calidad nueva en: "
                 f"{bad[['ticker']].assign(delta=delta[bad.index].round(3)).to_dict('records')}"
             )
 
