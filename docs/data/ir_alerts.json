@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated_at": "2026-12-24T15:04:40+00:00",
+  "generated_at": "2026-12-25T15:03:17+00:00",
   "n_tickers": 87,
   "days_back": 10,
-  "n_documents": 1,
+  "n_documents": 2,
   "n_calendar_drift": 15,
   "n_financial_drift": 28,
   "n_errors": 0,
@@ -11,15 +11,26 @@
  },
  "documents": [
   {
-   "id": "news:47527732-ffd0-3490-829f-b970852e3806",
+   "id": "news:e95971a6-cff5-3ffb-9063-698ce8407389",
    "source": "Noticias",
    "form": "noticia",
-   "title": "AI Ate the Buybacks: Alphabet and Meta Went From $66 Billion to Zero",
-   "date": "2026-12-24",
-   "url": "https://247wallst.com/investing/2026/12/24/ai-ate-the-buybacks-alphabet-and-meta-went-from-66-billion-to-zero/",
+   "title": "NIQ Q3: Google Partnership and a New Buyback",
+   "date": "2026-12-25",
+   "url": "https://www.fool.com/earnings/takeaways/2026/12/25/niq-3-key-takeaways-for-long-term-investors/",
    "priority": "media",
-   "ticker": "META",
-   "name": "META"
+   "ticker": "GOOG",
+   "name": "GOOG"
+  },
+  {
+   "id": "news:55b1f355-7982-3b75-9b18-76b8a0869d0d",
+   "source": "Noticias",
+   "form": "noticia",
+   "title": "Bad News for Anthropic: Open Source Trails the Frontier by Only “2 to 5 Months,” per Hugging Face’s CEO",
+   "date": "2026-12-25",
+   "url": "https://www.tikr.com/blog/bad-news-for-anthropic-open-source-trails-the-frontier-by-only-2-to-5-months-per-hugging-faces-ceo?ref=yahoofinance&tlnk=yf-261225-f74hwffx",
+   "priority": "media",
+   "ticker": "ANT",
+   "name": "ANT"
   }
  ],
  "financial_drift": [
