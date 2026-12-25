@@ -42,6 +42,7 @@ FIN_OVERRIDE = {
     "COR": "COR.LS", "KRX": "KRX.IR", "TOI": "TOI.V", "LMN": "LMN.V", "EL": "EL.PA", "LUN": "LUN.TO",
     "HOME": "HOME.MC", "NEM": "NEM.DE", "RMS": "RMS.PA", "WKL": "WKL.AS",
     "GAW": "GAW.L", "AOF": "AOF.DE", "PUUILO": "PUUILO.HE", "FSG": "FSG.L", "FFH": "FFH.TO",
+    "BOL": "BOL.PA", "DRM": "DRM.TO",
 }
 
 # Filas de yfinance -> nombre canonico. Se prueban en orden y gana la primera que exista.

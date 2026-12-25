@@ -355,6 +355,22 @@ Uso personal. No es investment advice.
 
 ---
 
+## Nota de calidad (oficial desde el 25-dic-2026)
+
+La nota de cada empresa (columna AN del Excel) es un 80% la calidad nueva (CK) y un 20% la antigua (CN).
+
+| Parte | De dónde sale |
+|---|---|
+| Calidad nueva | 24 preguntas de 0 a 4, con su documento. Caballo (negocio, foso y crecimiento) y jinete (cambio, gente y mando); la nota es la raíz de caballo por jinete, con tope si la empresa puede acabar valiendo cero |
+| Calidad antigua | 20% R1 + 40% R2 + 40% R3 |
+
+- El precio de la acción no entra en la nota.
+- La web enseña también si el foso se ensancha, aguanta o se erosiona, y qué mirar en la próxima presentación.
+- Una empresa sin la nota nueva conserva la antigua. A 25-dic-2026 solo falta Zscaler, pendiente de su compra por CrowdStrike.
+- Los pesos están en Framework Notes (E100 y E101) y en `src/etl.py`; las pruebas comprueban que coinciden con la hoja.
+
+---
+
 ## Método de valoración (23-dic-2026)
 
 Los precios de compra (columnas BV y BW del Excel) y las TIR (BL y BM) salen de `src/valuation_v2.py`. Los dos métodos usan los mismos flujos de 2027-31 y la misma deuda; solo cambia cómo se valora la empresa en 2031.

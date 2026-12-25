@@ -5,9 +5,12 @@ import pandas as pd
 import pytest
 
 from src.etl import (
+    W_CALIDAD_ANTIGUA,
+    W_CALIDAD_NUEVA,
     W_RATING_1,
     W_RATING_2,
     W_RATING_3,
+    expected_composite,
     load_watchlist,
     validate,
 )
@@ -56,29 +59,38 @@ def test_ratings_in_range(df):
         )
 
 
-def test_composite_equals_weighted_mean_of_r1_r2_r3(df):
-    """Integridad: composite = media ponderada de R1, R2 y R3, tolerancia 0.05.
+def test_composite_equals_its_formula(df):
+    """Integridad: composite = 20/40/40 de R1-R3 y, donde hay calidad nueva, 80% nueva + 20% esa media (tolerancia 0.05).
 
     Los pesos se importan de src.etl para que test y validación no puedan
     divergir: hasta el 20-ago-2026 era media simple y el cambio a 20/40/40
     se aplicó en etl.py sin tocar este test, lo que rompió el build.
     """
-    expected = (
-        W_RATING_1 * df["rating_1"]
-        + W_RATING_2 * df["rating_2"]
-        + W_RATING_3 * df["rating_3"]
-    )
-    delta = (df["rating_composite"] - expected).abs()
+    delta = (df["rating_composite"] - expected_composite(df)).abs()
     bad = df[delta > 0.05]
-    assert bad.empty, (
-        f"Composite ≠ media ponderada {W_RATING_1}/{W_RATING_2}/{W_RATING_3} "
-        f"en: {bad[['ticker']].to_dict('records')}"
-    )
+    assert bad.empty, f"Composite ≠ su fórmula en: {bad[['ticker']].to_dict('records')}"
+
+
+def test_expected_composite_with_and_without_new_quality():
+    """Fair Isaac (con calidad nueva) mezcla 80/20; una empresa sin ella conserva la nota de antes."""
+    d = pd.DataFrame({"rating_1": [7.0, 7.0], "rating_2": [7.0, 7.0], "rating_3": [7.0, 7.0], "quality_v3": [5.0, None]})
+    assert expected_composite(d).round(6).tolist() == [5.4, 7.0]
+
+
+def test_new_quality_is_complete(df):
+    """Donde hay calidad nueva están también el caballo, el jinete, el foso y qué mirar."""
+    q = df[df["quality_v3"].notna()]
+    if q.empty:
+        pytest.skip("Ninguna empresa con calidad nueva")
+    assert q["quality_v3"].between(0, 10).all()
+    assert q[["quality_business", "quality_management", "moat_trend", "next_earnings_watch"]].notna().all().all()
+    assert q["moat_trend"].isin(["se ensancha", "aguanta", "se erosiona"]).all()
 
 
 def test_rating_weights_sum_to_one():
     """Los pesos del compuesto tienen que sumar 1 o el rating se descalibra."""
     assert abs(W_RATING_1 + W_RATING_2 + W_RATING_3 - 1.0) < 1e-9
+    assert abs(W_CALIDAD_NUEVA + W_CALIDAD_ANTIGUA - 1.0) < 1e-9
 
 
 def test_percentages_are_decimals(df):
