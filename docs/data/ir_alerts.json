@@ -1,36 +1,80 @@
 {
  "meta": {
-  "generated_at": "2026-12-25T15:03:17+00:00",
-  "n_tickers": 87,
+  "generated_at": "2026-12-25T19:22:14+00:00",
+  "n_tickers": 96,
   "days_back": 10,
-  "n_documents": 2,
+  "n_documents": 6,
   "n_calendar_drift": 15,
-  "n_financial_drift": 28,
+  "n_financial_drift": 35,
   "n_errors": 0,
   "seeded": false
  },
  "documents": [
   {
-   "id": "news:e95971a6-cff5-3ffb-9063-698ce8407389",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "NIQ Q3: Google Partnership and a New Buyback",
-   "date": "2026-12-25",
-   "url": "https://www.fool.com/earnings/takeaways/2026/12/25/niq-3-key-takeaways-for-long-term-investors/",
+   "id": "sec:0000106535-26-000017:8-K",
+   "source": "SEC EDGAR",
+   "form": "8-K",
+   "title": "Hecho relevante — 8-K",
+   "date": "2026-12-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/106535/000010653526000017/wy-20261217.htm",
    "priority": "media",
-   "ticker": "GOOG",
-   "name": "GOOG"
+   "ticker": "WY",
+   "name": "WY"
   },
   {
-   "id": "news:55b1f355-7982-3b75-9b18-76b8a0869d0d",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "Bad News for Anthropic: Open Source Trails the Frontier by Only “2 to 5 Months,” per Hugging Face’s CEO",
-   "date": "2026-12-25",
-   "url": "https://www.tikr.com/blog/bad-news-for-anthropic-open-source-trails-the-frontier-by-only-2-to-5-months-per-hugging-faces-ceo?ref=yahoofinance&tlnk=yf-261225-f74hwffx",
+   "id": "sec:0001193125-26-506878:8-K",
+   "source": "SEC EDGAR",
+   "form": "8-K",
+   "title": "Hecho relevante — 8-K",
+   "date": "2026-12-22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526506878/d329735d8k.htm",
    "priority": "media",
-   "ticker": "ANT",
-   "name": "ANT"
+   "ticker": "BX",
+   "name": "BX"
+  },
+  {
+   "id": "sec:0000897069-26-002062:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-16",
+   "url": "https://www.sec.gov/Archives/edgar/data/844059/000089706926002062/xslF345X06/form4.xml",
+   "priority": "baja",
+   "ticker": "FRPH",
+   "name": "FRPH"
+  },
+  {
+   "id": "sec:0000897069-26-002060:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-16",
+   "url": "https://www.sec.gov/Archives/edgar/data/844059/000089706926002060/xslF345X06/form4.xml",
+   "priority": "baja",
+   "ticker": "FRPH",
+   "name": "FRPH"
+  },
+  {
+   "id": "sec:0001193125-26-505843:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — 4",
+   "date": "2026-12-21",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045609/000119312526505843/xslF345X06/ownership.xml",
+   "priority": "baja",
+   "ticker": "PLD",
+   "name": "PLD"
+  },
+  {
+   "id": "sec:0001213900-26-132515:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — Operacion de un insider",
+   "date": "2026-12-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1393818/000121390026132515/xslF345X06/ownership.xml",
+   "priority": "baja",
+   "ticker": "BX",
+   "name": "BX"
   }
  ],
  "financial_drift": [
@@ -126,8 +170,8 @@
    "revenue_ltm_excel": 20346.9,
    "desvio_revenue": -0.0,
    "fcf_ltm_mercado": 2093.7,
-   "fcf_ltm_excel": 5458.1,
-   "desvio_fcf": -0.6164,
+   "fcf_ltm_excel": 4958.1,
+   "desvio_fcf": -0.5777,
    "trimestre_nuevo": false,
    "sospecha_unidades": false,
    "severidad": "media"
@@ -425,6 +469,104 @@
    "trimestre_nuevo": false,
    "sospecha_unidades": false,
    "severidad": "media"
+  },
+  {
+   "ticker": "BX",
+   "ultimo_trimestre_publicado": "2026-09-30",
+   "ultimos_resultados_en_excel": "2026-10-22",
+   "revenue_ltm_mercado": 16084.7,
+   "revenue_ltm_excel": 14388.0,
+   "desvio_revenue": 0.1179,
+   "fcf_ltm_mercado": 5829.5,
+   "fcf_ltm_excel": 6704.0,
+   "desvio_fcf": -0.1304,
+   "trimestre_nuevo": false,
+   "sospecha_unidades": false,
+   "severidad": "media"
+  },
+  {
+   "ticker": "WY",
+   "ultimo_trimestre_publicado": "2026-09-30",
+   "ultimos_resultados_en_excel": "2026-10-29",
+   "revenue_ltm_mercado": 6997.0,
+   "revenue_ltm_excel": 6997.0,
+   "desvio_revenue": 0.0,
+   "fcf_ltm_mercado": -13.0,
+   "fcf_ltm_excel": -7.0,
+   "desvio_fcf": -0.8571,
+   "trimestre_nuevo": false,
+   "sospecha_unidades": false,
+   "severidad": "media"
+  },
+  {
+   "ticker": "FRPH",
+   "ultimo_trimestre_publicado": "2026-09-30",
+   "ultimos_resultados_en_excel": "2026-11-04",
+   "revenue_ltm_mercado": 43.6,
+   "revenue_ltm_excel": 43.6,
+   "desvio_revenue": -0.0011,
+   "fcf_ltm_mercado": 22.7,
+   "fcf_ltm_excel": -59.800000000000004,
+   "desvio_fcf": 1.3797,
+   "trimestre_nuevo": false,
+   "sospecha_unidades": false,
+   "severidad": "media"
+  },
+  {
+   "ticker": "APO",
+   "ultimo_trimestre_publicado": "2026-09-30",
+   "ultimos_resultados_en_excel": "2026-11-03",
+   "revenue_ltm_mercado": 30815.0,
+   "revenue_ltm_excel": 30815.0,
+   "desvio_revenue": 0.0,
+   "fcf_ltm_mercado": 9306.0,
+   "fcf_ltm_excel": 5065.0,
+   "desvio_fcf": 0.8373,
+   "trimestre_nuevo": false,
+   "sospecha_unidades": false,
+   "severidad": "media"
+  },
+  {
+   "ticker": "PLD",
+   "ultimo_trimestre_publicado": "2026-09-30",
+   "ultimos_resultados_en_excel": "2026-10-15",
+   "revenue_ltm_mercado": 9363.4,
+   "revenue_ltm_excel": 9364.0,
+   "desvio_revenue": -0.0001,
+   "fcf_ltm_mercado": 5551.1,
+   "fcf_ltm_excel": 2366.0,
+   "desvio_fcf": 1.3462,
+   "trimestre_nuevo": false,
+   "sospecha_unidades": false,
+   "severidad": "media"
+  },
+  {
+   "ticker": "DRM",
+   "ultimo_trimestre_publicado": "2026-09-30",
+   "ultimos_resultados_en_excel": "2026-11-10",
+   "revenue_ltm_mercado": 466.9,
+   "revenue_ltm_excel": 450.0,
+   "desvio_revenue": 0.0376,
+   "fcf_ltm_mercado": 28.5,
+   "fcf_ltm_excel": 87.0,
+   "desvio_fcf": -0.6724,
+   "trimestre_nuevo": false,
+   "sospecha_unidades": false,
+   "severidad": "media"
+  },
+  {
+   "ticker": "HHH",
+   "ultimo_trimestre_publicado": "2026-09-30",
+   "ultimos_resultados_en_excel": "2026-11-05",
+   "revenue_ltm_mercado": 2619.0,
+   "revenue_ltm_excel": 2619.0,
+   "desvio_revenue": -0.0,
+   "fcf_ltm_mercado": 923.6,
+   "fcf_ltm_excel": 771.0,
+   "desvio_fcf": 0.198,
+   "trimestre_nuevo": false,
+   "sospecha_unidades": false,
+   "severidad": "media"
   }
  ],
  "calendar_drift": [
@@ -580,7 +722,7 @@
   {
    "ticker": "KKR",
    "accion": "CUENTAS DESFASADAS en el Excel",
-   "motivo": "ingresos LTM: Excel 20346.9 vs mercado 20346.9 (-0.0%); FCF LTM: Excel 5458.1 vs mercado 2093.7 (-61.6%)",
+   "motivo": "ingresos LTM: Excel 20346.9 vs mercado 20346.9 (-0.0%); FCF LTM: Excel 4958.1 vs mercado 2093.7 (-57.8%)",
    "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
    "urls": []
   },
@@ -728,6 +870,55 @@
    "ticker": "FFH",
    "accion": "CUENTAS DESFASADAS en el Excel",
    "motivo": "ingresos LTM: Excel 45098.0 vs mercado 28875.1 (-36.0%); FCF LTM: Excel 4425.0 vs mercado -1546.6 (-134.9%)",
+   "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
+   "urls": []
+  },
+  {
+   "ticker": "BX",
+   "accion": "CUENTAS DESFASADAS en el Excel",
+   "motivo": "ingresos LTM: Excel 14388.0 vs mercado 16084.7 (+11.8%); FCF LTM: Excel 6704.0 vs mercado 5829.5 (-13.0%)",
+   "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
+   "urls": []
+  },
+  {
+   "ticker": "WY",
+   "accion": "CUENTAS DESFASADAS en el Excel",
+   "motivo": "ingresos LTM: Excel 6997.0 vs mercado 6997.0 (+0.0%); FCF LTM: Excel -7.0 vs mercado -13.0 (-85.7%)",
+   "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
+   "urls": []
+  },
+  {
+   "ticker": "FRPH",
+   "accion": "CUENTAS DESFASADAS en el Excel",
+   "motivo": "ingresos LTM: Excel 43.6 vs mercado 43.6 (-0.1%); FCF LTM: Excel -59.800000000000004 vs mercado 22.7 (+138.0%)",
+   "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
+   "urls": []
+  },
+  {
+   "ticker": "APO",
+   "accion": "CUENTAS DESFASADAS en el Excel",
+   "motivo": "ingresos LTM: Excel 30815.0 vs mercado 30815.0 (+0.0%); FCF LTM: Excel 5065.0 vs mercado 9306.0 (+83.7%)",
+   "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
+   "urls": []
+  },
+  {
+   "ticker": "PLD",
+   "accion": "CUENTAS DESFASADAS en el Excel",
+   "motivo": "ingresos LTM: Excel 9364.0 vs mercado 9363.4 (-0.0%); FCF LTM: Excel 2366.0 vs mercado 5551.1 (+134.6%)",
+   "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
+   "urls": []
+  },
+  {
+   "ticker": "DRM",
+   "accion": "CUENTAS DESFASADAS en el Excel",
+   "motivo": "ingresos LTM: Excel 450.0 vs mercado 466.9 (+3.8%); FCF LTM: Excel 87.0 vs mercado 28.5 (-67.2%)",
+   "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
+   "urls": []
+  },
+  {
+   "ticker": "HHH",
+   "accion": "CUENTAS DESFASADAS en el Excel",
+   "motivo": "ingresos LTM: Excel 2619.0 vs mercado 2619.0 (-0.0%); FCF LTM: Excel 771.0 vs mercado 923.6 (+19.8%)",
    "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
    "urls": []
   },

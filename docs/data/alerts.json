@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T15:02:06+00:00",
-    "n_alerts": 6,
+    "generated_at": "2026-12-25T19:21:14+00:00",
+    "n_alerts": 45,
     "by_severity": {
-      "high": 3,
-      "medium": 2,
+      "high": 6,
+      "medium": 38,
       "low": 1
     }
   },
@@ -17,9 +17,35 @@
       "category": "Consumo",
       "message": "BABA now has favorable IRR asymmetry (best 24.9%, worst 1.9%)",
       "metrics": {
-        "irr_best": 0.2490438521750316,
-        "irr_worst": 0.019372097371387252,
-        "irr_asymmetry_ratio": 4.593435096072887
+        "irr_best": 0.24852227603235613,
+        "irr_worst": 0.018942685915945136,
+        "irr_asymmetry_ratio": 4.591591802328219
+      }
+    },
+    {
+      "type": "asymmetry_improved",
+      "severity": "high",
+      "ticker": "BOL",
+      "name": "BOL",
+      "category": "Real Assets",
+      "message": "BOL now has favorable IRR asymmetry (best 30.7%, worst 7.9%)",
+      "metrics": {
+        "irr_best": 0.30659243790754453,
+        "irr_worst": 0.07883175661839242,
+        "irr_asymmetry_ratio": 2.8891996202963304
+      }
+    },
+    {
+      "type": "asymmetry_improved",
+      "severity": "high",
+      "ticker": "DRM",
+      "name": "DRM",
+      "category": "Real Assets",
+      "message": "DRM now has favorable IRR asymmetry (best 30.7%, worst 3.0%)",
+      "metrics": {
+        "irr_best": 0.30713715085127713,
+        "irr_worst": 0.029923204475152964,
+        "irr_asymmetry_ratio": 5.544278927522483
       }
     },
     {
@@ -28,11 +54,23 @@
       "ticker": "FSG",
       "name": "FSG",
       "category": "Real Assets",
-      "message": "FSG now has favorable IRR asymmetry (best 23.1%, worst 2.5%)",
+      "message": "FSG now has favorable IRR asymmetry (best 23.0%, worst 2.5%)",
       "metrics": {
-        "irr_best": 0.23064169427235043,
-        "irr_worst": 0.025090896319149958,
-        "irr_asymmetry_ratio": 4.111015959064009
+        "irr_best": 0.23031257279537146,
+        "irr_worst": 0.02481550524499519,
+        "irr_asymmetry_ratio": 4.109941351007525
+      }
+    },
+    {
+      "type": "new_top_tier",
+      "severity": "high",
+      "ticker": "GOOG",
+      "name": "GOOG",
+      "category": "Mag 7",
+      "message": "GOOG promoted to Top Tier (7.48 → 7.50)",
+      "metrics": {
+        "from": 7.48,
+        "to": 7.5
       }
     },
     {
@@ -50,14 +88,261 @@
     {
       "type": "composite_upgrade",
       "severity": "medium",
+      "ticker": "ABBNE",
+      "name": "ABBNE",
+      "category": "Electrify",
+      "message": "ABBNE composite upgraded 6.38 → 6.88 (+0.50)",
+      "metrics": {
+        "from": 6.38,
+        "to": 6.88,
+        "delta": 0.5
+      }
+    },
+    {
+      "type": "composite_downgrade",
+      "severity": "medium",
+      "ticker": "ABNB",
+      "name": "ABNB",
+      "category": "Consumo",
+      "message": "ABNB composite downgraded 7.30 → 6.20 (-1.10)",
+      "metrics": {
+        "from": 7.3,
+        "to": 6.2,
+        "delta": -1.0999999999999996
+      }
+    },
+    {
+      "type": "composite_upgrade",
+      "severity": "medium",
+      "ticker": "ANT",
+      "name": "ANT",
+      "category": "IA",
+      "message": "ANT composite upgraded 4.07 → 4.64 (+0.57)",
+      "metrics": {
+        "from": 4.07,
+        "to": 4.64,
+        "delta": 0.5699999999999994
+      }
+    },
+    {
+      "type": "composite_upgrade",
+      "severity": "medium",
+      "ticker": "CELH",
+      "name": "CELH",
+      "category": "Consumo",
+      "message": "CELH composite upgraded 3.19 → 4.41 (+1.22)",
+      "metrics": {
+        "from": 3.19,
+        "to": 4.41,
+        "delta": 1.2200000000000002
+      }
+    },
+    {
+      "type": "composite_downgrade",
+      "severity": "medium",
+      "ticker": "COR",
+      "name": "COR",
+      "category": "Alcohol",
+      "message": "COR composite downgraded 5.72 → 5.17 (-0.55)",
+      "metrics": {
+        "from": 5.72,
+        "to": 5.17,
+        "delta": -0.5499999999999998
+      }
+    },
+    {
+      "type": "composite_downgrade",
+      "severity": "medium",
+      "ticker": "DNP",
+      "name": "DNP",
+      "category": "Defensive",
+      "message": "DNP composite downgraded 7.48 → 6.20 (-1.28)",
+      "metrics": {
+        "from": 7.48,
+        "to": 6.2,
+        "delta": -1.2800000000000002
+      }
+    },
+    {
+      "type": "composite_downgrade",
+      "severity": "medium",
+      "ticker": "DSGX",
+      "name": "DSGX",
+      "category": "Vertical Saas",
+      "message": "DSGX composite downgraded 7.92 → 6.87 (-1.05)",
+      "metrics": {
+        "from": 7.92,
+        "to": 6.87,
+        "delta": -1.0499999999999998
+      }
+    },
+    {
+      "type": "composite_downgrade",
+      "severity": "medium",
+      "ticker": "EVD",
+      "name": "EVD",
+      "category": "Consumo",
+      "message": "EVD composite downgraded 6.70 → 5.67 (-1.03)",
+      "metrics": {
+        "from": 6.7,
+        "to": 5.67,
+        "delta": -1.0300000000000002
+      }
+    },
+    {
+      "type": "composite_upgrade",
+      "severity": "medium",
+      "ticker": "FERG",
+      "name": "FERG",
+      "category": "construction",
+      "message": "FERG composite upgraded 5.30 → 6.20 (+0.90)",
+      "metrics": {
+        "from": 5.3,
+        "to": 6.2,
+        "delta": 0.9000000000000004
+      }
+    },
+    {
+      "type": "composite_downgrade",
+      "severity": "medium",
+      "ticker": "FICO",
+      "name": "FICO",
+      "category": "Vertical Saas",
+      "message": "FICO composite downgraded 7.14 → 5.52 (-1.62)",
+      "metrics": {
+        "from": 7.14,
+        "to": 5.52,
+        "delta": -1.62
+      }
+    },
+    {
+      "type": "composite_upgrade",
+      "severity": "medium",
+      "ticker": "GRMN",
+      "name": "GRMN",
+      "category": "Sports",
+      "message": "GRMN composite upgraded 6.16 → 6.90 (+0.74)",
+      "metrics": {
+        "from": 6.16,
+        "to": 6.9,
+        "delta": 0.7400000000000002
+      }
+    },
+    {
+      "type": "composite_upgrade",
+      "severity": "medium",
+      "ticker": "HOME",
+      "name": "HOME",
+      "category": "construction",
+      "message": "HOME composite upgraded 3.16 → 4.58 (+1.42)",
+      "metrics": {
+        "from": 3.16,
+        "to": 4.58,
+        "delta": 1.42
+      }
+    },
+    {
+      "type": "composite_upgrade",
+      "severity": "medium",
       "ticker": "IPCO",
       "name": "IPCO",
       "category": "Materials",
-      "message": "IPCO composite upgraded 1.83 → 3.62 (+1.79)",
+      "message": "IPCO composite upgraded 1.83 → 4.44 (+2.61)",
       "metrics": {
         "from": 1.83,
-        "to": 3.62,
-        "delta": 1.79
+        "to": 4.44,
+        "delta": 2.6100000000000003
+      }
+    },
+    {
+      "type": "composite_downgrade",
+      "severity": "medium",
+      "ticker": "ITX",
+      "name": "ITX",
+      "category": "Consumo",
+      "message": "ITX composite downgraded 7.77 → 7.25 (-0.52)",
+      "metrics": {
+        "from": 7.77,
+        "to": 7.25,
+        "delta": -0.5199999999999996
+      }
+    },
+    {
+      "type": "composite_downgrade",
+      "severity": "medium",
+      "ticker": "JDG",
+      "name": "JDG",
+      "category": "Healthcare",
+      "message": "JDG composite downgraded 6.75 → 5.61 (-1.14)",
+      "metrics": {
+        "from": 6.75,
+        "to": 5.61,
+        "delta": -1.1399999999999997
+      }
+    },
+    {
+      "type": "composite_upgrade",
+      "severity": "medium",
+      "ticker": "KIST",
+      "name": "KIST",
+      "category": "Materials",
+      "message": "KIST composite upgraded 2.24 → 3.63 (+1.39)",
+      "metrics": {
+        "from": 2.24,
+        "to": 3.63,
+        "delta": 1.3899999999999997
+      }
+    },
+    {
+      "type": "composite_upgrade",
+      "severity": "medium",
+      "ticker": "KSPI",
+      "name": "KSPI",
+      "category": "Fintech",
+      "message": "KSPI composite upgraded 5.81 → 6.36 (+0.55)",
+      "metrics": {
+        "from": 5.81,
+        "to": 6.36,
+        "delta": 0.5500000000000007
+      }
+    },
+    {
+      "type": "composite_downgrade",
+      "severity": "medium",
+      "ticker": "LIFCO B",
+      "name": "LIFCO B",
+      "category": "Industrial",
+      "message": "LIFCO B composite downgraded 7.90 → 7.31 (-0.59)",
+      "metrics": {
+        "from": 7.9,
+        "to": 7.31,
+        "delta": -0.5900000000000007
+      }
+    },
+    {
+      "type": "composite_downgrade",
+      "severity": "medium",
+      "ticker": "LOTB",
+      "name": "LOTB",
+      "category": "Consumo",
+      "message": "LOTB composite downgraded 7.84 → 7.33 (-0.51)",
+      "metrics": {
+        "from": 7.84,
+        "to": 7.33,
+        "delta": -0.5099999999999998
+      }
+    },
+    {
+      "type": "composite_upgrade",
+      "severity": "medium",
+      "ticker": "META",
+      "name": "META",
+      "category": "Mag 7",
+      "message": "META composite upgraded 5.90 → 6.87 (+0.97)",
+      "metrics": {
+        "from": 5.9,
+        "to": 6.87,
+        "delta": 0.9699999999999998
       }
     },
     {
@@ -66,11 +351,232 @@
       "ticker": "MIPS",
       "name": "MIPS",
       "category": "IP owner",
-      "message": "MIPS composite upgraded 4.89 → 5.55 (+0.66)",
+      "message": "MIPS composite upgraded 4.89 → 6.53 (+1.64)",
       "metrics": {
         "from": 4.89,
-        "to": 5.55,
-        "delta": 0.6600000000000001
+        "to": 6.53,
+        "delta": 1.6400000000000006
+      }
+    },
+    {
+      "type": "composite_downgrade",
+      "severity": "medium",
+      "ticker": "MNST",
+      "name": "MNST",
+      "category": "Consumo",
+      "message": "MNST composite downgraded 7.58 → 6.72 (-0.86)",
+      "metrics": {
+        "from": 7.58,
+        "to": 6.72,
+        "delta": -0.8600000000000003
+      }
+    },
+    {
+      "type": "composite_upgrade",
+      "severity": "medium",
+      "ticker": "NET",
+      "name": "NET",
+      "category": "Cyber",
+      "message": "NET composite upgraded 6.20 → 6.82 (+0.62)",
+      "metrics": {
+        "from": 6.2,
+        "to": 6.82,
+        "delta": 0.6200000000000001
+      }
+    },
+    {
+      "type": "composite_downgrade",
+      "severity": "medium",
+      "ticker": "NKE",
+      "name": "NKE",
+      "category": "Consumo",
+      "message": "NKE composite downgraded 5.08 → 4.53 (-0.55)",
+      "metrics": {
+        "from": 5.08,
+        "to": 4.53,
+        "delta": -0.5499999999999998
+      }
+    },
+    {
+      "type": "composite_downgrade",
+      "severity": "medium",
+      "ticker": "NTO",
+      "name": "NTO",
+      "category": "IP owner",
+      "message": "NTO composite downgraded 7.76 → 6.78 (-0.98)",
+      "metrics": {
+        "from": 7.76,
+        "to": 6.78,
+        "delta": -0.9799999999999995
+      }
+    },
+    {
+      "type": "composite_upgrade",
+      "severity": "medium",
+      "ticker": "OTLY",
+      "name": "OTLY",
+      "category": "Consumo",
+      "message": "OTLY composite upgraded 2.37 → 2.96 (+0.59)",
+      "metrics": {
+        "from": 2.37,
+        "to": 2.96,
+        "delta": 0.5899999999999999
+      }
+    },
+    {
+      "type": "composite_upgrade",
+      "severity": "medium",
+      "ticker": "RCL",
+      "name": "RCL",
+      "category": "Consumo",
+      "message": "RCL composite upgraded 3.48 → 5.10 (+1.62)",
+      "metrics": {
+        "from": 3.48,
+        "to": 5.1,
+        "delta": 1.6199999999999997
+      }
+    },
+    {
+      "type": "composite_upgrade",
+      "severity": "medium",
+      "ticker": "SGO",
+      "name": "SGO",
+      "category": "construction",
+      "message": "SGO composite upgraded 3.97 → 5.46 (+1.49)",
+      "metrics": {
+        "from": 3.97,
+        "to": 5.46,
+        "delta": 1.4899999999999998
+      }
+    },
+    {
+      "type": "composite_upgrade",
+      "severity": "medium",
+      "ticker": "SIKA",
+      "name": "SIKA",
+      "category": "construction",
+      "message": "SIKA composite upgraded 5.47 → 6.59 (+1.12)",
+      "metrics": {
+        "from": 5.47,
+        "to": 6.59,
+        "delta": 1.12
+      }
+    },
+    {
+      "type": "composite_upgrade",
+      "severity": "medium",
+      "ticker": "SOM",
+      "name": "SOM",
+      "category": "construction",
+      "message": "SOM composite upgraded 3.84 → 4.56 (+0.72)",
+      "metrics": {
+        "from": 3.84,
+        "to": 4.56,
+        "delta": 0.7199999999999998
+      }
+    },
+    {
+      "type": "composite_upgrade",
+      "severity": "medium",
+      "ticker": "SPOT",
+      "name": "SPOT",
+      "category": "Consumo",
+      "message": "SPOT composite upgraded 5.54 → 6.04 (+0.50)",
+      "metrics": {
+        "from": 5.54,
+        "to": 6.04,
+        "delta": 0.5
+      }
+    },
+    {
+      "type": "composite_downgrade",
+      "severity": "medium",
+      "ticker": "SU",
+      "name": "SU",
+      "category": "Electrify",
+      "message": "SU composite downgraded 7.73 → 6.35 (-1.38)",
+      "metrics": {
+        "from": 7.73,
+        "to": 6.35,
+        "delta": -1.3800000000000008
+      }
+    },
+    {
+      "type": "composite_upgrade",
+      "severity": "medium",
+      "ticker": "TFF",
+      "name": "TFF",
+      "category": "Alcohol",
+      "message": "TFF composite upgraded 3.49 → 4.20 (+0.71)",
+      "metrics": {
+        "from": 3.49,
+        "to": 4.2,
+        "delta": 0.71
+      }
+    },
+    {
+      "type": "composite_downgrade",
+      "severity": "medium",
+      "ticker": "TFPM",
+      "name": "TFPM",
+      "category": "Materials",
+      "message": "TFPM composite downgraded 7.10 → 5.77 (-1.33)",
+      "metrics": {
+        "from": 7.1,
+        "to": 5.77,
+        "delta": -1.33
+      }
+    },
+    {
+      "type": "composite_upgrade",
+      "severity": "medium",
+      "ticker": "TGYM",
+      "name": "TGYM",
+      "category": "Sports",
+      "message": "TGYM composite upgraded 5.30 → 5.84 (+0.54)",
+      "metrics": {
+        "from": 5.3,
+        "to": 5.84,
+        "delta": 0.54
+      }
+    },
+    {
+      "type": "composite_upgrade",
+      "severity": "medium",
+      "ticker": "TSM",
+      "name": "TSM",
+      "category": "IA",
+      "message": "TSM composite upgraded 5.33 → 6.67 (+1.34)",
+      "metrics": {
+        "from": 5.33,
+        "to": 6.67,
+        "delta": 1.3399999999999999
+      }
+    },
+    {
+      "type": "composite_upgrade",
+      "severity": "medium",
+      "ticker": "USPH",
+      "name": "USPH",
+      "category": "Healthcare",
+      "message": "USPH composite upgraded 3.21 → 4.68 (+1.47)",
+      "metrics": {
+        "from": 3.21,
+        "to": 4.68,
+        "delta": 1.4699999999999998
+      }
+    },
+    {
+      "type": "composite_upgrade",
+      "severity": "medium",
+      "ticker": "WOSG",
+      "name": "WOSG",
+      "category": "Consumo",
+      "message": "WOSG composite upgraded 2.33 → 5.71 (+3.38)",
+      "metrics": {
+        "from": 2.33,
+        "to": 5.71,
+        "delta": 3.38
       }
     },
     {
@@ -81,8 +587,8 @@
       "category": "Fintech",
       "message": "ADYEN exited Hunting Ground",
       "metrics": {
-        "rating_composite": 7.8,
-        "ev_fcf": 20.26395810564663
+        "rating_composite": 7.56,
+        "ev_fcf": 20.223577413479052
       }
     }
   ]

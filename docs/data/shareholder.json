@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T15:02:03+00:00",
-    "n_tickers": 87,
-    "n_with_data": 87
+    "generated_at": "2026-12-25T19:21:09+00:00",
+    "n_tickers": 96,
+    "n_with_data": 96
   },
   "companies": {
     "VEEV": {
@@ -613,6 +613,69 @@
       "sbc_dilution_pct": null,
       "net_shareholder_return": 0.04315769057939897,
       "currency": "CAD"
+    },
+    "BX": {
+      "buyback_yield_ttm": -0.018811435689942525,
+      "dividend_yield": 0.0437,
+      "sbc_dilution_pct": null,
+      "net_shareholder_return": 0.024888564310057478,
+      "currency": "USD"
+    },
+    "BOL": {
+      "buyback_yield_ttm": 0.011043068293145972,
+      "dividend_yield": 0.0149,
+      "sbc_dilution_pct": null,
+      "net_shareholder_return": 0.025943068293145972,
+      "currency": "EUR"
+    },
+    "WY": {
+      "buyback_yield_ttm": 0.007321122278172337,
+      "dividend_yield": 0.0434,
+      "sbc_dilution_pct": null,
+      "net_shareholder_return": 0.05072112227817234,
+      "currency": "USD"
+    },
+    "FRPH": {
+      "buyback_yield_ttm": -0.003289092699313599,
+      "dividend_yield": 0.0,
+      "sbc_dilution_pct": null,
+      "net_shareholder_return": -0.003289092699313599,
+      "currency": "USD"
+    },
+    "APO": {
+      "buyback_yield_ttm": -0.023407377904465343,
+      "dividend_yield": 0.019299999999999998,
+      "sbc_dilution_pct": null,
+      "net_shareholder_return": -0.004107377904465345,
+      "currency": "USD"
+    },
+    "JOE": {
+      "buyback_yield_ttm": 0.013359514447981563,
+      "dividend_yield": 0.011399999999999999,
+      "sbc_dilution_pct": null,
+      "net_shareholder_return": 0.02475951444798156,
+      "currency": "USD"
+    },
+    "PLD": {
+      "buyback_yield_ttm": -0.003098405131045264,
+      "dividend_yield": 0.0322,
+      "sbc_dilution_pct": null,
+      "net_shareholder_return": 0.029101594868954736,
+      "currency": "USD"
+    },
+    "DRM": {
+      "buyback_yield_ttm": 0.0016710727531419967,
+      "dividend_yield": 0.034300000000000004,
+      "sbc_dilution_pct": null,
+      "net_shareholder_return": 0.035971072753142,
+      "currency": "CAD"
+    },
+    "HHH": {
+      "buyback_yield_ttm": -0.18465510618832454,
+      "dividend_yield": 0.0,
+      "sbc_dilution_pct": null,
+      "net_shareholder_return": -0.18465510618832454,
+      "currency": "USD"
     }
   }
 }

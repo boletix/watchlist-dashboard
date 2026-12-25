@@ -1,10 +1,1424 @@
 {
   "meta": {
-    "n_updates": 642,
+    "n_updates": 783,
     "source_sheet": "Updates Log",
     "source_file": "watchlist_ratings.xlsx"
   },
   "updates": [
+    {
+      "ticker": "CALIDAD",
+      "tickers": [
+        "CALIDAD"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "Framework Notes 100 y 102",
+      "source": "Revision antes de subir a GitHub (25-dic-2026)",
+      "summary": "La nota con la calidad nueva (AN = 80% CK + 20% CN) pasa a ser la oficial (Roger, 25-dic-2026). 95 de 96 empresas; Zscaler, tras el cierre de su compra. Ninguna cifra cambia."
+    },
+    {
+      "ticker": "BFIT, KSPI",
+      "tickers": [
+        "BFIT",
+        "KSPI"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "Framework Notes 83, BT",
+      "source": "Revision antes de subir a GitHub (25-dic-2026)",
+      "summary": "Textos al dia con las decisiones de Roger del 24-dic: venta de Basic-Fit a 48 EUR (era 40) y de Kaspi a 160 $ (era 120). El radar ya los tenia. Ninguna cifra cambia."
+    },
+    {
+      "ticker": "DRM",
+      "tickers": [
+        "DRM"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "BZ",
+      "source": "Calidad nueva (tandas 5 y 6, OK de Roger el 25-dic-2026)",
+      "summary": "El aviso de la fila citaba la nota anterior: «Nota 5,47» -> «Nota 5,67». Solo texto; ninguna cifra cambia."
+    },
+    {
+      "ticker": "PLD",
+      "tickers": [
+        "PLD"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "BZ",
+      "source": "Calidad nueva (tandas 5 y 6, OK de Roger el 25-dic-2026)",
+      "summary": "El aviso de la fila citaba la nota anterior: «Nota 7,02 (el mínimo es 7)» -> «Nota 6,67 (el mínimo es 7: fuera de la regla)». Solo texto; ninguna cifra cambia."
+    },
+    {
+      "ticker": "WY",
+      "tickers": [
+        "WY"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 5.24 -> 4.75 (nueva 4.63, antigua 5.24). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "IPCO",
+      "tickers": [
+        "IPCO"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 3.62 -> 4.44 (nueva 4.64, antigua 3.62). El foso se erosiona. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "LUN",
+      "tickers": [
+        "LUN"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 4.88 -> 4.75 (nueva 4.72, antigua 4.88). El foso se erosiona. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "HOME",
+      "tickers": [
+        "HOME"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 3.16 -> 4.58 (nueva 4.94, antigua 3.16). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "HHH",
+      "tickers": [
+        "HHH"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 5.36 -> 5.07 (nueva 5.00, antigua 5.36). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "USPH",
+      "tickers": [
+        "USPH"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 3.21 -> 4.68 (nueva 5.05, antigua 3.21). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "BOL",
+      "tickers": [
+        "BOL"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 5.35 -> 5.21 (nueva 5.17, antigua 5.35). El foso se erosiona. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "DRM",
+      "tickers": [
+        "DRM"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 5.47 -> 5.67 (nueva 5.72, antigua 5.47). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "FSG",
+      "tickers": [
+        "FSG"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 5.48 -> 5.76 (nueva 5.83, antigua 5.48). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "FRPH",
+      "tickers": [
+        "FRPH"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 5.31 -> 5.73 (nueva 5.83, antigua 5.31). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "JOE",
+      "tickers": [
+        "JOE"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 5.89 -> 5.88 (nueva 5.88, antigua 5.89). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "LNG",
+      "tickers": [
+        "LNG"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.12 -> 6.54 (nueva 6.64, antigua 6.12). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "APO",
+      "tickers": [
+        "APO"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 5.99 -> 6.82 (nueva 7.03, antigua 5.99). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "JDG",
+      "tickers": [
+        "JDG"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.75 -> 5.61 (nueva 5.32, antigua 6.75). El foso se erosiona. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "TFPM",
+      "tickers": [
+        "TFPM"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 7.10 -> 5.77 (nueva 5.44, antigua 7.10). El foso se erosiona. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "CBAV",
+      "tickers": [
+        "CBAV"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.02 -> 6.06 (nueva 6.07, antigua 6.02). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "ROKO B",
+      "tickers": [
+        "ROKO B"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.20 -> 6.19 (nueva 6.19, antigua 6.20). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "VYLR",
+      "tickers": [
+        "VYLR"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.31 -> 6.42 (nueva 6.45, antigua 6.31). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "PLD",
+      "tickers": [
+        "PLD"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 7.02 -> 6.67 (nueva 6.58, antigua 7.02). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "FFH",
+      "tickers": [
+        "FFH"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.91 -> 6.77 (nueva 6.73, antigua 6.91). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "CW",
+      "tickers": [
+        "CW"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.97 -> 6.87 (nueva 6.85, antigua 6.97). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "LIFCO B",
+      "tickers": [
+        "LIFCO B"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 7.90 -> 7.31 (nueva 7.16, antigua 7.90). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "BX",
+      "tickers": [
+        "BX"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 7.50 -> 7.31 (nueva 7.26, antigua 7.50). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "OTLY",
+      "tickers": [
+        "OTLY"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 2.37 -> 2.96 (nueva 3.11, antigua 2.37). El foso se erosiona. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "TFF",
+      "tickers": [
+        "TFF"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 3.49 -> 4.20 (nueva 4.38, antigua 3.49). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "RCL",
+      "tickers": [
+        "RCL"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 3.48 -> 5.10 (nueva 5.50, antigua 3.48). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "TREX",
+      "tickers": [
+        "TREX"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 5.14 -> 5.50 (nueva 5.59, antigua 5.14). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "IP",
+      "tickers": [
+        "IP"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 5.38 -> 5.72 (nueva 5.80, antigua 5.38). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "SGO",
+      "tickers": [
+        "SGO"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 3.97 -> 5.46 (nueva 5.83, antigua 3.97). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "KRX",
+      "tickers": [
+        "KRX"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.05 -> 6.07 (nueva 6.08, antigua 6.05). El foso se ensancha. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "EL",
+      "tickers": [
+        "EL"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.82 -> 6.36 (nueva 6.25, antigua 6.82). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "FERG",
+      "tickers": [
+        "FERG"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 5.30 -> 6.20 (nueva 6.42, antigua 5.30). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "WOSG",
+      "tickers": [
+        "WOSG"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 2.33 -> 5.71 (nueva 6.56, antigua 2.33). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "LR",
+      "tickers": [
+        "LR"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 7.02 -> 6.81 (nueva 6.76, antigua 7.02). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "MIPS",
+      "tickers": [
+        "MIPS"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 5.55 -> 6.53 (nueva 6.77, antigua 5.55). El foso se ensancha. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "VLTO",
+      "tickers": [
+        "VLTO"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 7.34 -> 6.93 (nueva 6.83, antigua 7.34). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "ABBNE",
+      "tickers": [
+        "ABBNE"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.38 -> 6.88 (nueva 7.00, antigua 6.38). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "STMN",
+      "tickers": [
+        "STMN"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.71 -> 6.98 (nueva 7.05, antigua 6.71). El foso se ensancha. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "BFIT",
+      "tickers": [
+        "BFIT"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 4.75 -> 4.84 (nueva 4.89, antigua 4.63). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "CPR",
+      "tickers": [
+        "CPR"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 5.14 -> 5.23 (nueva 5.18, antigua 5.44). El foso se erosiona. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "JFN",
+      "tickers": [
+        "JFN"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 5.58 -> 5.66 (nueva 5.70, antigua 5.52). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "MNST",
+      "tickers": [
+        "MNST"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.63 -> 6.72 (nueva 6.50, antigua 7.58). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "NTO",
+      "tickers": [
+        "NTO"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.66 -> 6.78 (nueva 6.54, antigua 7.76). El foso se ensancha. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "RBT",
+      "tickers": [
+        "RBT"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.65 -> 6.83 (nueva 6.80, antigua 6.97). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "GAW",
+      "tickers": [
+        "GAW"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 7.08 -> 7.18 (nueva 7.07, antigua 7.60). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "LOTB",
+      "tickers": [
+        "LOTB"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 7.12 -> 7.33 (nueva 7.20, antigua 7.84). El foso se ensancha. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "RMS",
+      "tickers": [
+        "RMS"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 7.79 -> 8.08 (nueva 8.05, antigua 8.21). El foso se ensancha. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "ANT",
+      "tickers": [
+        "ANT"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 4.07 -> 4.64 (nueva 4.78, antigua 4.07). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "SPOT",
+      "tickers": [
+        "SPOT"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 5.93 -> 6.04 (nueva 6.17, antigua 5.54). El foso se ensancha. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "NFLX",
+      "tickers": [
+        "NFLX"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.16 -> 6.31 (nueva 6.37, antigua 6.06). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "CRWD",
+      "tickers": [
+        "CRWD"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.75 -> 6.65 (nueva 6.67, antigua 6.57). El foso se ensancha. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "SAP",
+      "tickers": [
+        "SAP"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.69 -> 6.77 (nueva 6.67, antigua 7.17). El foso se ensancha. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "WKL",
+      "tickers": [
+        "WKL"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.68 -> 6.84 (nueva 6.81, antigua 6.94). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "TSM",
+      "tickers": [
+        "TSM"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.67 -> 6.67 (nueva 7.00, antigua 5.33). El foso se ensancha. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "BFIT",
+      "tickers": [
+        "BFIT"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 4.63 -> 4.75 (nueva 4.78, antigua 4.63). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "BABA",
+      "tickers": [
+        "BABA"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 4.86 -> 4.92 (nueva 4.94, antigua 4.86). El foso se erosiona. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "CPR",
+      "tickers": [
+        "CPR"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 5.44 -> 5.14 (nueva 5.07, antigua 5.44). El foso se erosiona. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "PDD",
+      "tickers": [
+        "PDD"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 4.91 -> 5.17 (nueva 5.23, antigua 4.91). El foso se erosiona. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "EVD",
+      "tickers": [
+        "EVD"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.70 -> 5.67 (nueva 5.41, antigua 6.70). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "JFN",
+      "tickers": [
+        "JFN"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 5.52 -> 5.58 (nueva 5.59, antigua 5.52). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "DNP",
+      "tickers": [
+        "DNP"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 7.48 -> 6.20 (nueva 5.88, antigua 7.48). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "NTO",
+      "tickers": [
+        "NTO"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 7.76 -> 6.66 (nueva 6.39, antigua 7.76). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "MNST",
+      "tickers": [
+        "MNST"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 7.58 -> 6.63 (nueva 6.39, antigua 7.58). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "PUUILO",
+      "tickers": [
+        "PUUILO"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.16 -> 6.46 (nueva 6.53, antigua 6.16). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "RBT",
+      "tickers": [
+        "RBT"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.97 -> 6.65 (nueva 6.57, antigua 6.97). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "LOTB",
+      "tickers": [
+        "LOTB"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 7.84 -> 7.12 (nueva 6.94, antigua 7.84). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "GAW",
+      "tickers": [
+        "GAW"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 7.60 -> 7.08 (nueva 6.95, antigua 7.60). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "GRMN",
+      "tickers": [
+        "GRMN"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.16 -> 6.90 (nueva 7.09, antigua 6.16). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "RMS",
+      "tickers": [
+        "RMS"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 8.21 -> 7.79 (nueva 7.68, antigua 8.21). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "S",
+      "tickers": [
+        "S"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 4.04 -> 4.43 (nueva 4.53, antigua 4.04). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "CHKP",
+      "tickers": [
+        "CHKP"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 5.29 -> 5.19 (nueva 5.16, antigua 5.29). El foso se erosiona. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "UBER",
+      "tickers": [
+        "UBER"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 5.63 -> 5.73 (nueva 5.76, antigua 5.63). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "SPOT",
+      "tickers": [
+        "SPOT"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 5.54 -> 5.93 (nueva 6.03, antigua 5.54). El foso se ensancha. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "NFLX",
+      "tickers": [
+        "NFLX"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.06 -> 6.16 (nueva 6.18, antigua 6.06). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "NEM",
+      "tickers": [
+        "NEM"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 7.04 -> 6.58 (nueva 6.46, antigua 7.04). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "KSPI",
+      "tickers": [
+        "KSPI"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 5.81 -> 6.36 (nueva 6.50, antigua 5.81). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "AOF",
+      "tickers": [
+        "AOF"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.87 -> 6.61 (nueva 6.55, antigua 6.87). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "SAP",
+      "tickers": [
+        "SAP"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 7.17 -> 6.69 (nueva 6.57, antigua 7.17). El foso se ensancha. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "WKL",
+      "tickers": [
+        "WKL"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.94 -> 6.68 (nueva 6.62, antigua 6.94). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "CRWD",
+      "tickers": [
+        "CRWD"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.57 -> 6.75 (nueva 6.79, antigua 6.57). El foso se ensancha. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "NET",
+      "tickers": [
+        "NET"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.20 -> 6.82 (nueva 6.97, antigua 6.20). El foso se ensancha. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "TSM",
+      "tickers": [
+        "TSM"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 5.33 -> 6.67 (nueva 7.00, antigua 5.33). El foso se ensancha. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "NVDA",
+      "tickers": [
+        "NVDA"
+      ],
+      "date": "2026-12-25",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.74 -> 6.95 (nueva 7.00, antigua 6.74). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "CELH",
+      "tickers": [
+        "CELH"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 3.19 -> 4.41 (nueva 4.71, antigua 3.19). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "SOM",
+      "tickers": [
+        "SOM"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 3.84 -> 4.56 (nueva 4.74, antigua 3.84). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "COR",
+      "tickers": [
+        "COR"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 5.72 -> 5.17 (nueva 5.03, antigua 5.72). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "VID",
+      "tickers": [
+        "VID"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 5.54 -> 5.64 (nueva 5.67, antigua 5.54). El foso se erosiona. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "ABNB",
+      "tickers": [
+        "ABNB"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 7.30 -> 6.20 (nueva 5.93, antigua 7.30). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "TGYM",
+      "tickers": [
+        "TGYM"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 5.30 -> 5.84 (nueva 5.97, antigua 5.30). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "SU",
+      "tickers": [
+        "SU"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 7.73 -> 6.35 (nueva 6.00, antigua 7.73). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "PRY",
+      "tickers": [
+        "PRY"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 5.85 -> 6.11 (nueva 6.17, antigua 5.85). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "DSGX",
+      "tickers": [
+        "DSGX"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 7.92 -> 6.87 (nueva 6.61, antigua 7.92). El foso se ensancha. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "KKR",
+      "tickers": [
+        "KKR"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.87 -> 7.04 (nueva 7.08, antigua 6.87). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "ITX",
+      "tickers": [
+        "ITX"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 7.77 -> 7.25 (nueva 7.12, antigua 7.77). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "RAA",
+      "tickers": [
+        "RAA"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 7.78 -> 7.31 (nueva 7.19, antigua 7.78). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "HLMA",
+      "tickers": [
+        "HLMA"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 7.66 -> 7.53 (nueva 7.50, antigua 7.66). El foso se ensancha. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "ADYEN",
+      "tickers": [
+        "ADYEN"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 7.80 -> 7.56 (nueva 7.50, antigua 7.80). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "VEEV",
+      "tickers": [
+        "VEEV"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 8.33 -> 8.14 (nueva 8.09, antigua 8.33). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "PLD",
+      "tickers": [
+        "PLD"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "BV, BW, BX, BY, BZ, BL, BM, CE-CJ",
+      "source": "tir_exigida.py --solo (texto del aviso: filas vistas por Roger el 24-dic)",
+      "summary": "Precios de compra a la TIR exigida (11,5%): MC 116,44 -> 116,44; DCF 84,62 -> 84,62; bajista 51,35 -> 51,35; alcista 123,57 -> 123,57. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "DRM",
+      "tickers": [
+        "DRM"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "BV, BW, BX, BY, BZ, BL, BM, CE-CJ",
+      "source": "tir_exigida.py --solo (texto del aviso: filas vistas por Roger el 24-dic)",
+      "summary": "Precios de compra a la TIR exigida (13,5%): MC 26,70 -> 26,70; DCF 12,44 -> 12,44; bajista 0,00 -> 0,00; alcista 33,25 -> 33,25. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "KKR",
+      "tickers": [
+        "KKR"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "BV, BW, BX, BY, BZ, BL, BM, CE-CJ, CA, CB, CC, CD",
+      "source": "tir_exigida.py --solo (KKR con su deuda propia (Roger, 24-dic: 'la que tu creas'))",
+      "summary": "Precios de compra a la TIR exigida (12,0%): MC 82,67 -> 94,73; DCF 80,46 -> 89,98; bajista 34,18 -> 51,44; alcista 145,51 -> 144,28. Recalculados con lo que dice hoy la fila. Ancla del DCF renovada (CA-CD): BD/BF nuevos."
+    },
+    {
+      "ticker": "KKR",
+      "tickers": [
+        "KKR"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "AP, AQ, AS, BD, BF, BN, BR, BS, BT",
+      "source": "DECISION DE ROGER (24-12-2026: 'la que tu creas')",
+      "summary": "Deuda de KKR: se resta la deuda propia de KKR y no la consolidada, que incluye la de sus fondos y sociedades y no la paga el accionista. AQ 56.164 -> 9.337; AP 22.640,9 -> 14.287 (caja 5.385 + inversiones de la gestora 8.902). Fuente: nota del 3T26 (SEC, 9-nov-2026), 'Net Cash and Investments' = +4.950 M$. Para no contar dos veces lo que rinden esa caja y esas inversiones, se quitan ~500 M$ de la caja libre: AS 4.639 -> 4.139. BD/BF bajan en proporcion (5.864/10.404 -> 5.232/9.283): el crecimiento no cambia. Multiplos y TIR exigida sin cambio."
+    },
+    {
+      "ticker": "VRLA",
+      "tickers": [
+        "VRLA"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 3.96 -> 3.72 (nueva 3.66, antigua 3.96). El foso se erosiona. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "KIST",
+      "tickers": [
+        "KIST"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 2.24 -> 3.63 (nueva 3.98, antigua 2.24). El foso se erosiona. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "NKE",
+      "tickers": [
+        "NKE"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 5.08 -> 4.53 (nueva 4.39, antigua 5.08). El foso se erosiona. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "FICO",
+      "tickers": [
+        "FICO"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 7.14 -> 5.52 (nueva 5.11, antigua 7.14). El foso se erosiona. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "SIKA",
+      "tickers": [
+        "SIKA"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 5.47 -> 6.59 (nueva 6.87, antigua 5.47). El foso se ensancha. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "META",
+      "tickers": [
+        "META"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 5.90 -> 6.87 (nueva 7.11, antigua 5.90). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "GOOG",
+      "tickers": [
+        "GOOG"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 7.48 -> 7.50 (nueva 7.50, antigua 7.48). El foso se ensancha. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "COST",
+      "tickers": [
+        "COST"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 8.13 -> 7.95 (nueva 7.91, antigua 8.13). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "MSFT",
+      "tickers": [
+        "MSFT"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 7.86 -> 7.94 (nueva 7.96, antigua 7.86). El foso se ensancha. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "CSU",
+      "tickers": [
+        "CSU"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 8.45 -> 8.22 (nueva 8.16, antigua 8.45). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "BN",
+      "tickers": [
+        "BN"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 7.97 -> 8.15 (nueva 8.20, antigua 7.97). El foso se ensancha. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "AMZN",
+      "tickers": [
+        "AMZN"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 7.81 -> 8.13 (nueva 8.21, antigua 7.81). El foso se ensancha. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "BOL",
+      "tickers": [
+        "BOL"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "BV, BW, BX, BY, BZ, BL, BM, CE-CJ",
+      "source": "tir_exigida.py --solo (texto de la nota de valoracion)",
+      "summary": "Precios de compra a la TIR exigida (13,5%): MC 5,77 -> 5,77; DCF 4,41 -> 4,41; bajista 2,93 -> 2,93; alcista 6,49 -> 6,49. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "HHH",
+      "tickers": [
+        "HHH"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "BV, BW, BX, BY, BZ, BL, BM, CE-CJ",
+      "source": "tir_exigida.py --solo (texto de la nota de valoracion)",
+      "summary": "Precios de compra a la TIR exigida (13,5%): MC 64,98 -> 64,98; DCF 49,12 -> 49,12; bajista 0,00 -> 0,00; alcista 136,49 -> 136,49. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "DRM",
+      "tickers": [
+        "DRM"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "BV, BW, BX, BY, BZ, BL, BM, CE-CJ",
+      "source": "tir_exigida.py --solo (texto de la nota de valoracion)",
+      "summary": "Precios de compra a la TIR exigida (13,5%): MC 26,70 -> 26,70; DCF 12,44 -> 12,44; bajista 0,00 -> 0,00; alcista 33,25 -> 33,25. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "DRM",
+      "tickers": [
+        "DRM"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "BV, BW, BX, BY, BZ, BL, BM, CE-CJ",
+      "source": "tir_exigida.py --solo (aviso: señal de compra solo por activos)",
+      "summary": "Precios de compra a la TIR exigida (13,5%): MC 26,70 -> 26,70; DCF 12,44 -> 12,44; bajista 0,00 -> 0,00; alcista 33,25 -> 33,25. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "HHH",
+      "tickers": [
+        "HHH"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "BV, BW, BX, BY, BZ, BL, BM, CE-CJ",
+      "source": "tir_exigida.py --solo (alta del 24-dic, peticion de Roger)",
+      "summary": "Precios de compra a la TIR exigida (13,5%): MC — -> 64,98; DCF — -> 49,12; bajista — -> 0,00; alcista — -> 136,49. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "DRM",
+      "tickers": [
+        "DRM"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "BV, BW, BX, BY, BZ, BL, BM, CE-CJ",
+      "source": "tir_exigida.py --solo (alta del 24-dic, peticion de Roger)",
+      "summary": "Precios de compra a la TIR exigida (13,5%): MC — -> 26,70; DCF — -> 12,44; bajista — -> 0,00; alcista — -> 33,25. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "HHH",
+      "tickers": [
+        "HHH"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "Alta de la fila (A-CD)",
+      "source": "Documentos de la compañía; petición de Roger, 24-dic-2026",
+      "summary": "Alta en la watchlist (petición de Roger, 24-dic-2026). Nota de calidad 5,36; FCF de partida 500,0; FCF 2031 350,0 / 1.000,0; BH y BI reproducen el valor de los activos; TIR exigida 13,5%. Juicios de Claude, sin validar. Precios de compra: ver la línea de tir_exigida.py."
+    },
+    {
+      "ticker": "DRM",
+      "tickers": [
+        "DRM"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "Alta de la fila (A-CD)",
+      "source": "Documentos de la compañía; petición de Roger, 24-dic-2026",
+      "summary": "Alta en la watchlist (petición de Roger, 24-dic-2026). Nota de calidad 5,47; FCF de partida 70,0; FCF 2031 55,0 / 170,0; BH y BI reproducen el valor de los activos; TIR exigida 13,5%. Juicios de Claude, sin validar. Precios de compra: ver la línea de tir_exigida.py."
+    },
+    {
+      "ticker": "PLD",
+      "tickers": [
+        "PLD"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "BV, BW, BX, BY, BZ, BL, BM, CE-CJ",
+      "source": "tir_exigida.py --solo (alta del 24-dic, peticion de Roger)",
+      "summary": "Precios de compra a la TIR exigida (11,5%): MC — -> 116,44; DCF — -> 84,62; bajista — -> 51,35; alcista — -> 123,57. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "JOE",
+      "tickers": [
+        "JOE"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "BV, BW, BX, BY, BZ, BL, BM, CE-CJ",
+      "source": "tir_exigida.py --solo (alta del 24-dic, peticion de Roger)",
+      "summary": "Precios de compra a la TIR exigida (13,0%): MC — -> 58,23; DCF — -> 55,29; bajista — -> 29,93; alcista — -> 88,29. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "APO",
+      "tickers": [
+        "APO"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "BV, BW, BX, BY, BZ, BL, BM, CE-CJ",
+      "source": "tir_exigida.py --solo (alta del 24-dic, peticion de Roger)",
+      "summary": "Precios de compra a la TIR exigida (13,0%): MC — -> 92,21; DCF — -> 103,70; bajista — -> 61,33; alcista — -> 159,17. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "FRPH",
+      "tickers": [
+        "FRPH"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "BV, BW, BX, BY, BZ, BL, BM, CE-CJ",
+      "source": "tir_exigida.py --solo (alta del 24-dic, peticion de Roger)",
+      "summary": "Precios de compra a la TIR exigida (13,5%): MC — -> 15,66; DCF — -> 10,81; bajista — -> 1,30; alcista — -> 23,43. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "WY",
+      "tickers": [
+        "WY"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "BV, BW, BX, BY, BZ, BL, BM, CE-CJ",
+      "source": "tir_exigida.py --solo (alta del 24-dic, peticion de Roger)",
+      "summary": "Precios de compra a la TIR exigida (13,5%): MC — -> 17,70; DCF — -> 18,71; bajista — -> 7,25; alcista — -> 35,45. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "BOL",
+      "tickers": [
+        "BOL"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "BV, BW, BX, BY, BZ, BL, BM, CE-CJ",
+      "source": "tir_exigida.py --solo (alta del 24-dic, peticion de Roger)",
+      "summary": "Precios de compra a la TIR exigida (13,5%): MC — -> 5,77; DCF — -> 4,41; bajista — -> 2,93; alcista — -> 6,49. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "BX",
+      "tickers": [
+        "BX"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "BV, BW, BX, BY, BZ, BL, BM, CE-CJ",
+      "source": "tir_exigida.py --solo (alta del 24-dic, peticion de Roger)",
+      "summary": "Precios de compra a la TIR exigida (11,0%): MC — -> 95,59; DCF — -> 111,47; bajista — -> 58,82; alcista — -> 182,25. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "BX, BOL, APO, FRPH",
+      "tickers": [
+        "BX",
+        "BOL",
+        "APO",
+        "FRPH"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "AS, BD, BF, BH, BI, BS, CA-CC, BT",
+      "source": "Revisión propia (Claude)",
+      "summary": "Revisión del alta antes de valorar (mismo día): en Blackstone, Apollo y Bolloré el FCF incluía lo que rinden la caja y las inversiones que además se suman aparte. Se quita: BS 5.792 -> 5.100 (BX), 4.480 -> 4.190 (APO), 300 -> 220 (BOL), con su FCF 2031 en proporción. FRP: nota aclaratoria."
+    },
+    {
+      "ticker": "PLD",
+      "tickers": [
+        "PLD"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "Alta de la fila (A-CD)",
+      "source": "Documentos de la compañía; petición de Roger, 24-dic-2026",
+      "summary": "Alta en la watchlist (petición de Roger, 24-dic-2026). Nota de calidad 7,02; FCF de partida 5.300,0; FCF 2031 6.400,0 / 8.500,0; múltiplos 22-31; TIR exigida 11,5%. Juicios de Claude, sin validar. Precios de compra: ver la línea de tir_exigida.py."
+    },
+    {
+      "ticker": "JOE",
+      "tickers": [
+        "JOE"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "Alta de la fila (A-CD)",
+      "source": "Documentos de la compañía; petición de Roger, 24-dic-2026",
+      "summary": "Alta en la watchlist (petición de Roger, 24-dic-2026). Nota de calidad 5,89; FCF de partida 150,0; FCF 2031 190,0 / 350,0; múltiplos 16-24; TIR exigida 13,0%. Juicios de Claude, sin validar. Precios de compra: ver la línea de tir_exigida.py."
+    },
+    {
+      "ticker": "APO",
+      "tickers": [
+        "APO"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "Alta de la fila (A-CD)",
+      "source": "Documentos de la compañía; petición de Roger, 24-dic-2026",
+      "summary": "Alta en la watchlist (petición de Roger, 24-dic-2026). Nota de calidad 5,99; FCF de partida 4.480,0; FCF 2031 5.000,0 / 9.000,0; múltiplos 11-16; TIR exigida 13,0%. Juicios de Claude, sin validar. Precios de compra: ver la línea de tir_exigida.py."
+    },
+    {
+      "ticker": "FRPH",
+      "tickers": [
+        "FRPH"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "Alta de la fila (A-CD)",
+      "source": "Documentos de la compañía; petición de Roger, 24-dic-2026",
+      "summary": "Alta en la watchlist (petición de Roger, 24-dic-2026). Nota de calidad 5,31; FCF de partida 22,0; FCF 2031 28,0 / 52,0; múltiplos 18-24; TIR exigida 13,5%. Juicios de Claude, sin validar. Precios de compra: ver la línea de tir_exigida.py."
+    },
+    {
+      "ticker": "WY",
+      "tickers": [
+        "WY"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "Alta de la fila (A-CD)",
+      "source": "Documentos de la compañía; petición de Roger, 24-dic-2026",
+      "summary": "Alta en la watchlist (petición de Roger, 24-dic-2026). Nota de calidad 5,24; FCF de partida 800,0; FCF 2031 800,0 / 1.800,0; múltiplos 15-22; TIR exigida 13,5%. Juicios de Claude, sin validar. Precios de compra: ver la línea de tir_exigida.py."
+    },
+    {
+      "ticker": "BOL",
+      "tickers": [
+        "BOL"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "Alta de la fila (A-CD)",
+      "source": "Documentos de la compañía; petición de Roger, 24-dic-2026",
+      "summary": "Alta en la watchlist (petición de Roger, 24-dic-2026). Nota de calidad 5,35; FCF de partida 300,0; FCF 2031 300,0 / 600,0; múltiplos 10-20.9; TIR exigida 13,5%. Juicios de Claude, sin validar. Precios de compra: ver la línea de tir_exigida.py."
+    },
+    {
+      "ticker": "BX",
+      "tickers": [
+        "BX"
+      ],
+      "date": "2026-12-24",
+      "fields_changed": "Alta de la fila (A-CD)",
+      "source": "Documentos de la compañía; petición de Roger, 24-dic-2026",
+      "summary": "Alta en la watchlist (petición de Roger, 24-dic-2026). Nota de calidad 7,5; FCF de partida 5.792,0; FCF 2031 6.500,0 / 12.000,0; múltiplos 17-23; TIR exigida 11,0%. Juicios de Claude, sin validar. Precios de compra: ver la línea de tir_exigida.py."
+    },
     {
       "ticker": "HOJA Dashboard",
       "tickers": [
