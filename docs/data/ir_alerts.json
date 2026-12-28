@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated_at": "2026-12-25T19:22:14+00:00",
+  "generated_at": "2026-12-28T18:03:52+00:00",
   "n_tickers": 96,
   "days_back": 10,
-  "n_documents": 6,
+  "n_documents": 2,
   "n_calendar_drift": 15,
   "n_financial_drift": 35,
   "n_errors": 0,
@@ -11,70 +11,26 @@
  },
  "documents": [
   {
-   "id": "sec:0000106535-26-000017:8-K",
-   "source": "SEC EDGAR",
-   "form": "8-K",
-   "title": "Hecho relevante — 8-K",
-   "date": "2026-12-17",
-   "url": "https://www.sec.gov/Archives/edgar/data/106535/000010653526000017/wy-20261217.htm",
+   "id": "news:b4780766-5abd-3d56-b97b-6444b99a103c",
+   "source": "Noticias",
+   "form": "noticia",
+   "title": "Alibaba's AI Sales Hit $2.7 Billion While Its Quarterly Cash Outflow Reached $5.1 Billion",
+   "date": "2026-12-28",
+   "url": "https://finance.yahoo.com/technology/ai/articles/alibabas-ai-sales-hit-2-174051556.html",
    "priority": "media",
-   "ticker": "WY",
-   "name": "WY"
+   "ticker": "BABA",
+   "name": "BABA"
   },
   {
-   "id": "sec:0001193125-26-506878:8-K",
-   "source": "SEC EDGAR",
-   "form": "8-K",
-   "title": "Hecho relevante — 8-K",
-   "date": "2026-12-22",
-   "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526506878/d329735d8k.htm",
-   "priority": "media",
-   "ticker": "BX",
-   "name": "BX"
-  },
-  {
-   "id": "sec:0000897069-26-002062:4",
+   "id": "sec:0001046179-26-000886:4",
    "source": "SEC EDGAR",
    "form": "4",
    "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-16",
-   "url": "https://www.sec.gov/Archives/edgar/data/844059/000089706926002062/xslF345X06/form4.xml",
+   "date": "2026-12-28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000886/xslF345X06/wk-form4_1798455682.xml",
    "priority": "baja",
-   "ticker": "FRPH",
-   "name": "FRPH"
-  },
-  {
-   "id": "sec:0000897069-26-002060:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-16",
-   "url": "https://www.sec.gov/Archives/edgar/data/844059/000089706926002060/xslF345X06/form4.xml",
-   "priority": "baja",
-   "ticker": "FRPH",
-   "name": "FRPH"
-  },
-  {
-   "id": "sec:0001193125-26-505843:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — 4",
-   "date": "2026-12-21",
-   "url": "https://www.sec.gov/Archives/edgar/data/1045609/000119312526505843/xslF345X06/ownership.xml",
-   "priority": "baja",
-   "ticker": "PLD",
-   "name": "PLD"
-  },
-  {
-   "id": "sec:0001213900-26-132515:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — Operacion de un insider",
-   "date": "2026-12-23",
-   "url": "https://www.sec.gov/Archives/edgar/data/1393818/000121390026132515/xslF345X06/ownership.xml",
-   "priority": "baja",
-   "ticker": "BX",
-   "name": "BX"
+   "ticker": "TSM",
+   "name": "TSM"
   }
  ],
  "financial_drift": [
