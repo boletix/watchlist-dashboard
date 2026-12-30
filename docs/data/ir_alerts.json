@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated_at": "2026-12-29T15:59:13+00:00",
+  "generated_at": "2026-12-30T15:25:21+00:00",
   "n_tickers": 96,
   "days_back": 10,
-  "n_documents": 15,
+  "n_documents": 11,
   "n_calendar_drift": 15,
   "n_financial_drift": 35,
   "n_errors": 0,
@@ -11,169 +11,125 @@
  },
  "documents": [
   {
-   "id": "news:cdd86321-2948-3828-899b-5f28e04b0056",
+   "id": "news:75d9a272-09ae-450d-a9d2-4b07d3eabd75",
    "source": "Noticias",
    "form": "noticia",
-   "title": "Trump Says He’ll Ditch Secret Service for Uber, CEO Dara Khosrowshahi Offers to Build 'Uber Secret Service'",
-   "date": "2026-12-28",
-   "url": "https://finance.yahoo.com/media-advertising/articles/trump-says-ll-ditch-secret-213004214.html",
+   "title": "Alexandr Wang apologizes for 'dumb and wrong' comments. For Meta investors, his AI results speak louder.",
+   "date": "2026-12-30",
+   "url": "https://finance.yahoo.com/technology/article/alexandr-wang-apologizes-for-dumb-and-wrong-comments-for-meta-investors-his-ai-results-speak-louder-152118997.html",
    "priority": "media",
-   "ticker": "UBER",
-   "name": "UBER"
+   "ticker": "META",
+   "name": "META"
   },
   {
-   "id": "sec:0001652044-26-000091:8-K",
+   "id": "sec:0001843586-26-000032:6-K",
    "source": "SEC EDGAR",
-   "form": "8-K",
-   "title": "Hecho relevante — 8-K",
-   "date": "2026-12-29",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+   "form": "6-K",
+   "title": "Hecho relevante (extranjero) — 6-K",
+   "date": "2026-12-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843586/000184358626000032/egm_notice_2027.htm",
    "priority": "media",
+   "ticker": "OTLY",
+   "name": "OTLY"
+  },
+  {
+   "id": "sec:0001713683-26-000292:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000292/xslF345X06/wk-form4_1798585880.xml",
+   "priority": "baja",
+   "ticker": "ZS",
+   "name": "ZS"
+  },
+  {
+   "id": "sec:0001193125-26-513823:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — 4",
+   "date": "2026-12-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526513823/xslF345X06/ownership.xml",
+   "priority": "baja",
    "ticker": "GOOG",
    "name": "GOOG"
   },
   {
-   "id": "news:a9202270-0b54-3a31-8704-09f0b77e5a3d",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "International Petroleum Corporation Announces Share Repurchases Under Normal Course Issuer Bid (TSX:IPCO)",
-   "date": "2026-12-29",
-   "url": "https://canadianmarkets.news/international-petroleum-corporation-announces-share-repurchases-under-normal-course-issuer-bid-tsxipco-2/",
-   "priority": "media",
-   "ticker": "IPCO",
-   "name": "IPCO"
-  },
-  {
-   "id": "news:7adb6387-d283-39bf-b946-0ec39afa7bc3",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "“Now It’s Time to Rein It In” on AI Spending, Says ServiceNow’s CFO. That’s a Problem for Anthropic",
-   "date": "2026-12-29",
-   "url": "https://www.tikr.com/blog/now-its-time-to-rein-it-in-on-ai-spending-says-servicenows-cfo-thats-a-problem-for-anthropic?ref=yahoofinance&tlnk=yf-261229-5vrp5756",
-   "priority": "media",
-   "ticker": "ANT",
-   "name": "ANT"
-  },
-  {
-   "id": "sec:0001193125-26-510961:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — 4",
-   "date": "2026-12-28",
-   "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312526510961/xslF345X06/ownership.xml",
-   "priority": "baja",
-   "ticker": "ABNB",
-   "name": "ABNB"
-  },
-  {
-   "id": "sec:0001778610-26-000033:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — Operacion de un insider",
-   "date": "2026-12-28",
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177861026000033/xslF345X06/form4-12282026_081206.xml",
-   "priority": "baja",
-   "ticker": "CRWD",
-   "name": "CRWD"
-  },
-  {
-   "id": "sec:0001778564-26-000241:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — Operacion de un insider",
-   "date": "2026-12-28",
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000241/xslF345X06/form4-12282026_081204.xml",
-   "priority": "baja",
-   "ticker": "CRWD",
-   "name": "CRWD"
-  },
-  {
-   "id": "sec:0001921602-26-000016:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — Operacion de un insider",
-   "date": "2026-12-28",
-   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000192160226000016/xslF345X06/form4-12282026_081201.xml",
-   "priority": "baja",
-   "ticker": "CRWD",
-   "name": "CRWD"
-  },
-  {
-   "id": "sec:0001219888-26-000004:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-28",
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000121988826000004/xslF345X06/wk-form4_1798494426.xml",
-   "priority": "baja",
-   "ticker": "NVDA",
-   "name": "NVDA"
-  },
-  {
-   "id": "sec:0001197649-26-000017:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-28",
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764926000017/xslF345X06/wk-form4_1798494380.xml",
-   "priority": "baja",
-   "ticker": "NVDA",
-   "name": "NVDA"
-  },
-  {
-   "id": "sec:0000320187-26-000228:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — PRIMARY DOCUMENT",
-   "date": "2026-12-28",
-   "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000228/xslF345X06/form4.xml",
-   "priority": "baja",
-   "ticker": "NKE",
-   "name": "NKE"
-  },
-  {
-   "id": "sec:0001193125-26-511239:4",
+   "id": "sec:0001193125-26-513822:4",
    "source": "SEC EDGAR",
    "form": "4",
    "title": "Operacion de un insider — 4",
    "date": "2026-12-29",
-   "url": "https://www.sec.gov/Archives/edgar/data/1577552/000119312526511239/xslF345X06/ownership.xml",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526513822/xslF345X06/ownership.xml",
    "priority": "baja",
-   "ticker": "BABA",
-   "name": "BABA"
+   "ticker": "GOOG",
+   "name": "GOOG"
   },
   {
-   "id": "sec:0001193125-26-511238:4",
+   "id": "sec:0001193125-26-513821:4",
    "source": "SEC EDGAR",
    "form": "4",
    "title": "Operacion de un insider — 4",
    "date": "2026-12-29",
-   "url": "https://www.sec.gov/Archives/edgar/data/1577552/000119312526511238/xslF345X06/ownership.xml",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526513821/xslF345X06/ownership.xml",
    "priority": "baja",
-   "ticker": "BABA",
-   "name": "BABA"
+   "ticker": "GOOG",
+   "name": "GOOG"
   },
   {
-   "id": "sec:0001193125-26-511235:4",
+   "id": "sec:0001193125-26-513820:4",
    "source": "SEC EDGAR",
    "form": "4",
    "title": "Operacion de un insider — 4",
    "date": "2026-12-29",
-   "url": "https://www.sec.gov/Archives/edgar/data/1577552/000119312526511235/xslF345X06/ownership.xml",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526513820/xslF345X06/ownership.xml",
    "priority": "baja",
-   "ticker": "BABA",
-   "name": "BABA"
+   "ticker": "GOOG",
+   "name": "GOOG"
   },
   {
-   "id": "sec:0001193125-26-511231:4",
+   "id": "sec:0001193125-26-513819:4",
    "source": "SEC EDGAR",
    "form": "4",
    "title": "Operacion de un insider — 4",
    "date": "2026-12-29",
-   "url": "https://www.sec.gov/Archives/edgar/data/1577552/000119312526511231/xslF345X06/ownership.xml",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526513819/xslF345X06/ownership.xml",
    "priority": "baja",
-   "ticker": "BABA",
-   "name": "BABA"
+   "ticker": "GOOG",
+   "name": "GOOG"
+  },
+  {
+   "id": "sec:0001193125-26-513818:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — 4",
+   "date": "2026-12-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526513818/xslF345X06/ownership.xml",
+   "priority": "baja",
+   "ticker": "GOOG",
+   "name": "GOOG"
+  },
+  {
+   "id": "sec:0001193125-26-513502:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — 4",
+   "date": "2026-12-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526513502/xslF345X06/ownership.xml",
+   "priority": "baja",
+   "ticker": "BX",
+   "name": "BX"
+  },
+  {
+   "id": "sec:0001104659-26-141463:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — OWNERSHIP DOCUMENT",
+   "date": "2026-12-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926141463/xslF345X06/tm2632943-1_4seq1.xml",
+   "priority": "baja",
+   "ticker": "PDD",
+   "name": "PDD"
   }
  ],
  "financial_drift": [
