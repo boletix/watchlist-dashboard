@@ -36,6 +36,7 @@ G_ESPECIAL = {
     "IPCO": (-0.08, -0.05, -0.03),   # crudo y gas: activos que se agotan
     "LUN": (0.0, 0.01, 0.02),        # minera de cobre de vida larga
     "TFPM": (0.0, 0.01, 0.02),       # regalías de oro
+    "PSK": (0.0, 0.01, 0.02),        # regalías de petróleo y gas (31-dic-2026, como Triple Flag)
     "HOME": (0.0, 0.01, 0.02),       # promotora: renta de ciclo
 }
 AGOTABLES = {"KIST", "IPCO"}
