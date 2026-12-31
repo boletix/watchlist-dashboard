@@ -1,12 +1,52 @@
 {
   "meta": {
-    "generated_at": "2026-12-30T15:24:25+00:00",
-    "n_alerts": 0,
+    "generated_at": "2026-12-31T09:39:03+00:00",
+    "n_alerts": 3,
     "by_severity": {
-      "high": 0,
+      "high": 3,
       "medium": 0,
       "low": 0
     }
   },
-  "alerts": []
+  "alerts": [
+    {
+      "type": "hunting_ground_entry",
+      "severity": "high",
+      "ticker": "ADYEN",
+      "name": "ADYEN",
+      "category": "Fintech",
+      "message": "ADYEN entered Hunting Ground (rating 7.56, EV/FCF 20.0x)",
+      "metrics": {
+        "rating_composite": 7.56,
+        "ev_fcf": 19.97264025500911,
+        "irr_best": 0.24048443331890212
+      }
+    },
+    {
+      "type": "asymmetry_improved",
+      "severity": "high",
+      "ticker": "KKR",
+      "name": "KKR",
+      "category": "Real Assets",
+      "message": "KKR now has favorable IRR asymmetry (best 23.2%, worst 1.6%)",
+      "metrics": {
+        "irr_best": 0.23202586077166748,
+        "irr_worst": 0.015677862591928944,
+        "irr_asymmetry_ratio": 4.326959963594771
+      }
+    },
+    {
+      "type": "asymmetry_improved",
+      "severity": "high",
+      "ticker": "KSPI",
+      "name": "KSPI",
+      "category": "Fintech",
+      "message": "KSPI now has favorable IRR asymmetry (best 43.1%, worst -0.7%)",
+      "metrics": {
+        "irr_best": 0.4311891327338615,
+        "irr_worst": -0.007197783349675464,
+        "irr_asymmetry_ratio": 8.76773832167074
+      }
+    }
+  ]
 }

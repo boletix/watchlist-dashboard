@@ -1,10 +1,50 @@
 {
   "meta": {
-    "n_updates": 783,
+    "n_updates": 787,
     "source_sheet": "Updates Log",
     "source_file": "watchlist_ratings.xlsx"
   },
   "updates": [
+    {
+      "ticker": "NKE",
+      "tickers": [
+        "NKE"
+      ],
+      "date": "2026-12-31",
+      "fields_changed": "BV, BW, BX, BY, BZ, BL, BM, CE-CJ",
+      "source": "tir_exigida.py --solo (FCF de partida 950, OK de Roger, 31-dic)",
+      "summary": "Precios de compra a la TIR exigida (13,0%): MC 34,34 -> 33,43; DCF 29,52 -> 28,61; bajista 17,69 -> 16,92; alcista 44,21 -> 43,15. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "NKE",
+      "tickers": [
+        "NKE"
+      ],
+      "date": "2026-12-31",
+      "fields_changed": "AT, AU, BN, BS, BT",
+      "source": "DECISION DE ROGER",
+      "summary": "OK de Roger (31-dic-2026). FCF normalizado (BS) 1.469 -> 950: centro del rango limpio (~820 a ~1.110, estimacion) de los 12 meses a 30-nov, sin la devolucion de aranceles IEEPA (986, menos ~214 de impuestos) ni los despidos pagados en el 1T (243). EBITDA 4.930 -> 3.600 = operativo LTM 3.572 - 986 + 265 de despidos del programa + 750 de amortizacion. NOPAT 3.331 -> 2.195 = (3.572 - 986 + 265) x (1 - 23%). Es temporal: BD/BF, multiplos y pesos sin tocar. Anexo: Inversion Roger/Nike/NKE_Anexo_10Q_2T_FY27_2026-12-31.md"
+    },
+    {
+      "ticker": "NKE",
+      "tickers": [
+        "NKE"
+      ],
+      "date": "2026-12-31",
+      "fields_changed": "BV, BW, BX, BY, BZ, BL, BM, CE-CJ",
+      "source": "tir_exigida.py --solo (10-Q del 2T FY27, pedido por Roger el 31-dic)",
+      "summary": "Precios de compra a la TIR exigida (13,0%): MC 34,39 -> 34,34; DCF 29,56 -> 29,52; bajista 17,72 -> 17,69; alcista 44,28 -> 44,21. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "NKE",
+      "tickers": [
+        "NKE"
+      ],
+      "date": "2026-12-31",
+      "fields_changed": "AS, BN, BQ, BT, H",
+      "source": "10-Q DEL 2T FY27",
+      "summary": "Pendiente del 19-dic, pedido por Roger el 31-dic: hechos de fuente primaria; BD/BF/BH/BI, BS y pesos sin tocar. FCF LTM a 30-nov = explotacion (551 + 2.868 - 801 = 2.618) - capex (325 + 684 - 400 = 609) - SBC (305 + 715 - 361 = 659) = 1.350 (antes 1.417). H 1.488,19 = 1.487,886 en circulacion a 22-dic (A 280,888 + B 1.206,999) + 0,3 de dilucion del 2T. OJO: el FCF LTM lleva dentro 986 de la devolucion de aranceles IEEPA (302 antes del 31-may y 684 en el 1T FY27), menos ~214 de impuestos, y 243 de despidos pagados en el 1T: limpio, entre ~820 y ~1.110. Semestre: FCF-SBC -79 frente a dividendos de 1.227; caja neta 1.085 (may) -> 225 (nov). Los cargos de Pace del 1S no son materiales: los ~300 del anio caen en el 2S. Deuda/EBITDA 1,9x de la compania; sin la devolucion, 2,4x. China: provision total de impuestos diferidos (0,02-0,03 $ de BPA). S&P A (octubre) y Moody's A3 (diciembre). Clientes: 49 dias de ventas frente a 42, por 'plazos de pago con ciertos socios estrategicos'. PROPUESTA pendiente de Roger: BS 1.469 -> 950. Anexo: Inversion Roger/Nike/NKE_Anexo_10Q_2T_FY27_2026-12-31.md"
+    },
     {
       "ticker": "CALIDAD",
       "tickers": [

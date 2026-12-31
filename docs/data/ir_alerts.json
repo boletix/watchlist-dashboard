@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated_at": "2026-12-30T15:25:21+00:00",
+  "generated_at": "2026-12-31T09:40:08+00:00",
   "n_tickers": 96,
   "days_back": 10,
-  "n_documents": 11,
+  "n_documents": 9,
   "n_calendar_drift": 15,
   "n_financial_drift": 35,
   "n_errors": 0,
@@ -11,125 +11,103 @@
  },
  "documents": [
   {
-   "id": "news:75d9a272-09ae-450d-a9d2-4b07d3eabd75",
+   "id": "sec:0000320187-26-000235:10-Q",
+   "source": "SEC EDGAR",
+   "form": "10-Q",
+   "title": "Informe trimestral — 10-Q",
+   "date": "2026-12-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000235/nke-20261130.htm",
+   "priority": "alta",
+   "ticker": "NKE",
+   "name": "NKE"
+  },
+  {
+   "id": "sec:0000950142-26-003393:8-K",
+   "source": "SEC EDGAR",
+   "form": "8-K",
+   "title": "Hecho relevante — FORM 8-K",
+   "date": "2026-12-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858681/000095014226003393/eh260871525_8k.htm",
+   "priority": "media",
+   "ticker": "APO",
+   "name": "APO"
+  },
+  {
+   "id": "news:4fa09011-72a7-3718-8cf5-2c68b5e7f6d4",
    "source": "Noticias",
    "form": "noticia",
-   "title": "Alexandr Wang apologizes for 'dumb and wrong' comments. For Meta investors, his AI results speak louder.",
-   "date": "2026-12-30",
-   "url": "https://finance.yahoo.com/technology/article/alexandr-wang-apologizes-for-dumb-and-wrong-comments-for-meta-investors-his-ai-results-speak-louder-152118997.html",
+   "title": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’",
+   "date": "2026-12-31",
+   "url": "https://stocktwits.com/news-articles/markets/equity/zscaler-ceo-ai-attacks-cybersecurity-crowdstrike-deal-hackers/cN3GpZTRaX4",
    "priority": "media",
-   "ticker": "META",
-   "name": "META"
-  },
-  {
-   "id": "sec:0001843586-26-000032:6-K",
-   "source": "SEC EDGAR",
-   "form": "6-K",
-   "title": "Hecho relevante (extranjero) — 6-K",
-   "date": "2026-12-30",
-   "url": "https://www.sec.gov/Archives/edgar/data/1843586/000184358626000032/egm_notice_2027.htm",
-   "priority": "media",
-   "ticker": "OTLY",
-   "name": "OTLY"
-  },
-  {
-   "id": "sec:0001713683-26-000292:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — FORM 4",
-   "date": "2026-12-29",
-   "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000292/xslF345X06/wk-form4_1798585880.xml",
-   "priority": "baja",
    "ticker": "ZS",
    "name": "ZS"
   },
   {
-   "id": "sec:0001193125-26-513823:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — 4",
-   "date": "2026-12-29",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526513823/xslF345X06/ownership.xml",
-   "priority": "baja",
-   "ticker": "GOOG",
-   "name": "GOOG"
+   "id": "news:7019bfc3-3cf3-3577-9dab-f9df49191bc6",
+   "source": "Noticias",
+   "form": "noticia",
+   "title": "Raised Outlook Could Be A Game Changer For Garmin Stock (GRMN)",
+   "date": "2026-12-31",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/raised-outlook-could-game-changer-080557446.html",
+   "priority": "media",
+   "ticker": "GRMN",
+   "name": "GRMN"
   },
   {
-   "id": "sec:0001193125-26-513822:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — 4",
-   "date": "2026-12-29",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526513822/xslF345X06/ownership.xml",
-   "priority": "baja",
-   "ticker": "GOOG",
-   "name": "GOOG"
+   "id": "news:cbdafd04-76eb-3c48-9269-da3482eb3162",
+   "source": "Noticias",
+   "form": "noticia",
+   "title": "Netflix (NFLX) Could Chase A Risky Acquisition As Growth Slows",
+   "date": "2026-12-31",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-nflx-could-chase-risky-001018106.html",
+   "priority": "media",
+   "ticker": "NFLX",
+   "name": "NFLX"
   },
   {
-   "id": "sec:0001193125-26-513821:4",
+   "id": "sec:0000909832-26-000199:4",
    "source": "SEC EDGAR",
    "form": "4",
-   "title": "Operacion de un insider — 4",
-   "date": "2026-12-29",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526513821/xslF345X06/ownership.xml",
-   "priority": "baja",
-   "ticker": "GOOG",
-   "name": "GOOG"
-  },
-  {
-   "id": "sec:0001193125-26-513820:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — 4",
-   "date": "2026-12-29",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526513820/xslF345X06/ownership.xml",
-   "priority": "baja",
-   "ticker": "GOOG",
-   "name": "GOOG"
-  },
-  {
-   "id": "sec:0001193125-26-513819:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — 4",
-   "date": "2026-12-29",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526513819/xslF345X06/ownership.xml",
-   "priority": "baja",
-   "ticker": "GOOG",
-   "name": "GOOG"
-  },
-  {
-   "id": "sec:0001193125-26-513818:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — 4",
-   "date": "2026-12-29",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526513818/xslF345X06/ownership.xml",
-   "priority": "baja",
-   "ticker": "GOOG",
-   "name": "GOOG"
-  },
-  {
-   "id": "sec:0001193125-26-513502:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — 4",
-   "date": "2026-12-29",
-   "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526513502/xslF345X06/ownership.xml",
-   "priority": "baja",
-   "ticker": "BX",
-   "name": "BX"
-  },
-  {
-   "id": "sec:0001104659-26-141463:4",
-   "source": "SEC EDGAR",
-   "form": "4",
-   "title": "Operacion de un insider — OWNERSHIP DOCUMENT",
+   "title": "Operacion de un insider — PRIMARY DOCUMENT",
    "date": "2026-12-30",
-   "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926141463/xslF345X06/tm2632943-1_4seq1.xml",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000199/xslF345X06/form4.xml",
    "priority": "baja",
-   "ticker": "PDD",
-   "name": "PDD"
+   "ticker": "COST",
+   "name": "COST"
+  },
+  {
+   "id": "sec:0001193125-26-515471:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — 4",
+   "date": "2026-12-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312526515471/xslF345X06/ownership.xml",
+   "priority": "baja",
+   "ticker": "ABNB",
+   "name": "ABNB"
+  },
+  {
+   "id": "sec:0000950103-26-020033:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — FORM 4",
+   "date": "2026-12-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326020033/xslF345X06/ownership.xml",
+   "priority": "baja",
+   "ticker": "META",
+   "name": "META"
+  },
+  {
+   "id": "sec:0001778564-26-000243:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — Operacion de un insider",
+   "date": "2026-12-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000243/xslF345X06/form4-12302026_071202.xml",
+   "priority": "baja",
+   "ticker": "CRWD",
+   "name": "CRWD"
   }
  ],
  "financial_drift": [
@@ -365,8 +343,8 @@
    "revenue_ltm_excel": 44487.0,
    "desvio_revenue": 0.0316,
    "fcf_ltm_mercado": 2105.0,
-   "fcf_ltm_excel": 2105.0,
-   "desvio_fcf": 0.0,
+   "fcf_ltm_excel": 2009.0,
+   "desvio_fcf": 0.0478,
    "trimestre_nuevo": false,
    "sospecha_unidades": false,
    "severidad": "media"
@@ -733,6 +711,16 @@
  ],
  "todo_excel": [
   {
+   "ticker": "NKE",
+   "accion": "Actualizar cuentas en el Excel",
+   "motivo": "1 documento(s) de prioridad alta: Informe trimestral — 10-Q",
+   "columnas": "AR-BC (cuentas LTM), BD/BF (FCF@5y), BO (fecha ultimos resultados)",
+   "ultimos_resultados_excel": "2026-12-17",
+   "urls": [
+    "https://www.sec.gov/Archives/edgar/data/320187/000032018726000235/nke-20261130.htm"
+   ]
+  },
+  {
    "ticker": "BN",
    "accion": "DESCUADRE DE MONEDA O ESCALA (no es que este desfasado)",
    "motivo": "El LTM del mercado y el del Excel difieren en mas de un 200%: ingresos 78833.0 vs 78833.0, FCF 6403.0 vs -10683.0. Revisar en que moneda reporta y el factor de Framework Notes.",
@@ -847,7 +835,7 @@
   {
    "ticker": "NKE",
    "accion": "CUENTAS DESFASADAS en el Excel",
-   "motivo": "ingresos LTM: Excel 44487.0 vs mercado 45891.0 (+3.2%); FCF LTM: Excel 2105.0 vs mercado 2105.0 (+0.0%)",
+   "motivo": "ingresos LTM: Excel 44487.0 vs mercado 45891.0 (+3.2%); FCF LTM: Excel 2009.0 vs mercado 2105.0 (+4.8%)",
    "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
    "urls": []
   },
