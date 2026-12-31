@@ -1,15 +1,27 @@
 {
  "meta": {
-  "generated_at": "2026-12-31T15:36:03+00:00",
-  "n_tickers": 96,
+  "generated_at": "2026-12-31T16:02:23+00:00",
+  "n_tickers": 99,
   "days_back": 10,
-  "n_documents": 0,
-  "n_calendar_drift": 0,
+  "n_documents": 1,
+  "n_calendar_drift": 16,
   "n_financial_drift": 35,
   "n_errors": 0,
   "seeded": false
  },
- "documents": [],
+ "documents": [
+  {
+   "id": "news:ce6ec614-f9ee-42ce-8a5a-a4bb456c6769",
+   "source": "Noticias",
+   "form": "noticia",
+   "title": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta",
+   "date": "2026-12-31",
+   "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-as-ceo-prioritizes-security-and-musk-releases-grok-5-beta-155117857.html",
+   "priority": "media",
+   "ticker": "ANT",
+   "name": "ANT"
+  }
+ ],
  "financial_drift": [
   {
    "ticker": "BN",
@@ -502,7 +514,120 @@
    "severidad": "media"
   }
  ],
- "calendar_drift": [],
+ "calendar_drift": [
+  {
+   "ticker": "VEEV",
+   "excel": "2027-03-03",
+   "market": "2027-03-10",
+   "estimated": true,
+   "delta_days": 7
+  },
+  {
+   "ticker": "DSGX",
+   "excel": "2027-03-04",
+   "market": "2027-03-10",
+   "estimated": true,
+   "delta_days": 6
+  },
+  {
+   "ticker": "RAA",
+   "excel": "2027-02-04",
+   "market": "2027-03-18",
+   "estimated": true,
+   "delta_days": 42
+  },
+  {
+   "ticker": "HLMA",
+   "excel": "2027-03-11",
+   "market": "2027-06-10",
+   "estimated": true,
+   "delta_days": 91
+  },
+  {
+   "ticker": "SPOT",
+   "excel": "2027-02-03",
+   "market": "2027-02-09",
+   "estimated": true,
+   "delta_days": 6
+  },
+  {
+   "ticker": "JFN",
+   "excel": "2027-04-15",
+   "market": "2027-03-30",
+   "estimated": false,
+   "delta_days": -16
+  },
+  {
+   "ticker": "CHKP",
+   "excel": "2027-02-03",
+   "market": "2027-02-18",
+   "estimated": false,
+   "delta_days": 15
+  },
+  {
+   "ticker": "FERG",
+   "excel": "2027-02-16",
+   "market": "2027-03-01",
+   "estimated": true,
+   "delta_days": 13
+  },
+  {
+   "ticker": "WOSG",
+   "excel": "2027-07-15",
+   "market": "2027-07-01",
+   "estimated": true,
+   "delta_days": -14
+  },
+  {
+   "ticker": "IPCO",
+   "excel": "2027-02-04",
+   "market": "2027-02-09",
+   "estimated": true,
+   "delta_days": 5
+  },
+  {
+   "ticker": "RBT",
+   "excel": "2027-02-11",
+   "market": "2027-04-15",
+   "estimated": true,
+   "delta_days": 63
+  },
+  {
+   "ticker": "HOME",
+   "excel": "2027-01-20",
+   "market": "2027-02-25",
+   "estimated": false,
+   "delta_days": 36
+  },
+  {
+   "ticker": "AOF",
+   "excel": "2027-01-29",
+   "market": "2027-03-10",
+   "estimated": false,
+   "delta_days": 40
+  },
+  {
+   "ticker": "FSG",
+   "excel": "2027-06-24",
+   "market": "2027-06-28",
+   "estimated": false,
+   "delta_days": 4
+  },
+  {
+   "ticker": "BABA",
+   "excel": "2027-03-18",
+   "market": "2027-02-17",
+   "estimated": false,
+   "delta_days": -29
+  },
+  {
+   "ticker": "III",
+   "excel": "2027-01-28",
+   "market": "2027-05-13",
+   "estimated": false,
+   "delta_days": 105
+  }
+ ],
  "todo_excel": [
   {
    "ticker": "BN",
@@ -747,6 +872,118 @@
    "accion": "CUENTAS DESFASADAS en el Excel",
    "motivo": "ingresos LTM: Excel 2619.0 vs mercado 2619.0 (-0.0%); FCF LTM: Excel 771.0 vs mercado 923.6 (+19.8%)",
    "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
+   "urls": []
+  },
+  {
+   "ticker": "VEEV",
+   "accion": "Corregir la fecha de proximos resultados",
+   "motivo": "El Excel dice 2027-03-03 y el mercado dice 2027-03-10 (7 dias de diferencia) — la del Excel era una estimacion",
+   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
+   "urls": []
+  },
+  {
+   "ticker": "DSGX",
+   "accion": "Corregir la fecha de proximos resultados",
+   "motivo": "El Excel dice 2027-03-04 y el mercado dice 2027-03-10 (6 dias de diferencia) — la del Excel era una estimacion",
+   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
+   "urls": []
+  },
+  {
+   "ticker": "RAA",
+   "accion": "Corregir la fecha de proximos resultados",
+   "motivo": "El Excel dice 2027-02-04 y el mercado dice 2027-03-18 (42 dias de diferencia) — la del Excel era una estimacion",
+   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
+   "urls": []
+  },
+  {
+   "ticker": "HLMA",
+   "accion": "Corregir la fecha de proximos resultados",
+   "motivo": "El Excel dice 2027-03-11 y el mercado dice 2027-06-10 (91 dias de diferencia) — la del Excel era una estimacion",
+   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
+   "urls": []
+  },
+  {
+   "ticker": "SPOT",
+   "accion": "Corregir la fecha de proximos resultados",
+   "motivo": "El Excel dice 2027-02-03 y el mercado dice 2027-02-09 (6 dias de diferencia) — la del Excel era una estimacion",
+   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
+   "urls": []
+  },
+  {
+   "ticker": "JFN",
+   "accion": "Corregir la fecha de proximos resultados",
+   "motivo": "El Excel dice 2027-04-15 y el mercado dice 2027-03-30 (-16 dias de diferencia)",
+   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
+   "urls": []
+  },
+  {
+   "ticker": "CHKP",
+   "accion": "Corregir la fecha de proximos resultados",
+   "motivo": "El Excel dice 2027-02-03 y el mercado dice 2027-02-18 (15 dias de diferencia)",
+   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
+   "urls": []
+  },
+  {
+   "ticker": "FERG",
+   "accion": "Corregir la fecha de proximos resultados",
+   "motivo": "El Excel dice 2027-02-16 y el mercado dice 2027-03-01 (13 dias de diferencia) — la del Excel era una estimacion",
+   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
+   "urls": []
+  },
+  {
+   "ticker": "WOSG",
+   "accion": "Corregir la fecha de proximos resultados",
+   "motivo": "El Excel dice 2027-07-15 y el mercado dice 2027-07-01 (-14 dias de diferencia) — la del Excel era una estimacion",
+   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
+   "urls": []
+  },
+  {
+   "ticker": "IPCO",
+   "accion": "Corregir la fecha de proximos resultados",
+   "motivo": "El Excel dice 2027-02-04 y el mercado dice 2027-02-09 (5 dias de diferencia) — la del Excel era una estimacion",
+   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
+   "urls": []
+  },
+  {
+   "ticker": "RBT",
+   "accion": "Corregir la fecha de proximos resultados",
+   "motivo": "El Excel dice 2027-02-11 y el mercado dice 2027-04-15 (63 dias de diferencia) — la del Excel era una estimacion",
+   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
+   "urls": []
+  },
+  {
+   "ticker": "HOME",
+   "accion": "Corregir la fecha de proximos resultados",
+   "motivo": "El Excel dice 2027-01-20 y el mercado dice 2027-02-25 (36 dias de diferencia)",
+   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
+   "urls": []
+  },
+  {
+   "ticker": "AOF",
+   "accion": "Corregir la fecha de proximos resultados",
+   "motivo": "El Excel dice 2027-01-29 y el mercado dice 2027-03-10 (40 dias de diferencia)",
+   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
+   "urls": []
+  },
+  {
+   "ticker": "FSG",
+   "accion": "Corregir la fecha de proximos resultados",
+   "motivo": "El Excel dice 2027-06-24 y el mercado dice 2027-06-28 (4 dias de diferencia)",
+   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
+   "urls": []
+  },
+  {
+   "ticker": "BABA",
+   "accion": "Corregir la fecha de proximos resultados",
+   "motivo": "El Excel dice 2027-03-18 y el mercado dice 2027-02-17 (-29 dias de diferencia)",
+   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
+   "urls": []
+  },
+  {
+   "ticker": "III",
+   "accion": "Corregir la fecha de proximos resultados",
+   "motivo": "El Excel dice 2027-01-28 y el mercado dice 2027-05-13 (105 dias de diferencia)",
+   "columnas": "BP (proximos resultados). Formato TEXTO dd/mm/yyyy: si se escribe como fecha, COM la parsea en en-US y voltea los dias <= 12.",
    "urls": []
   }
  ],

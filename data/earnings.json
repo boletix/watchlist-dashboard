@@ -1,7 +1,7 @@
 {
  "description": "Earnings dates por ticker. Fuente: columnas BO/BP de watchlist_ratings.xlsx. Se regenera en cada build.",
  "fields": "earnings_last_date (ISO), earnings_next_date (ISO), earnings_updated_at (ISO), earnings_next_estimated (bool)",
- "generated_at": "2026-12-31T15:31:01+00:00",
+ "generated_at": "2026-12-31T15:54:58+00:00",
  "companies": {
   "VEEV": {
    "earnings_last_date": "2026-12-03",
@@ -577,6 +577,24 @@
    "earnings_last_date": "2026-11-05",
    "earnings_next_date": "2027-02-18",
    "earnings_updated_at": "2026-12-24",
+   "earnings_next_estimated": false
+  },
+  "III": {
+   "earnings_last_date": "2026-11-12",
+   "earnings_next_date": "2027-01-28",
+   "earnings_updated_at": "2026-12-31",
+   "earnings_next_estimated": false
+  },
+  "HWDN": {
+   "earnings_last_date": "2026-11-05",
+   "earnings_next_date": "2027-02-25",
+   "earnings_updated_at": "2026-12-31",
+   "earnings_next_estimated": false
+  },
+  "PSK": {
+   "earnings_last_date": "2026-10-26",
+   "earnings_next_date": "2027-02-08",
+   "earnings_updated_at": "2026-12-31",
    "earnings_next_estimated": false
   }
  }

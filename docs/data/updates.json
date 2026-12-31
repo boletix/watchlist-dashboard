@@ -1,10 +1,100 @@
 {
   "meta": {
-    "n_updates": 787,
+    "n_updates": 796,
     "source_sheet": "Updates Log",
     "source_file": "watchlist_ratings.xlsx"
   },
   "updates": [
+    {
+      "ticker": "PSK",
+      "tickers": [
+        "PSK"
+      ],
+      "date": "2026-12-31",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.88 -> 6.46 (nueva 6.36, antigua 6.88). El foso se ensancha. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "HWDN",
+      "tickers": [
+        "HWDN"
+      ],
+      "date": "2026-12-31",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.15 -> 6.43 (nueva 6.50, antigua 6.15). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "III",
+      "tickers": [
+        "III"
+      ],
+      "date": "2026-12-31",
+      "fields_changed": "AN, CK-CQ",
+      "source": "DECISION DE ROGER (24-dic-2026): 0,8 calidad nueva y 0,2 antigua",
+      "summary": "Calidad: AN 6.86 -> 7.14 (nueva 7.21, antigua 6.86). El foso aguanta. Sin cambio de TIR exigida ni de precios de compra."
+    },
+    {
+      "ticker": "PSK",
+      "tickers": [
+        "PSK"
+      ],
+      "date": "2026-12-31",
+      "fields_changed": "BV, BW, BX, BY, BZ, BL, BM, CE-CJ",
+      "source": "tir_exigida.py --solo (Alta de la fila (petición de Roger, 31-dic-2026))",
+      "summary": "Precios de compra a la TIR exigida (12,0%): MC — -> 24,34; DCF — -> 19,10; bajista — -> 10,44; alcista — -> 29,48. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "HWDN",
+      "tickers": [
+        "HWDN"
+      ],
+      "date": "2026-12-31",
+      "fields_changed": "BV, BW, BX, BY, BZ, BL, BM, CE-CJ",
+      "source": "tir_exigida.py --solo (Alta de la fila (petición de Roger, 31-dic-2026))",
+      "summary": "Precios de compra a la TIR exigida (12,5%): MC — -> 718,40; DCF — -> 761,54; bajista — -> 390,25; alcista — -> 1.318,92. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "III",
+      "tickers": [
+        "III"
+      ],
+      "date": "2026-12-31",
+      "fields_changed": "BV, BW, BX, BY, BZ, BL, BM, CE-CJ",
+      "source": "tir_exigida.py --solo (Alta de la fila (petición de Roger, 31-dic-2026))",
+      "summary": "Precios de compra a la TIR exigida (12,0%): MC — -> 2.629,00; DCF — -> 2.235,22; bajista — -> 1.131,94; alcista — -> 3.623,06. Recalculados con lo que dice hoy la fila. Sin cambio de BD/BF."
+    },
+    {
+      "ticker": "PSK",
+      "tickers": [
+        "PSK"
+      ],
+      "date": "2026-12-31",
+      "fields_changed": "Alta de la fila (A-CD)",
+      "source": "Documentos de la compañía; petición de Roger, 31-dic-2026",
+      "summary": "Alta en la watchlist (petición de Roger, 31-dic-2026). Nota de calidad antigua 6,88; FCF de partida 340,0; FCF 2031 341,0 / 452,0; múltiplos 21,0 / 19,5; TIR exigida 12,0%. Juicios de Claude, sin validar. Precios de compra: ver la línea de tir_exigida.py."
+    },
+    {
+      "ticker": "HWDN",
+      "tickers": [
+        "HWDN"
+      ],
+      "date": "2026-12-31",
+      "fields_changed": "Alta de la fila (A-CD)",
+      "source": "Documentos de la compañía; petición de Roger, 31-dic-2026",
+      "summary": "Alta en la watchlist (petición de Roger, 31-dic-2026). Nota de calidad antigua 6,15; FCF de partida 215,0; FCF 2031 277,0 / 427,0; múltiplos 14,5 / 17,0; TIR exigida 12,5%. Juicios de Claude, sin validar. Precios de compra: ver la línea de tir_exigida.py."
+    },
+    {
+      "ticker": "III",
+      "tickers": [
+        "III"
+      ],
+      "date": "2026-12-31",
+      "fields_changed": "Alta de la fila (A-CD)",
+      "source": "Documentos de la compañía; petición de Roger, 31-dic-2026",
+      "summary": "Alta en la watchlist (petición de Roger, 31-dic-2026). Nota de calidad antigua 6,86; FCF de partida 855,0; FCF 2031 1.471,0 / 1.866,0; múltiplos 19,9 / 27,8; TIR exigida 12,0%. Juicios de Claude, sin validar. Precios de compra: ver la línea de tir_exigida.py."
+    },
     {
       "ticker": "NKE",
       "tickers": [
