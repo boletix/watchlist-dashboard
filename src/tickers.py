@@ -88,6 +88,10 @@ TICKER_YF_OVERRIDE: dict[str, str] = {
     "FFH": "FFH.TO",     # Fairfax, Toronto (CAD). Reporta en USD, fila 90
     "BOL": "BOL.PA",     # Bolloré, París (EUR), fila 92. Sin sufijo no resuelve; BOL.ST es Boliden
     "DRM": "DRM.TO",     # Dream Unlimited, Toronto (CAD, reporta en CAD), fila 98. Sin sufijo no resuelve
+    # 31-dic-2026: altas. Sin sufijo, "III" es Information Services Group (Nasdaq) y "PSK" un fondo de preferentes (NYSE).
+    "III": "III.L",      # 3i Group, Londres (peniques; reporta en libras), fila 100
+    "HWDN": "HWDN.L",    # Howden Joinery, Londres (peniques; reporta en libras), fila 101
+    "PSK": "PSK.TO",     # PrairieSky Royalty, Toronto (CAD, reporta en CAD), fila 102
 }
 
 

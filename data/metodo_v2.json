@@ -5458,6 +5458,429 @@
    ],
    "fuente": "no paga dividendo (10-K); la caja se reinvierte en la aseguradora y en promoción (juicio). El valor de 2031 es el de sus activos (suelo, alquileres, torres, Vantage) menos gastos y comisión de Pershing: 46,5 / 119 / 204 $ por acción",
    "fuente_interes": "intereses en efectivo de doce meses ~297 M$ (cuento 250 dentro del FCF); intereses cobrados por las ciudades 91 M$"
+  },
+  "III": {
+   "tipo": "Financiera",
+   "compras": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.95,
+   "durabilidad": 13,
+   "fuente": "modelo propio: la caja es lo que Action reparte (su flujo más la deuda que toma al crecer), más la del resto de la cartera, menos costes y menos 90 M£ al año de intereses de 3i; casi toda vuelve en dividendos y recompras (juicio)",
+   "fuente_interes": "El interés de Action ya está en su flujo y el de 3i, en la caja de la ficha; la deuda neta (2.427 con las plusvalías que debe a su equipo) se resta al final",
+   "modelo": {
+    "escenarios": [
+     {
+      "nombre": "Lo de Francia se contagia",
+      "peso": 0.12,
+      "fcf": [
+       977.7,
+       976.1,
+       1020.8,
+       1091.8,
+       1165.9
+      ],
+      "caja": [
+       1139.9,
+       818.7,
+       658.6,
+       760.9,
+       826.9
+      ],
+      "reparte": 0.95,
+      "fcf_multiplo": 1165.86,
+      "multiplo": 16.69242,
+      "caja_neta": -2427,
+      "acciones": 1009.0
+     },
+     {
+      "nombre": "Crece menos y se paga menos",
+      "peso": 0.27,
+      "fcf": [
+       1097.8,
+       1181.9,
+       1276.0,
+       1375.4,
+       1471.3
+      ],
+      "caja": [
+       1356.9,
+       1410.0,
+       1332.2,
+       1597.0,
+       1498.7
+      ],
+      "reparte": 0.95,
+      "fcf_multiplo": 1471.3,
+      "multiplo": 19.94325,
+      "caja_neta": -2427,
+      "acciones": 1009.0
+     },
+     {
+      "nombre": "Cumple su plan en Europa",
+      "peso": 0.34,
+      "fcf": [
+       1125.6,
+       1247.8,
+       1390.2,
+       1527.6,
+       1696.2
+      ],
+      "caja": [
+       1502.3,
+       1641.8,
+       1852.2,
+       1736.7,
+       2173.0
+      ],
+      "reparte": 0.95,
+      "fcf_multiplo": 1696.2,
+      "multiplo": 23.34022,
+      "caja_neta": -2427,
+      "acciones": 1009.0
+     },
+     {
+      "nombre": "Estados Unidos funciona",
+      "peso": 0.2,
+      "fcf": [
+       1158.4,
+       1309.5,
+       1478.3,
+       1662.7,
+       1866.3
+      ],
+      "caja": [
+       1639.6,
+       1832.7,
+       2065.8,
+       2317.7,
+       2585.6
+      ],
+      "reparte": 0.95,
+      "fcf_multiplo": 1866.3,
+      "multiplo": 27.78837,
+      "caja_neta": -2427,
+      "acciones": 1009.0
+     },
+     {
+      "nombre": "El próximo Costco",
+      "peso": 0.07,
+      "fcf": [
+       1180.1,
+       1364.1,
+       1569.4,
+       1806.5,
+       2073.6
+      ],
+      "caja": [
+       1733.0,
+       2030.1,
+       2327.5,
+       2681.1,
+       3059.2
+      ],
+      "reparte": 0.95,
+      "fcf_multiplo": 2073.64,
+      "multiplo": 32.4019,
+      "caja_neta": -2427,
+      "acciones": 1009.0
+     }
+    ]
+   }
+  },
+  "HWDN": {
+   "tipo": "Ligera",
+   "compras": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.9,
+   "durabilidad": 12.5,
+   "fuente": "modelo propio; en 2023-25 devolvió el 99% del flujo (346,6 M£ en dividendos y 150,2 en recompras, menos 25,9 de pago en acciones, sobre 475,6) sin comprar empresas. Pongo 90% porque ahora tiene un préstamo de 240 que devolver",
+   "fuente_interes": "El modelo propio va antes de los intereses del préstamo de DIY Kitchens (unos 6 M£ netos al año); la deuda se resta al final. Los alquileres sí están restados",
+   "modelo": {
+    "escenarios": [
+     {
+      "nombre": "Recesión y guerra de precios",
+      "peso": 0.13,
+      "fcf": [
+       205.26,
+       181.29,
+       183.92,
+       191.42,
+       200.9
+      ],
+      "caja": [
+       205.26,
+       181.29,
+       183.92,
+       191.42,
+       200.9
+      ],
+      "reparte": 0.9,
+      "fcf_multiplo": 200.9047,
+      "multiplo": 13.0,
+      "caja_neta": -60.4,
+      "acciones": 543.2
+     },
+     {
+      "nombre": "Mercado plano y costes al alza",
+      "peso": 0.28,
+      "fcf": [
+       237.99,
+       246.04,
+       255.07,
+       266.18,
+       276.78
+      ],
+      "caja": [
+       237.99,
+       246.04,
+       255.07,
+       266.18,
+       276.78
+      ],
+      "reparte": 0.9,
+      "fcf_multiplo": 276.7752,
+      "multiplo": 14.5,
+      "caja_neta": -60.4,
+      "acciones": 543.2
+     },
+     {
+      "nombre": "Sigue ganando cuota",
+      "peso": 0.34,
+      "fcf": [
+       242.11,
+       267.21,
+       295.36,
+       326.12,
+       355.03
+      ],
+      "caja": [
+       242.11,
+       267.21,
+       295.36,
+       326.12,
+       355.03
+      ],
+      "reparte": 0.9,
+      "fcf_multiplo": 355.0275,
+      "multiplo": 16.5,
+      "caja_neta": -60.4,
+      "acciones": 543.2
+     },
+     {
+      "nombre": "Vuelve la reforma",
+      "peso": 0.19,
+      "fcf": [
+       244.91,
+       283.44,
+       332.42,
+       384.65,
+       427.21
+      ],
+      "caja": [
+       244.91,
+       283.44,
+       332.42,
+       384.65,
+       427.21
+      ],
+      "reparte": 0.9,
+      "fcf_multiplo": 427.2057,
+      "multiplo": 17.0,
+      "caja_neta": -60.4,
+      "acciones": 543.2
+     },
+     {
+      "nombre": "Internet y Europa son otro motor",
+      "peso": 0.06,
+      "fcf": [
+       241.07,
+       278.57,
+       331.91,
+       395.19,
+       458.02
+      ],
+      "caja": [
+       241.07,
+       278.57,
+       331.91,
+       395.19,
+       458.02
+      ],
+      "reparte": 0.9,
+      "fcf_multiplo": 458.0179,
+      "multiplo": 19.0,
+      "caja_neta": -60.4,
+      "acciones": 543.2
+     }
+    ]
+   }
+  },
+  "PSK": {
+   "tipo": "Regalía",
+   "compras": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "capex_crec_2031": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reparte": 0.6,
+   "durabilidad": 13,
+   "fuente": "modelo propio: la compra de tierras (65 M CAD al año) ya está restada como mantenimiento. Reparte 60%: el dividendo de hoy (246 M) es entre el 59% y el 65% del flujo de los dos escenarios centrales. En 2023-25 devolvió el 97% de lo que quedaba tras comprar tierras (711,6 en dividendos y 158,5 en recompras sobre 900,4), en parte con deuda",
+   "fuente_interes": "El modelo propio va antes de intereses (12 M CAD al año); la deuda neta (123) se resta al final",
+   "modelo": {
+    "escenarios": [
+     {
+      "nombre": "Petróleo barato (WTI 55 $)",
+      "peso": 0.1,
+      "fcf": [
+       322.2,
+       271.08,
+       251.88,
+       248.84,
+       246.45
+      ],
+      "caja": [
+       322.2,
+       271.08,
+       251.88,
+       248.84,
+       246.45
+      ],
+      "reparte": 0.6,
+      "fcf_multiplo": 246.4474,
+      "multiplo": 22.5,
+      "caja_neta": -123.0,
+      "acciones": 232.4
+     },
+     {
+      "nombre": "Lo que dicen los futuros (WTI 65 $)",
+      "peso": 0.25,
+      "fcf": [
+       363.76,
+       332.08,
+       326.81,
+       333.17,
+       340.67
+      ],
+      "caja": [
+       363.76,
+       332.08,
+       326.81,
+       333.17,
+       340.67
+      ],
+      "reparte": 0.6,
+      "fcf_multiplo": 340.6653,
+      "multiplo": 21.0,
+      "caja_neta": -123.0,
+      "acciones": 232.4
+     },
+     {
+      "nombre": "Tu base (WTI 70 $)",
+      "peso": 0.25,
+      "fcf": [
+       382.14,
+       365.69,
+       371.09,
+       383.29,
+       397.19
+      ],
+      "caja": [
+       382.14,
+       365.69,
+       371.09,
+       383.29,
+       397.19
+      ],
+      "reparte": 0.6,
+      "fcf_multiplo": 397.191,
+      "multiplo": 20.5,
+      "caja_neta": -123.0,
+      "acciones": 232.4
+     },
+     {
+      "nombre": "Tu precio esperado (WTI 75 $)",
+      "peso": 0.3,
+      "fcf": [
+       400.09,
+       399.71,
+       411.13,
+       430.14,
+       451.56
+      ],
+      "caja": [
+       400.09,
+       399.71,
+       411.13,
+       430.14,
+       451.56
+      ],
+      "reparte": 0.6,
+      "fcf_multiplo": 451.5648,
+      "multiplo": 19.5,
+      "caja_neta": -123.0,
+      "acciones": 232.4
+     },
+     {
+      "nombre": "Petróleo caro (WTI 85 $)",
+      "peso": 0.1,
+      "fcf": [
+       451.26,
+       465.64,
+       487.42,
+       518.04,
+       552.46
+      ],
+      "caja": [
+       451.26,
+       465.64,
+       487.42,
+       518.04,
+       552.46
+      ],
+      "reparte": 0.6,
+      "fcf_multiplo": 552.4555,
+      "multiplo": 15.5,
+      "caja_neta": -123.0,
+      "acciones": 232.4
+     }
+    ]
+   }
   }
  }
 }

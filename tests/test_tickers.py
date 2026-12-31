@@ -49,9 +49,12 @@ def test_non_usd_rows_resolve_to_a_non_us_listing():
     ("DNP", "DNP.WA"),
     ("DRM", "DRM.TO"),   # alta de Dream Unlimited, 24-dic-2026
     ("FFH", "FFH.TO"),   # reporta en USD: sin sufijo no resuelve en Toronto
+    ("HWDN", "HWDN.L"),  # alta de Howden Joinery, 31-dic-2026
+    ("III", "III.L"),    # Information Services Group si falta (alta de 3i, 31-dic-2026)
     ("IP", "IP.MI"),     # International Paper si falta
     ("LR", "LR.PA"),     # Leroy Seafood si falta
     ("NEM", "NEM.DE"),   # Newmont si falta (alta de Nemetschek, 23-dic-2026)
+    ("PSK", "PSK.TO"),   # un fondo de preferentes de Nueva York si falta (alta de PrairieSky, 31-dic-2026)
     ("SAP", "SAP.DE"),   # el ADR en USD si falta
     ("VRLA", "VRLA.PA"), # VLA.PA es Valneva: estuvo mal hasta el 2-oct-2026
 ])
