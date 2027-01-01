@@ -1,13 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-31T15:59:04+00:00",
-    "n_with_history": 97,
-    "n_missing": 2,
+    "generated_at": "2027-01-01T15:59:27+00:00",
+    "n_with_history": 98,
+    "n_missing": 1,
     "missing": [
-      {
-        "ticker": "HLMA",
-        "reason": "could not compute multiples"
-      },
       {
         "ticker": "ANT",
         "reason": "could not compute multiples"
@@ -109,8 +105,8 @@
         {
           "date": "2023-06-30",
           "period": "annual",
-          "mcap": 2398119.0,
-          "ev": 2423380.0,
+          "mcap": 2398118.5,
+          "ev": 2423379.5,
           "ev_fcf": 40.75,
           "ev_sales": 11.44,
           "ev_ebitda": 23.05
@@ -127,8 +123,8 @@
         {
           "date": "2025-06-30",
           "period": "annual",
-          "mcap": 3680525.4,
-          "ev": 3710871.4,
+          "mcap": 3680525.6,
+          "ev": 3710871.6,
           "ev_fcf": 51.82,
           "ev_sales": 13.17,
           "ev_ebitda": 23.81
@@ -154,42 +150,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 66.76,
           "ev_fcf_base": 66.76,
           "ev_fcf_bull": 66.76
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 57.4,
           "ev_fcf_base": 58.4,
           "ev_fcf_bull": 59.4
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 48.1,
           "ev_fcf_base": 50.1,
           "ev_fcf_bull": 52.1
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 38.7,
           "ev_fcf_base": 41.7,
           "ev_fcf_bull": 44.7
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 29.4,
           "ev_fcf_base": 33.4,
           "ev_fcf_bull": 37.4
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 20.0,
           "ev_fcf_base": 25.0,
@@ -240,42 +236,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 39.41,
           "ev_fcf_base": 39.41,
           "ev_fcf_bull": 39.41
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 35.0,
           "ev_fcf_base": 36.0,
           "ev_fcf_bull": 37.1
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 30.6,
           "ev_fcf_base": 32.7,
           "ev_fcf_bull": 34.8
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 26.3,
           "ev_fcf_base": 29.5,
           "ev_fcf_bull": 32.6
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 21.9,
           "ev_fcf_base": 26.1,
           "ev_fcf_bull": 30.3
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 17.5,
           "ev_fcf_base": 22.8,
@@ -405,42 +401,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 40.22,
           "ev_fcf_base": 40.22,
           "ev_fcf_bull": 40.22
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 36.2,
           "ev_fcf_base": 37.2,
           "ev_fcf_bull": 38.2
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 32.1,
           "ev_fcf_base": 34.1,
           "ev_fcf_bull": 36.1
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 28.1,
           "ev_fcf_base": 31.1,
           "ev_fcf_bull": 34.1
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 24.0,
           "ev_fcf_base": 28.0,
           "ev_fcf_bull": 32.0
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 20.0,
           "ev_fcf_base": 25.0,
@@ -588,42 +584,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 26.97,
           "ev_fcf_base": 26.97,
           "ev_fcf_bull": 26.97
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 24.6,
           "ev_fcf_base": 25.8,
           "ev_fcf_bull": 27.0
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 22.2,
           "ev_fcf_base": 24.6,
           "ev_fcf_bull": 27.0
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 19.8,
           "ev_fcf_base": 23.4,
           "ev_fcf_bull": 27.0
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 17.4,
           "ev_fcf_base": 22.2,
           "ev_fcf_bull": 27.0
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 15.0,
           "ev_fcf_base": 21.0,
@@ -884,42 +880,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 32.57,
           "ev_fcf_base": 32.57,
           "ev_fcf_bull": 32.57
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 29.6,
           "ev_fcf_base": 30.4,
           "ev_fcf_bull": 31.1
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 26.5,
           "ev_fcf_base": 28.0,
           "ev_fcf_bull": 29.5
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 23.5,
           "ev_fcf_base": 25.8,
           "ev_fcf_bull": 28.0
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 20.5,
           "ev_fcf_base": 23.5,
           "ev_fcf_bull": 26.5
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 17.5,
           "ev_fcf_base": 21.2,
@@ -952,8 +948,8 @@
         {
           "date": "2024-01-31",
           "period": "annual",
-          "mcap": 110236.5,
-          "ev": 108968.5,
+          "mcap": 110236.6,
+          "ev": 108968.6,
           "ev_fcf": 16.04,
           "ev_sales": 3.03,
           "ev_ebitda": 10.74
@@ -1040,42 +1036,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 77.8,
           "ev_fcf_base": 77.8,
           "ev_fcf_bull": 77.8
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 65.2,
           "ev_fcf_base": 66.2,
           "ev_fcf_bull": 67.2
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 52.7,
           "ev_fcf_base": 54.7,
           "ev_fcf_bull": 56.7
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 40.1,
           "ev_fcf_base": 43.1,
           "ev_fcf_bull": 46.1
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 27.6,
           "ev_fcf_base": 31.6,
           "ev_fcf_bull": 35.6
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 15.0,
           "ev_fcf_base": 20.0,
@@ -1083,6 +1079,101 @@
         }
       ],
       "n_quarters": 4
+    },
+    "HLMA": {
+      "currency": "GBp",
+      "history": [
+        {
+          "date": "2022-03-31",
+          "period": "annual",
+          "mcap": 955890.2,
+          "ev": 955890.2,
+          "ev_fcf": null,
+          "ev_sales": null,
+          "ev_ebitda": null
+        },
+        {
+          "date": "2023-03-31",
+          "period": "annual",
+          "mcap": 821945.4,
+          "ev": 822542.1,
+          "ev_fcf": 3878.09,
+          "ev_sales": 443.95,
+          "ev_ebitda": 2001.32
+        },
+        {
+          "date": "2024-03-31",
+          "period": "annual",
+          "mcap": 860158.3,
+          "ev": 860811.5,
+          "ev_fcf": 2581.92,
+          "ev_sales": 423.19,
+          "ev_ebitda": 1811.47
+        },
+        {
+          "date": "2025-03-31",
+          "period": "annual",
+          "mcap": 953879.7,
+          "ev": 954415.5,
+          "ev_fcf": 2204.19,
+          "ev_sales": 424.54,
+          "ev_ebitda": 1785.96
+        },
+        {
+          "date": "2026-03-31",
+          "period": "annual",
+          "mcap": 1572163.1,
+          "ev": 1572933.1,
+          "ev_fcf": 3840.17,
+          "ev_sales": 609.12,
+          "ev_ebitda": 2373.16
+        }
+      ],
+      "forward": [
+        {
+          "date": "2027-01-01",
+          "year_offset": 0,
+          "ev_fcf_bear": 3840.17,
+          "ev_fcf_base": 3840.17,
+          "ev_fcf_bull": 3840.17
+        },
+        {
+          "date": "2028-01-01",
+          "year_offset": 1,
+          "ev_fcf_bear": 3075.7,
+          "ev_fcf_base": 3076.7,
+          "ev_fcf_bull": 3077.7
+        },
+        {
+          "date": "2028-12-31",
+          "year_offset": 2,
+          "ev_fcf_bear": 2311.3,
+          "ev_fcf_base": 2313.3,
+          "ev_fcf_bull": 2315.3
+        },
+        {
+          "date": "2029-12-31",
+          "year_offset": 3,
+          "ev_fcf_bear": 1546.9,
+          "ev_fcf_base": 1549.9,
+          "ev_fcf_bull": 1552.9
+        },
+        {
+          "date": "2030-12-31",
+          "year_offset": 4,
+          "ev_fcf_bear": 782.4,
+          "ev_fcf_base": 786.4,
+          "ev_fcf_bull": 790.4
+        },
+        {
+          "date": "2031-12-31",
+          "year_offset": 5,
+          "ev_fcf_bear": 18.0,
+          "ev_fcf_base": 23.0,
+          "ev_fcf_bull": 28.0
+        }
+      ],
+      "n_quarters": 5
     },
     "FICO": {
       "currency": "USD",
@@ -1144,42 +1235,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 18.69,
           "ev_fcf_base": 18.69,
           "ev_fcf_bull": 18.69
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 18.6,
           "ev_fcf_base": 19.4,
           "ev_fcf_bull": 20.2
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 18.4,
           "ev_fcf_base": 20.0,
           "ev_fcf_bull": 21.6
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 18.3,
           "ev_fcf_base": 20.7,
           "ev_fcf_bull": 23.1
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 18.1,
           "ev_fcf_base": 21.3,
           "ev_fcf_bull": 24.5
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 18.0,
           "ev_fcf_base": 22.0,
@@ -1248,42 +1339,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 28.22,
           "ev_fcf_base": 28.22,
           "ev_fcf_bull": 28.22
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 25.8,
           "ev_fcf_base": 26.8,
           "ev_fcf_bull": 27.8
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 23.3,
           "ev_fcf_base": 25.3,
           "ev_fcf_bull": 27.3
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 20.9,
           "ev_fcf_base": 23.9,
           "ev_fcf_bull": 26.9
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 18.4,
           "ev_fcf_base": 22.4,
           "ev_fcf_bull": 26.4
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 16.0,
           "ev_fcf_base": 21.0,
@@ -1352,42 +1443,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 12.08,
           "ev_fcf_base": 12.08,
           "ev_fcf_bull": 12.08
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 12.1,
           "ev_fcf_base": 12.9,
           "ev_fcf_bull": 13.7
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 12.0,
           "ev_fcf_base": 13.6,
           "ev_fcf_bull": 15.2
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 12.0,
           "ev_fcf_base": 14.4,
           "ev_fcf_bull": 16.8
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 12.0,
           "ev_fcf_base": 15.2,
           "ev_fcf_bull": 18.4
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 12.0,
           "ev_fcf_base": 16.0,
@@ -1456,42 +1547,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 43.68,
           "ev_fcf_base": 43.68,
           "ev_fcf_bull": 43.68
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 38.5,
           "ev_fcf_base": 39.1,
           "ev_fcf_bull": 39.7
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 33.4,
           "ev_fcf_base": 34.6,
           "ev_fcf_bull": 35.8
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 28.3,
           "ev_fcf_base": 30.1,
           "ev_fcf_bull": 31.9
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 23.1,
           "ev_fcf_base": 25.5,
           "ev_fcf_bull": 27.9
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 18.0,
           "ev_fcf_base": 21.0,
@@ -1560,42 +1651,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 13.08,
           "ev_fcf_base": 13.08,
           "ev_fcf_bull": 13.08
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 13.7,
           "ev_fcf_base": 14.5,
           "ev_fcf_bull": 15.3
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 14.2,
           "ev_fcf_base": 15.8,
           "ev_fcf_bull": 17.4
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 14.8,
           "ev_fcf_base": 17.2,
           "ev_fcf_bull": 19.6
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 15.4,
           "ev_fcf_base": 18.6,
           "ev_fcf_bull": 21.8
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 16.0,
           "ev_fcf_base": 20.0,
@@ -1664,42 +1755,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 80.3,
           "ev_fcf_base": 80.3,
           "ev_fcf_bull": 80.3
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 67.0,
           "ev_fcf_base": 67.8,
           "ev_fcf_bull": 68.6
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 53.8,
           "ev_fcf_base": 55.4,
           "ev_fcf_bull": 57.0
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 40.5,
           "ev_fcf_base": 42.9,
           "ev_fcf_bull": 45.3
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 27.3,
           "ev_fcf_base": 30.5,
           "ev_fcf_bull": 33.7
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 14.0,
           "ev_fcf_base": 18.0,
@@ -1714,87 +1805,87 @@
         {
           "date": "2023-12-31",
           "period": "annual",
-          "mcap": 18348.5,
-          "ev": 20363.5,
-          "ev_fcf": 22.4,
-          "ev_sales": 4.06,
-          "ev_ebitda": 16.58
+          "mcap": 18325.0,
+          "ev": 20340.0,
+          "ev_fcf": 22.38,
+          "ev_sales": 4.05,
+          "ev_ebitda": 16.56
         },
         {
           "date": "2024-12-31",
           "period": "annual",
-          "mcap": 24122.9,
-          "ev": 25788.9,
-          "ev_fcf": 31.45,
-          "ev_sales": 4.97,
-          "ev_ebitda": 20.04
+          "mcap": 24092.1,
+          "ev": 25758.1,
+          "ev_fcf": 31.41,
+          "ev_sales": 4.96,
+          "ev_ebitda": 20.01
         },
         {
           "date": "2025-12-31",
           "period": "annual",
-          "mcap": 24870.0,
-          "ev": 25718.0,
-          "ev_fcf": 25.36,
+          "mcap": 24838.2,
+          "ev": 25686.2,
+          "ev_fcf": 25.33,
           "ev_sales": 4.67,
-          "ev_ebitda": 18.95
+          "ev_ebitda": 18.93
         },
         {
           "date": "2026-06-30",
           "period": "quarterly_ttm",
-          "mcap": 22508.9,
-          "ev": 23768.9,
-          "ev_fcf": 22.7,
+          "mcap": 22480.1,
+          "ev": 23740.1,
+          "ev_fcf": 22.67,
           "ev_sales": 4.17,
-          "ev_ebitda": 17.05
+          "ev_ebitda": 17.03
         },
         {
           "date": "2026-09-30",
           "period": "quarterly_ttm",
-          "mcap": 23567.7,
-          "ev": 24702.7,
-          "ev_fcf": 22.6,
-          "ev_sales": 4.26,
-          "ev_ebitda": 17.99
+          "mcap": 23537.6,
+          "ev": 24672.6,
+          "ev_fcf": 22.57,
+          "ev_sales": 4.25,
+          "ev_ebitda": 17.97
         }
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
-          "ev_fcf_bear": 22.6,
-          "ev_fcf_base": 22.6,
-          "ev_fcf_bull": 22.6
+          "ev_fcf_bear": 22.57,
+          "ev_fcf_base": 22.57,
+          "ev_fcf_bull": 22.57
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 20.9,
           "ev_fcf_base": 21.7,
           "ev_fcf_bull": 22.5
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
-          "ev_fcf_bear": 19.2,
-          "ev_fcf_base": 20.8,
-          "ev_fcf_bull": 22.4
+          "ev_fcf_bear": 19.1,
+          "ev_fcf_base": 20.7,
+          "ev_fcf_bull": 22.3
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 17.4,
           "ev_fcf_base": 19.8,
           "ev_fcf_bull": 22.2
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 15.7,
           "ev_fcf_base": 18.9,
           "ev_fcf_bull": 22.1
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 14.0,
           "ev_fcf_base": 18.0,
@@ -1863,42 +1954,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 28.51,
           "ev_fcf_base": 28.51,
           "ev_fcf_bull": 28.51
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 25.4,
           "ev_fcf_base": 26.5,
           "ev_fcf_bull": 27.6
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 22.3,
           "ev_fcf_base": 24.5,
           "ev_fcf_bull": 26.7
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 19.2,
           "ev_fcf_base": 22.5,
           "ev_fcf_bull": 25.8
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 16.1,
           "ev_fcf_base": 20.5,
           "ev_fcf_bull": 24.9
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 13.0,
           "ev_fcf_base": 18.5,
@@ -1949,42 +2040,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 1720.25,
           "ev_fcf_base": 1720.25,
           "ev_fcf_bull": 1720.25
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 1378.6,
           "ev_fcf_base": 1379.4,
           "ev_fcf_bull": 1380.2
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 1036.9,
           "ev_fcf_base": 1038.6,
           "ev_fcf_bull": 1040.2
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 695.3,
           "ev_fcf_base": 697.7,
           "ev_fcf_bull": 700.1
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 353.6,
           "ev_fcf_base": 356.8,
           "ev_fcf_bull": 360.0
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 12.0,
           "ev_fcf_base": 16.0,
@@ -2035,42 +2126,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 56.16,
           "ev_fcf_base": 56.16,
           "ev_fcf_bull": 56.16
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 48.5,
           "ev_fcf_base": 49.2,
           "ev_fcf_bull": 49.9
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 40.9,
           "ev_fcf_base": 42.3,
           "ev_fcf_bull": 43.7
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 33.3,
           "ev_fcf_base": 35.4,
           "ev_fcf_bull": 37.5
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 25.6,
           "ev_fcf_base": 28.4,
           "ev_fcf_bull": 31.2
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 18.0,
           "ev_fcf_base": 21.5,
@@ -2085,8 +2176,8 @@
         {
           "date": "2022-12-31",
           "period": "annual",
-          "mcap": 291485.9,
-          "ev": 303395.9,
+          "mcap": 291486.0,
+          "ev": 303396.0,
           "ev_fcf": 15.73,
           "ev_sales": 2.6,
           "ev_ebitda": 8.03
@@ -2094,8 +2185,8 @@
         {
           "date": "2023-12-31",
           "period": "annual",
-          "mcap": 811991.8,
-          "ev": 807363.8,
+          "mcap": 811992.0,
+          "ev": 807364.0,
           "ev_fcf": 18.32,
           "ev_sales": 5.98,
           "ev_ebitda": 13.59
@@ -2103,8 +2194,8 @@
         {
           "date": "2024-12-31",
           "period": "annual",
-          "mcap": 1354991.1,
-          "ev": 1360162.1,
+          "mcap": 1354991.4,
+          "ev": 1360162.4,
           "ev_fcf": 25.15,
           "ev_sales": 8.27,
           "ev_ebitda": 15.53
@@ -2121,8 +2212,8 @@
         {
           "date": "2026-06-30",
           "period": "quarterly_ttm",
-          "mcap": 1479647.5,
-          "ev": 1576503.5,
+          "mcap": 1479647.3,
+          "ev": 1576503.3,
           "ev_fcf": 38.47,
           "ev_sales": 6.91,
           "ev_ebitda": 13.98
@@ -2139,42 +2230,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 59.13,
           "ev_fcf_base": 59.13,
           "ev_fcf_bull": 59.13
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 50.9,
           "ev_fcf_base": 51.7,
           "ev_fcf_bull": 52.5
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 42.7,
           "ev_fcf_base": 44.3,
           "ev_fcf_bull": 45.9
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 34.5,
           "ev_fcf_base": 36.9,
           "ev_fcf_bull": 39.3
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 26.2,
           "ev_fcf_base": 29.4,
           "ev_fcf_bull": 32.6
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 18.0,
           "ev_fcf_base": 22.0,
@@ -2243,42 +2334,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 54.03,
           "ev_fcf_base": 54.03,
           "ev_fcf_bull": 54.03
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 46.2,
           "ev_fcf_base": 47.2,
           "ev_fcf_bull": 48.2
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 38.4,
           "ev_fcf_base": 40.4,
           "ev_fcf_bull": 42.4
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 30.6,
           "ev_fcf_base": 33.6,
           "ev_fcf_bull": 36.6
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 22.8,
           "ev_fcf_base": 26.8,
           "ev_fcf_bull": 30.8
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 15.0,
           "ev_fcf_base": 20.0,
@@ -2347,42 +2438,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 372.92,
           "ev_fcf_base": 372.92,
           "ev_fcf_bull": 372.92
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 301.9,
           "ev_fcf_base": 302.9,
           "ev_fcf_bull": 303.9
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 231.0,
           "ev_fcf_base": 233.0,
           "ev_fcf_bull": 235.0
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 160.0,
           "ev_fcf_base": 163.0,
           "ev_fcf_bull": 166.0
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 89.0,
           "ev_fcf_base": 93.0,
           "ev_fcf_bull": 97.0
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 18.0,
           "ev_fcf_base": 23.0,
@@ -2485,8 +2576,8 @@
         {
           "date": "2023-12-31",
           "period": "annual",
-          "mcap": 794112.2,
-          "ev": 797185.2,
+          "mcap": 794112.3,
+          "ev": 797185.3,
           "ev_fcf": 11.47,
           "ev_sales": 2.59,
           "ev_ebitda": 7.97
@@ -2530,42 +2621,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 102.54,
           "ev_fcf_base": 102.54,
           "ev_fcf_bull": 102.54
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 86.0,
           "ev_fcf_base": 87.0,
           "ev_fcf_bull": 88.0
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 69.5,
           "ev_fcf_base": 71.5,
           "ev_fcf_bull": 73.5
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 53.0,
           "ev_fcf_base": 56.0,
           "ev_fcf_bull": 59.0
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 36.5,
           "ev_fcf_base": 40.5,
           "ev_fcf_bull": 44.5
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 20.0,
           "ev_fcf_base": 25.0,
@@ -2580,35 +2671,35 @@
         {
           "date": "2022-12-31",
           "period": "annual",
-          "mcap": 50137.7,
-          "ev": 54530.7,
-          "ev_fcf": 103.87,
+          "mcap": 50129.7,
+          "ev": 54522.7,
+          "ev_fcf": 103.85,
           "ev_sales": 1.85,
           "ev_ebitda": 11.45
         },
         {
           "date": "2023-12-31",
           "period": "annual",
-          "mcap": 62016.7,
-          "ev": 66868.7,
-          "ev_fcf": 19.0,
+          "mcap": 62006.9,
+          "ev": 66858.9,
+          "ev_fcf": 18.99,
           "ev_sales": 2.07,
           "ev_ebitda": 11.77
         },
         {
           "date": "2024-12-31",
           "period": "annual",
-          "mcap": 85768.4,
-          "ev": 89150.4,
+          "mcap": 85754.8,
+          "ev": 89136.8,
           "ev_fcf": 23.0,
-          "ev_sales": 2.92,
+          "ev_sales": 2.91,
           "ev_ebitda": 15.34
         },
         {
           "date": "2025-12-31",
           "period": "annual",
-          "mcap": 106815.2,
-          "ev": 111265.2,
+          "mcap": 106798.3,
+          "ev": 111248.3,
           "ev_fcf": 24.9,
           "ev_sales": 3.35,
           "ev_ebitda": 16.06
@@ -2616,60 +2707,60 @@
         {
           "date": "2026-06-30",
           "period": "quarterly_ttm",
-          "mcap": 150593.9,
-          "ev": 146726.9,
-          "ev_fcf": 30.12,
-          "ev_sales": 4.1,
-          "ev_ebitda": 19.34
+          "mcap": 150570.1,
+          "ev": 155685.1,
+          "ev_fcf": 31.96,
+          "ev_sales": 4.35,
+          "ev_ebitda": 20.53
         },
         {
           "date": "2026-09-30",
           "period": "quarterly_ttm",
-          "mcap": 143494.9,
-          "ev": 148154.9,
-          "ev_fcf": 30.16,
+          "mcap": 143472.1,
+          "ev": 148132.1,
+          "ev_fcf": 30.15,
           "ev_sales": 4.01,
           "ev_ebitda": 18.99
         }
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
-          "ev_fcf_bear": 30.16,
-          "ev_fcf_base": 30.16,
-          "ev_fcf_bull": 30.16
+          "ev_fcf_bear": 30.15,
+          "ev_fcf_base": 30.15,
+          "ev_fcf_bull": 30.15
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 26.9,
           "ev_fcf_base": 28.0,
           "ev_fcf_bull": 29.1
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 23.7,
           "ev_fcf_base": 25.9,
           "ev_fcf_bull": 28.1
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 20.5,
           "ev_fcf_base": 23.8,
           "ev_fcf_bull": 27.1
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 17.2,
           "ev_fcf_base": 21.6,
           "ev_fcf_bull": 26.0
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 14.0,
           "ev_fcf_base": 19.5,
@@ -2738,42 +2829,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 33.82,
           "ev_fcf_base": 33.82,
           "ev_fcf_bull": 33.82
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 30.7,
           "ev_fcf_base": 31.5,
           "ev_fcf_bull": 32.3
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 27.5,
           "ev_fcf_base": 29.1,
           "ev_fcf_bull": 30.7
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 24.3,
           "ev_fcf_base": 26.7,
           "ev_fcf_bull": 29.1
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 21.2,
           "ev_fcf_base": 24.4,
           "ev_fcf_bull": 27.6
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 18.0,
           "ev_fcf_base": 22.0,
@@ -2824,42 +2915,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 33.86,
           "ev_fcf_base": 33.86,
           "ev_fcf_bull": 33.86
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 29.9,
           "ev_fcf_base": 30.7,
           "ev_fcf_bull": 31.5
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 25.9,
           "ev_fcf_base": 27.5,
           "ev_fcf_bull": 29.1
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 21.9,
           "ev_fcf_base": 24.3,
           "ev_fcf_bull": 26.7
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 18.0,
           "ev_fcf_base": 21.2,
           "ev_fcf_bull": 24.4
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 14.0,
           "ev_fcf_base": 18.0,
@@ -2910,42 +3001,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": -0.28,
           "ev_fcf_base": -0.28,
           "ev_fcf_bull": -0.28
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 1.4,
           "ev_fcf_base": 2.1,
           "ev_fcf_bull": 2.8
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 3.0,
           "ev_fcf_base": 4.4,
           "ev_fcf_bull": 5.8
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 4.7,
           "ev_fcf_base": 6.8,
           "ev_fcf_bull": 8.9
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 6.3,
           "ev_fcf_base": 9.1,
           "ev_fcf_bull": 11.9
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 8.0,
           "ev_fcf_base": 11.5,
@@ -3014,42 +3105,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 19.86,
           "ev_fcf_base": 19.86,
           "ev_fcf_bull": 19.86
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 18.3,
           "ev_fcf_base": 18.8,
           "ev_fcf_bull": 19.2
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 16.7,
           "ev_fcf_base": 17.6,
           "ev_fcf_bull": 18.5
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 15.1,
           "ev_fcf_base": 16.4,
           "ev_fcf_bull": 17.8
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 13.6,
           "ev_fcf_base": 15.4,
           "ev_fcf_bull": 17.2
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 12.0,
           "ev_fcf_base": 14.2,
@@ -3073,8 +3164,8 @@
         {
           "date": "2023-01-31",
           "period": "annual",
-          "mcap": 507847.7,
-          "ev": 516489.7,
+          "mcap": 507847.5,
+          "ev": 516489.5,
           "ev_fcf": 135.63,
           "ev_sales": 19.15,
           "ev_ebitda": 70.38
@@ -3091,8 +3182,8 @@
         {
           "date": "2025-01-31",
           "period": "annual",
-          "mcap": 3192219.4,
-          "ev": 3193612.4,
+          "mcap": 3192220.1,
+          "ev": 3193613.1,
           "ev_fcf": 52.48,
           "ev_sales": 24.47,
           "ev_ebitda": 37.08
@@ -3118,8 +3209,8 @@
         {
           "date": "2026-07-31",
           "period": "quarterly_ttm",
-          "mcap": 5207042.0,
-          "ev": 5222950.0,
+          "mcap": 5207041.6,
+          "ev": 5222949.6,
           "ev_fcf": 41.12,
           "ev_sales": 17.24,
           "ev_ebitda": 23.1
@@ -3222,8 +3313,8 @@
         {
           "date": "2023-12-31",
           "period": "annual",
-          "mcap": 503110.2,
-          "ev": -6059.7,
+          "mcap": 503110.4,
+          "ev": -6059.5,
           "ev_fcf": -0.02,
           "ev_sales": -0.0,
           "ev_ebitda": -0.0
@@ -3267,42 +3358,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": -0.15,
           "ev_fcf_base": -0.15,
           "ev_fcf_bull": -0.15
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 2.7,
           "ev_fcf_base": 3.5,
           "ev_fcf_bull": 4.3
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 5.5,
           "ev_fcf_base": 7.1,
           "ev_fcf_bull": 8.7
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 8.3,
           "ev_fcf_base": 10.7,
           "ev_fcf_bull": 13.1
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 11.2,
           "ev_fcf_base": 14.4,
           "ev_fcf_bull": 17.6
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 14.0,
           "ev_fcf_base": 18.0,
@@ -3371,42 +3462,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 32.29,
           "ev_fcf_base": 32.29,
           "ev_fcf_bull": 32.29
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 29.4,
           "ev_fcf_base": 30.1,
           "ev_fcf_bull": 30.8
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 26.6,
           "ev_fcf_base": 28.0,
           "ev_fcf_bull": 29.4
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 23.7,
           "ev_fcf_base": 25.8,
           "ev_fcf_bull": 27.9
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 20.9,
           "ev_fcf_base": 23.7,
           "ev_fcf_bull": 26.5
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 18.0,
           "ev_fcf_base": 21.5,
@@ -3475,42 +3566,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 23.72,
           "ev_fcf_base": 23.72,
           "ev_fcf_bull": 23.72
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 21.8,
           "ev_fcf_base": 22.6,
           "ev_fcf_bull": 23.5
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 19.8,
           "ev_fcf_base": 21.5,
           "ev_fcf_bull": 23.2
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 17.9,
           "ev_fcf_base": 20.4,
           "ev_fcf_bull": 23.0
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 15.9,
           "ev_fcf_base": 19.3,
           "ev_fcf_bull": 22.7
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 14.0,
           "ev_fcf_base": 18.2,
@@ -3561,42 +3652,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 21.97,
           "ev_fcf_base": 21.97,
           "ev_fcf_bull": 21.97
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 20.6,
           "ev_fcf_base": 21.3,
           "ev_fcf_bull": 22.0
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 19.2,
           "ev_fcf_base": 20.6,
           "ev_fcf_bull": 22.0
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 17.8,
           "ev_fcf_base": 19.9,
           "ev_fcf_bull": 22.0
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 16.4,
           "ev_fcf_base": 19.2,
           "ev_fcf_bull": 22.0
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 15.0,
           "ev_fcf_base": 18.5,
@@ -3647,42 +3738,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 22.28,
           "ev_fcf_base": 22.28,
           "ev_fcf_bull": 22.28
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 20.8,
           "ev_fcf_base": 21.3,
           "ev_fcf_bull": 21.8
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 19.4,
           "ev_fcf_base": 20.4,
           "ev_fcf_bull": 21.4
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 17.9,
           "ev_fcf_base": 19.4,
           "ev_fcf_bull": 20.9
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 16.5,
           "ev_fcf_base": 18.5,
           "ev_fcf_bull": 20.5
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 15.0,
           "ev_fcf_base": 17.5,
@@ -3733,42 +3824,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 22.86,
           "ev_fcf_base": 22.86,
           "ev_fcf_bull": 22.86
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 21.9,
           "ev_fcf_base": 22.4,
           "ev_fcf_bull": 22.8
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 20.9,
           "ev_fcf_base": 21.8,
           "ev_fcf_bull": 22.7
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 19.9,
           "ev_fcf_base": 21.2,
           "ev_fcf_bull": 22.6
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 19.0,
           "ev_fcf_base": 20.8,
           "ev_fcf_bull": 22.6
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 18.0,
           "ev_fcf_base": 20.2,
@@ -3837,42 +3928,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 13.68,
           "ev_fcf_base": 13.68,
           "ev_fcf_bull": 13.68
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 12.5,
           "ev_fcf_base": 13.2,
           "ev_fcf_bull": 13.9
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 11.4,
           "ev_fcf_base": 12.8,
           "ev_fcf_bull": 14.2
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 10.3,
           "ev_fcf_base": 12.4,
           "ev_fcf_bull": 14.5
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 9.1,
           "ev_fcf_base": 11.9,
           "ev_fcf_bull": 14.7
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 8.0,
           "ev_fcf_base": 11.5,
@@ -3923,42 +4014,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 27.65,
           "ev_fcf_base": 27.65,
           "ev_fcf_bull": 27.65
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 25.1,
           "ev_fcf_base": 25.9,
           "ev_fcf_bull": 26.6
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 22.6,
           "ev_fcf_base": 24.1,
           "ev_fcf_bull": 25.6
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 20.1,
           "ev_fcf_base": 22.4,
           "ev_fcf_bull": 24.6
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 17.5,
           "ev_fcf_base": 20.5,
           "ev_fcf_bull": 23.5
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 15.0,
           "ev_fcf_base": 18.8,
@@ -4009,42 +4100,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 16.65,
           "ev_fcf_base": 16.65,
           "ev_fcf_bull": 16.65
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 15.3,
           "ev_fcf_base": 16.1,
           "ev_fcf_bull": 16.9
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 14.0,
           "ev_fcf_base": 15.6,
           "ev_fcf_bull": 17.2
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 12.7,
           "ev_fcf_base": 15.1,
           "ev_fcf_bull": 17.5
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 11.3,
           "ev_fcf_base": 14.5,
           "ev_fcf_bull": 17.7
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 10.0,
           "ev_fcf_base": 14.0,
@@ -4113,42 +4204,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 24.8,
           "ev_fcf_base": 24.8,
           "ev_fcf_bull": 24.8
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 23.4,
           "ev_fcf_base": 23.8,
           "ev_fcf_bull": 24.2
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 22.1,
           "ev_fcf_base": 22.9,
           "ev_fcf_bull": 23.7
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 20.7,
           "ev_fcf_base": 21.9,
           "ev_fcf_bull": 23.1
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 19.4,
           "ev_fcf_base": 21.0,
           "ev_fcf_bull": 22.6
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 18.0,
           "ev_fcf_base": 20.0,
@@ -4217,42 +4308,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 25.99,
           "ev_fcf_base": 25.99,
           "ev_fcf_bull": 25.99
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 24.2,
           "ev_fcf_base": 25.0,
           "ev_fcf_bull": 25.8
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 22.4,
           "ev_fcf_base": 24.0,
           "ev_fcf_bull": 25.6
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 20.6,
           "ev_fcf_base": 23.0,
           "ev_fcf_bull": 25.4
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 18.8,
           "ev_fcf_base": 22.0,
           "ev_fcf_bull": 25.2
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 17.0,
           "ev_fcf_base": 21.0,
@@ -4317,53 +4408,19 @@
           "ev_fcf": 22.74,
           "ev_sales": 1.04,
           "ev_ebitda": 10.5
+        },
+        {
+          "date": "2026-11-30",
+          "period": "quarterly_ttm",
+          "mcap": 41146.6,
+          "ev": 45315.6,
+          "ev_fcf": null,
+          "ev_sales": 1.02,
+          "ev_ebitda": null
         }
       ],
-      "forward": [
-        {
-          "date": "2026-12-31",
-          "year_offset": 0,
-          "ev_fcf_bear": 22.74,
-          "ev_fcf_base": 22.74,
-          "ev_fcf_bull": 22.74
-        },
-        {
-          "date": "2027-12-31",
-          "year_offset": 1,
-          "ev_fcf_bear": 21.0,
-          "ev_fcf_base": 21.7,
-          "ev_fcf_bull": 22.4
-        },
-        {
-          "date": "2028-12-30",
-          "year_offset": 2,
-          "ev_fcf_bear": 19.2,
-          "ev_fcf_base": 20.6,
-          "ev_fcf_bull": 22.0
-        },
-        {
-          "date": "2029-12-30",
-          "year_offset": 3,
-          "ev_fcf_bear": 17.5,
-          "ev_fcf_base": 19.6,
-          "ev_fcf_bull": 21.7
-        },
-        {
-          "date": "2030-12-30",
-          "year_offset": 4,
-          "ev_fcf_bear": 15.7,
-          "ev_fcf_base": 18.5,
-          "ev_fcf_bull": 21.3
-        },
-        {
-          "date": "2031-12-30",
-          "year_offset": 5,
-          "ev_fcf_bear": 14.0,
-          "ev_fcf_base": 17.5,
-          "ev_fcf_bull": 21.0
-        }
-      ],
-      "n_quarters": 6
+      "forward": [],
+      "n_quarters": 7
     },
     "MIPS": {
       "currency": "SEK",
@@ -4371,96 +4428,96 @@
         {
           "date": "2022-12-31",
           "period": "annual",
-          "mcap": 10496.2,
-          "ev": 10361.2,
-          "ev_fcf": 48.19,
-          "ev_sales": 18.4,
-          "ev_ebitda": 41.95
+          "mcap": 10517.0,
+          "ev": 10382.0,
+          "ev_fcf": 48.29,
+          "ev_sales": 18.44,
+          "ev_ebitda": 42.03
         },
         {
           "date": "2023-12-31",
           "period": "annual",
-          "mcap": 8114.2,
-          "ev": 7903.2,
-          "ev_fcf": 3951.58,
-          "ev_sales": 22.14,
-          "ev_ebitda": 87.81
+          "mcap": 8130.2,
+          "ev": 7919.2,
+          "ev_fcf": 3959.62,
+          "ev_sales": 22.18,
+          "ev_ebitda": 87.99
         },
         {
           "date": "2024-12-31",
           "period": "annual",
-          "mcap": 12582.4,
-          "ev": 12212.4,
-          "ev_fcf": 92.52,
-          "ev_sales": 25.28,
-          "ev_ebitda": 60.76
+          "mcap": 12607.4,
+          "ev": 12237.4,
+          "ev_fcf": 92.71,
+          "ev_sales": 25.34,
+          "ev_ebitda": 60.88
         },
         {
           "date": "2025-12-31",
           "period": "annual",
-          "mcap": 9387.7,
-          "ev": 9500.7,
-          "ev_fcf": 71.98,
-          "ev_sales": 17.82,
-          "ev_ebitda": 53.37
+          "mcap": 9406.3,
+          "ev": 9519.3,
+          "ev_fcf": 72.12,
+          "ev_sales": 17.86,
+          "ev_ebitda": 53.48
         },
         {
           "date": "2026-06-30",
           "period": "quarterly_ttm",
-          "mcap": 7198.6,
-          "ev": 7342.6,
+          "mcap": 7212.8,
+          "ev": 7356.8,
           "ev_fcf": null,
-          "ev_sales": 11.04,
+          "ev_sales": 11.06,
           "ev_ebitda": null
         },
         {
           "date": "2026-09-30",
           "period": "quarterly_ttm",
-          "mcap": 10758.1,
-          "ev": 10880.1,
-          "ev_fcf": 67.16,
-          "ev_sales": 14.6,
-          "ev_ebitda": 44.41
+          "mcap": 10779.4,
+          "ev": 10901.4,
+          "ev_fcf": 67.29,
+          "ev_sales": 14.63,
+          "ev_ebitda": 44.5
         }
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
-          "ev_fcf_bear": 67.16,
-          "ev_fcf_base": 67.16,
-          "ev_fcf_bull": 67.16
+          "ev_fcf_bear": 67.29,
+          "ev_fcf_base": 67.29,
+          "ev_fcf_bull": 67.29
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
-          "ev_fcf_bear": 57.2,
-          "ev_fcf_base": 57.7,
-          "ev_fcf_bull": 58.2
+          "ev_fcf_bear": 57.3,
+          "ev_fcf_base": 57.8,
+          "ev_fcf_bull": 58.3
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
-          "ev_fcf_bear": 47.3,
-          "ev_fcf_base": 48.3,
-          "ev_fcf_bull": 49.3
+          "ev_fcf_bear": 47.4,
+          "ev_fcf_base": 48.4,
+          "ev_fcf_bull": 49.4
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 37.4,
           "ev_fcf_base": 38.9,
           "ev_fcf_bull": 40.4
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
-          "ev_fcf_bear": 27.4,
-          "ev_fcf_base": 29.4,
-          "ev_fcf_bull": 31.4
+          "ev_fcf_bear": 27.5,
+          "ev_fcf_base": 29.5,
+          "ev_fcf_bull": 31.5
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 17.5,
           "ev_fcf_base": 20.0,
@@ -4529,42 +4586,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 39.66,
           "ev_fcf_base": 39.66,
           "ev_fcf_bull": 39.66
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 34.1,
           "ev_fcf_base": 34.7,
           "ev_fcf_bull": 35.3
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 28.6,
           "ev_fcf_base": 29.8,
           "ev_fcf_bull": 31.0
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 23.1,
           "ev_fcf_base": 24.9,
           "ev_fcf_bull": 26.7
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 17.5,
           "ev_fcf_base": 19.9,
           "ev_fcf_bull": 22.3
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 12.0,
           "ev_fcf_base": 15.0,
@@ -4712,42 +4769,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 24.24,
           "ev_fcf_base": 24.24,
           "ev_fcf_bull": 24.24
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 21.8,
           "ev_fcf_base": 23.2,
           "ev_fcf_bull": 24.6
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 19.3,
           "ev_fcf_base": 22.1,
           "ev_fcf_bull": 24.9
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 16.9,
           "ev_fcf_base": 21.1,
           "ev_fcf_bull": 25.3
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 14.4,
           "ev_fcf_base": 20.0,
           "ev_fcf_bull": 25.6
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 12.0,
           "ev_fcf_base": 19.0,
@@ -4798,42 +4855,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 14.53,
           "ev_fcf_base": 14.53,
           "ev_fcf_bull": 14.53
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 13.6,
           "ev_fcf_base": 14.2,
           "ev_fcf_bull": 14.8
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 12.7,
           "ev_fcf_base": 13.9,
           "ev_fcf_bull": 15.1
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 11.8,
           "ev_fcf_base": 13.6,
           "ev_fcf_bull": 15.4
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 10.9,
           "ev_fcf_base": 13.3,
           "ev_fcf_bull": 15.7
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 10.0,
           "ev_fcf_base": 13.0,
@@ -4893,42 +4950,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 10.69,
           "ev_fcf_base": 10.69,
           "ev_fcf_bull": 10.69
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 9.9,
           "ev_fcf_base": 10.5,
           "ev_fcf_bull": 11.1
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 9.0,
           "ev_fcf_base": 10.2,
           "ev_fcf_bull": 11.4
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 8.2,
           "ev_fcf_base": 10.0,
           "ev_fcf_bull": 11.8
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 7.3,
           "ev_fcf_base": 9.7,
           "ev_fcf_bull": 12.1
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 6.5,
           "ev_fcf_base": 9.5,
@@ -4997,42 +5054,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 26.5,
           "ev_fcf_base": 26.5,
           "ev_fcf_bull": 26.5
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 24.0,
           "ev_fcf_base": 24.8,
           "ev_fcf_bull": 25.6
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 21.5,
           "ev_fcf_base": 23.1,
           "ev_fcf_bull": 24.7
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 19.0,
           "ev_fcf_base": 21.4,
           "ev_fcf_bull": 23.8
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 16.5,
           "ev_fcf_base": 19.7,
           "ev_fcf_bull": 22.9
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 14.0,
           "ev_fcf_base": 18.0,
@@ -5083,42 +5140,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 13.51,
           "ev_fcf_base": 13.51,
           "ev_fcf_bull": 13.51
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 12.8,
           "ev_fcf_base": 13.6,
           "ev_fcf_bull": 14.4
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 12.1,
           "ev_fcf_base": 13.7,
           "ev_fcf_bull": 15.3
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 11.4,
           "ev_fcf_base": 13.8,
           "ev_fcf_bull": 16.2
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 10.7,
           "ev_fcf_base": 13.9,
           "ev_fcf_bull": 17.1
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 10.0,
           "ev_fcf_base": 14.0,
@@ -5169,42 +5226,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 16.87,
           "ev_fcf_base": 16.87,
           "ev_fcf_bull": 16.87
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 15.1,
           "ev_fcf_base": 15.8,
           "ev_fcf_bull": 16.5
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 13.3,
           "ev_fcf_base": 14.7,
           "ev_fcf_bull": 16.1
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 11.5,
           "ev_fcf_base": 13.6,
           "ev_fcf_bull": 15.7
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 9.8,
           "ev_fcf_base": 12.6,
           "ev_fcf_bull": 15.4
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 8.0,
           "ev_fcf_base": 11.5,
@@ -5255,42 +5312,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 584.1,
           "ev_fcf_base": 584.1,
           "ev_fcf_bull": 584.1
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 468.2,
           "ev_fcf_base": 468.3,
           "ev_fcf_bull": 468.4
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 352.3,
           "ev_fcf_base": 352.5,
           "ev_fcf_bull": 352.6
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 236.4,
           "ev_fcf_base": 236.7,
           "ev_fcf_bull": 236.9
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 120.6,
           "ev_fcf_base": 120.8,
           "ev_fcf_bull": 121.1
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 4.7,
           "ev_fcf_base": 5.1,
@@ -5350,42 +5407,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 694.33,
           "ev_fcf_base": 694.33,
           "ev_fcf_bull": 694.33
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 557.1,
           "ev_fcf_base": 557.7,
           "ev_fcf_bull": 558.3
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 419.8,
           "ev_fcf_base": 421.0,
           "ev_fcf_bull": 422.2
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 282.5,
           "ev_fcf_base": 284.3,
           "ev_fcf_bull": 286.1
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 145.3,
           "ev_fcf_base": 147.7,
           "ev_fcf_bull": 150.1
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 8.0,
           "ev_fcf_base": 11.0,
@@ -5576,42 +5633,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 23.82,
           "ev_fcf_base": 23.82,
           "ev_fcf_bull": 23.82
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 22.3,
           "ev_fcf_base": 23.1,
           "ev_fcf_bull": 23.9
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 20.7,
           "ev_fcf_base": 22.3,
           "ev_fcf_bull": 23.9
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 19.1,
           "ev_fcf_base": 21.5,
           "ev_fcf_bull": 23.9
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 17.6,
           "ev_fcf_base": 20.8,
           "ev_fcf_bull": 24.0
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 16.0,
           "ev_fcf_base": 20.0,
@@ -5680,42 +5737,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 14.8,
           "ev_fcf_base": 14.8,
           "ev_fcf_bull": 14.8
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 14.6,
           "ev_fcf_base": 15.6,
           "ev_fcf_bull": 16.6
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 14.5,
           "ev_fcf_base": 16.5,
           "ev_fcf_bull": 18.5
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 14.3,
           "ev_fcf_base": 17.3,
           "ev_fcf_bull": 20.3
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 14.2,
           "ev_fcf_base": 18.2,
           "ev_fcf_bull": 22.2
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 14.0,
           "ev_fcf_base": 19.0,
@@ -5766,42 +5823,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 651.99,
           "ev_fcf_base": 651.99,
           "ev_fcf_bull": 651.99
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 524.0,
           "ev_fcf_base": 525.0,
           "ev_fcf_bull": 526.0
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 396.0,
           "ev_fcf_base": 398.0,
           "ev_fcf_bull": 400.0
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 268.0,
           "ev_fcf_base": 271.0,
           "ev_fcf_bull": 274.0
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 140.0,
           "ev_fcf_base": 144.0,
           "ev_fcf_bull": 148.0
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 12.0,
           "ev_fcf_base": 17.0,
@@ -5870,42 +5927,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 16.67,
           "ev_fcf_base": 16.67,
           "ev_fcf_bull": 16.67
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 16.5,
           "ev_fcf_base": 16.9,
           "ev_fcf_bull": 17.4
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 16.4,
           "ev_fcf_base": 17.3,
           "ev_fcf_bull": 18.2
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 16.3,
           "ev_fcf_base": 17.6,
           "ev_fcf_bull": 19.0
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 16.1,
           "ev_fcf_base": 17.9,
           "ev_fcf_bull": 19.7
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 16.0,
           "ev_fcf_base": 18.2,
@@ -5956,42 +6013,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 26.97,
           "ev_fcf_base": 26.97,
           "ev_fcf_bull": 26.97
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 25.2,
           "ev_fcf_base": 26.0,
           "ev_fcf_bull": 26.8
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 23.4,
           "ev_fcf_base": 25.0,
           "ev_fcf_bull": 26.6
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 21.6,
           "ev_fcf_base": 24.0,
           "ev_fcf_bull": 26.4
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 19.8,
           "ev_fcf_base": 23.0,
           "ev_fcf_bull": 26.2
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 18.0,
           "ev_fcf_base": 22.0,
@@ -6033,42 +6090,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 20.78,
           "ev_fcf_base": 20.78,
           "ev_fcf_bull": 20.78
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 20.4,
           "ev_fcf_base": 21.1,
           "ev_fcf_bull": 21.8
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 20.1,
           "ev_fcf_base": 21.5,
           "ev_fcf_bull": 22.9
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 19.7,
           "ev_fcf_base": 21.8,
           "ev_fcf_bull": 23.9
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 19.4,
           "ev_fcf_base": 22.2,
           "ev_fcf_bull": 25.0
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 19.0,
           "ev_fcf_base": 22.5,
@@ -6137,42 +6194,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 23.73,
           "ev_fcf_base": 23.73,
           "ev_fcf_bull": 23.73
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 21.8,
           "ev_fcf_base": 22.4,
           "ev_fcf_bull": 23.0
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 19.8,
           "ev_fcf_base": 21.0,
           "ev_fcf_bull": 22.2
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 17.9,
           "ev_fcf_base": 19.7,
           "ev_fcf_bull": 21.5
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 15.9,
           "ev_fcf_base": 18.3,
           "ev_fcf_bull": 20.7
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 14.0,
           "ev_fcf_base": 17.0,
@@ -6241,42 +6298,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 24.2,
           "ev_fcf_base": 24.2,
           "ev_fcf_bull": 24.2
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 22.6,
           "ev_fcf_base": 23.4,
           "ev_fcf_bull": 24.2
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 20.9,
           "ev_fcf_base": 22.5,
           "ev_fcf_bull": 24.1
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 19.3,
           "ev_fcf_base": 21.7,
           "ev_fcf_bull": 24.1
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 17.6,
           "ev_fcf_base": 20.8,
           "ev_fcf_bull": 24.0
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 16.0,
           "ev_fcf_base": 20.0,
@@ -6361,42 +6418,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 64.54,
           "ev_fcf_base": 64.54,
           "ev_fcf_bull": 64.54
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 53.2,
           "ev_fcf_base": 53.5,
           "ev_fcf_bull": 53.9
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 41.9,
           "ev_fcf_base": 42.6,
           "ev_fcf_bull": 43.3
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 30.6,
           "ev_fcf_base": 31.7,
           "ev_fcf_bull": 32.7
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 19.3,
           "ev_fcf_base": 20.7,
           "ev_fcf_bull": 22.1
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 8.0,
           "ev_fcf_base": 9.8,
@@ -6447,42 +6504,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 35.89,
           "ev_fcf_base": 35.89,
           "ev_fcf_bull": 35.89
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 31.9,
           "ev_fcf_base": 32.9,
           "ev_fcf_bull": 33.9
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 27.9,
           "ev_fcf_base": 29.9,
           "ev_fcf_bull": 31.9
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 24.0,
           "ev_fcf_base": 27.0,
           "ev_fcf_bull": 30.0
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 20.0,
           "ev_fcf_base": 24.0,
           "ev_fcf_bull": 28.0
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 16.0,
           "ev_fcf_base": 21.0,
@@ -6497,7 +6554,7 @@
         {
           "date": "2022-12-31",
           "period": "annual",
-          "mcap": 7485.8,
+          "mcap": 7485.9,
           "ev": 7491.8,
           "ev_fcf": 220.44,
           "ev_sales": 2.46,
@@ -6551,42 +6608,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 23.67,
           "ev_fcf_base": 23.67,
           "ev_fcf_bull": 23.67
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 21.2,
           "ev_fcf_base": 21.5,
           "ev_fcf_bull": 21.8
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 18.7,
           "ev_fcf_base": 19.3,
           "ev_fcf_bull": 19.9
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 16.2,
           "ev_fcf_base": 17.1,
           "ev_fcf_bull": 18.0
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 13.8,
           "ev_fcf_base": 15.0,
           "ev_fcf_bull": 16.1
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 11.3,
           "ev_fcf_base": 12.8,
@@ -6637,42 +6694,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 11.57,
           "ev_fcf_base": 11.57,
           "ev_fcf_bull": 11.57
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 14.8,
           "ev_fcf_base": 14.1,
           "ev_fcf_bull": 13.4
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 18.0,
           "ev_fcf_base": 16.6,
           "ev_fcf_bull": 15.1
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 21.2,
           "ev_fcf_base": 19.0,
           "ev_fcf_bull": 16.9
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 24.4,
           "ev_fcf_base": 21.5,
           "ev_fcf_bull": 18.7
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 27.6,
           "ev_fcf_base": 24.1,
@@ -6741,42 +6798,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 20.2,
           "ev_fcf_base": 20.2,
           "ev_fcf_bull": 20.2
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 18.7,
           "ev_fcf_base": 19.5,
           "ev_fcf_bull": 20.4
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 17.1,
           "ev_fcf_base": 18.8,
           "ev_fcf_bull": 20.5
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 15.6,
           "ev_fcf_base": 18.1,
           "ev_fcf_bull": 20.7
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 14.0,
           "ev_fcf_base": 17.4,
           "ev_fcf_bull": 20.8
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 12.5,
           "ev_fcf_base": 16.8,
@@ -6827,42 +6884,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 52.02,
           "ev_fcf_base": 52.02,
           "ev_fcf_bull": 52.02
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 45.6,
           "ev_fcf_base": 46.6,
           "ev_fcf_bull": 47.6
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 39.2,
           "ev_fcf_base": 41.2,
           "ev_fcf_bull": 43.2
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 32.8,
           "ev_fcf_base": 35.8,
           "ev_fcf_bull": 38.8
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 26.4,
           "ev_fcf_base": 30.4,
           "ev_fcf_bull": 34.4
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 20.0,
           "ev_fcf_base": 25.0,
@@ -6913,42 +6970,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 17.15,
           "ev_fcf_base": 17.15,
           "ev_fcf_bull": 17.15
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 16.5,
           "ev_fcf_base": 17.4,
           "ev_fcf_bull": 18.3
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 15.9,
           "ev_fcf_base": 17.7,
           "ev_fcf_bull": 19.5
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 15.3,
           "ev_fcf_base": 18.0,
           "ev_fcf_bull": 20.7
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 14.6,
           "ev_fcf_base": 18.2,
           "ev_fcf_bull": 21.8
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 14.0,
           "ev_fcf_base": 18.5,
@@ -6999,42 +7056,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 2881.56,
           "ev_fcf_base": 2881.56,
           "ev_fcf_bull": 2881.56
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 2308.4,
           "ev_fcf_base": 2309.2,
           "ev_fcf_bull": 2309.9
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 1735.3,
           "ev_fcf_base": 1736.8,
           "ev_fcf_bull": 1738.3
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 1162.2,
           "ev_fcf_base": 1164.5,
           "ev_fcf_bull": 1166.7
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 589.1,
           "ev_fcf_base": 592.1,
           "ev_fcf_bull": 595.1
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 16.0,
           "ev_fcf_base": 19.8,
@@ -7085,42 +7142,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 37.54,
           "ev_fcf_base": 37.54,
           "ev_fcf_bull": 37.54
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 33.2,
           "ev_fcf_base": 34.0,
           "ev_fcf_bull": 34.7
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 28.9,
           "ev_fcf_base": 30.4,
           "ev_fcf_bull": 31.9
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 24.6,
           "ev_fcf_base": 26.9,
           "ev_fcf_bull": 29.1
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 20.3,
           "ev_fcf_base": 23.3,
           "ev_fcf_bull": 26.3
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 16.0,
           "ev_fcf_base": 19.8,
@@ -7180,42 +7237,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 16.3,
           "ev_fcf_base": 16.3,
           "ev_fcf_bull": 16.3
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 16.0,
           "ev_fcf_base": 16.6,
           "ev_fcf_bull": 17.3
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 15.8,
           "ev_fcf_base": 17.1,
           "ev_fcf_bull": 18.4
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 15.5,
           "ev_fcf_base": 17.4,
           "ev_fcf_bull": 19.4
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 15.3,
           "ev_fcf_base": 17.9,
           "ev_fcf_bull": 20.5
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 15.0,
           "ev_fcf_base": 18.2,
@@ -7275,42 +7332,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 1040.29,
           "ev_fcf_base": 1040.29,
           "ev_fcf_bull": 1040.29
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 834.0,
           "ev_fcf_base": 834.5,
           "ev_fcf_bull": 835.0
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 627.8,
           "ev_fcf_base": 628.8,
           "ev_fcf_bull": 629.8
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 421.5,
           "ev_fcf_base": 423.0,
           "ev_fcf_bull": 424.5
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 215.3,
           "ev_fcf_base": 217.3,
           "ev_fcf_bull": 219.3
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 9.0,
           "ev_fcf_base": 11.5,
@@ -7379,42 +7436,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 21.47,
           "ev_fcf_base": 21.47,
           "ev_fcf_bull": 21.47
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 19.4,
           "ev_fcf_base": 19.7,
           "ev_fcf_bull": 20.0
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 17.3,
           "ev_fcf_base": 17.9,
           "ev_fcf_bull": 18.5
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 15.2,
           "ev_fcf_base": 16.1,
           "ev_fcf_bull": 17.0
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 13.1,
           "ev_fcf_base": 14.3,
           "ev_fcf_bull": 15.5
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 11.0,
           "ev_fcf_base": 12.5,
@@ -7483,42 +7540,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 32.97,
           "ev_fcf_base": 32.97,
           "ev_fcf_bull": 32.97
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 30.0,
           "ev_fcf_base": 30.7,
           "ev_fcf_bull": 31.4
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 27.0,
           "ev_fcf_base": 28.4,
           "ev_fcf_bull": 29.8
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 24.0,
           "ev_fcf_base": 26.1,
           "ev_fcf_bull": 28.2
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 21.0,
           "ev_fcf_base": 23.8,
           "ev_fcf_bull": 26.6
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 18.0,
           "ev_fcf_base": 21.5,
@@ -7596,42 +7653,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": -0.05,
           "ev_fcf_base": -0.05,
           "ev_fcf_bull": -0.05
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 1.1,
           "ev_fcf_base": 1.5,
           "ev_fcf_bull": 1.8
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 2.2,
           "ev_fcf_base": 3.0,
           "ev_fcf_bull": 3.7
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 3.3,
           "ev_fcf_base": 4.4,
           "ev_fcf_bull": 5.6
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 4.4,
           "ev_fcf_base": 6.0,
           "ev_fcf_bull": 7.5
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 5.5,
           "ev_fcf_base": 7.5,
@@ -7655,8 +7712,8 @@
         {
           "date": "2023-03-31",
           "period": "annual",
-          "mcap": 237884.8,
-          "ev": 240367.8,
+          "mcap": 237884.7,
+          "ev": 240367.7,
           "ev_fcf": 1.45,
           "ev_sales": 0.28,
           "ev_ebitda": 1.54
@@ -7753,7 +7810,7 @@
           "date": "2026-06-30",
           "period": "quarterly_ttm",
           "mcap": 45173.6,
-          "ev": 51147.9,
+          "ev": 47636.5,
           "ev_fcf": null,
           "ev_sales": null,
           "ev_ebitda": null
@@ -7778,7 +7835,7 @@
           "date": "2022-12-31",
           "period": "annual",
           "mcap": 53055.3,
-          "ev": 62174.4,
+          "ev": 62174.3,
           "ev_fcf": 10.19,
           "ev_sales": 7.3,
           "ev_ebitda": null
@@ -7831,42 +7888,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 16.5,
           "ev_fcf_base": 16.5,
           "ev_fcf_bull": 16.5
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 16.6,
           "ev_fcf_base": 17.2,
           "ev_fcf_bull": 17.8
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 16.7,
           "ev_fcf_base": 17.9,
           "ev_fcf_bull": 19.1
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 16.8,
           "ev_fcf_base": 18.6,
           "ev_fcf_bull": 20.4
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 16.9,
           "ev_fcf_base": 19.3,
           "ev_fcf_bull": 21.7
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 17.0,
           "ev_fcf_base": 20.0,
@@ -7917,42 +7974,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 14.6,
           "ev_fcf_base": 14.6,
           "ev_fcf_bull": 14.6
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 14.4,
           "ev_fcf_base": 15.6,
           "ev_fcf_bull": 16.7
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 14.2,
           "ev_fcf_base": 16.5,
           "ev_fcf_bull": 18.8
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 14.0,
           "ev_fcf_base": 17.4,
           "ev_fcf_bull": 20.8
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 13.8,
           "ev_fcf_base": 18.4,
           "ev_fcf_bull": 22.9
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 13.6,
           "ev_fcf_base": 19.3,
@@ -8082,42 +8139,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 24.41,
           "ev_fcf_base": 24.41,
           "ev_fcf_bull": 24.41
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 23.1,
           "ev_fcf_base": 23.7,
           "ev_fcf_bull": 24.3
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 21.8,
           "ev_fcf_base": 23.0,
           "ev_fcf_bull": 24.2
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 20.6,
           "ev_fcf_base": 22.4,
           "ev_fcf_bull": 24.2
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 19.3,
           "ev_fcf_base": 21.7,
           "ev_fcf_bull": 24.1
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 18.0,
           "ev_fcf_base": 21.0,
@@ -8186,42 +8243,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 6.79,
           "ev_fcf_base": 6.79,
           "ev_fcf_bull": 6.79
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 7.6,
           "ev_fcf_base": 8.1,
           "ev_fcf_bull": 8.6
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 8.5,
           "ev_fcf_base": 9.5,
           "ev_fcf_bull": 10.5
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 9.3,
           "ev_fcf_base": 10.8,
           "ev_fcf_bull": 12.3
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 10.2,
           "ev_fcf_base": 12.2,
           "ev_fcf_bull": 14.2
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 11.0,
           "ev_fcf_base": 13.5,
@@ -8290,42 +8347,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 25.94,
           "ev_fcf_base": 25.94,
           "ev_fcf_bull": 25.94
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 24.0,
           "ev_fcf_base": 24.8,
           "ev_fcf_bull": 25.6
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 22.0,
           "ev_fcf_base": 23.6,
           "ev_fcf_bull": 25.2
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 20.0,
           "ev_fcf_base": 22.4,
           "ev_fcf_bull": 24.8
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 18.0,
           "ev_fcf_base": 21.2,
           "ev_fcf_bull": 24.4
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 16.0,
           "ev_fcf_base": 20.0,
@@ -8394,42 +8451,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 28.21,
           "ev_fcf_base": 28.21,
           "ev_fcf_bull": 28.21
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 27.0,
           "ev_fcf_base": 27.9,
           "ev_fcf_bull": 28.8
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 25.7,
           "ev_fcf_base": 27.5,
           "ev_fcf_bull": 29.3
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 24.5,
           "ev_fcf_base": 27.2,
           "ev_fcf_bull": 29.9
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 23.2,
           "ev_fcf_base": 26.8,
           "ev_fcf_bull": 30.4
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 22.0,
           "ev_fcf_base": 26.5,
@@ -8498,42 +8555,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 95.11,
           "ev_fcf_base": 95.11,
           "ev_fcf_bull": 95.11
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 83.8,
           "ev_fcf_base": 82.4,
           "ev_fcf_bull": 81.0
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 72.4,
           "ev_fcf_base": 69.7,
           "ev_fcf_bull": 66.9
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 61.1,
           "ev_fcf_base": 56.9,
           "ev_fcf_bull": 52.7
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 49.7,
           "ev_fcf_base": 44.2,
           "ev_fcf_bull": 38.6
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 38.4,
           "ev_fcf_base": 31.4,
@@ -8602,42 +8659,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 7.84,
           "ev_fcf_base": 7.84,
           "ev_fcf_bull": 7.84
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 11.3,
           "ev_fcf_base": 10.6,
           "ev_fcf_bull": 9.9
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 14.7,
           "ev_fcf_base": 13.3,
           "ev_fcf_bull": 12.0
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 18.1,
           "ev_fcf_base": 16.1,
           "ev_fcf_bull": 14.1
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 21.6,
           "ev_fcf_base": 18.9,
           "ev_fcf_bull": 16.1
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 25.0,
           "ev_fcf_base": 21.6,
@@ -8670,8 +8727,8 @@
         {
           "date": "2024-03-31",
           "period": "annual",
-          "mcap": 2844773.9,
-          "ev": 2845666.9,
+          "mcap": 2844773.4,
+          "ev": 2845666.4,
           "ev_fcf": 7839.3,
           "ev_sales": null,
           "ev_ebitda": null
@@ -8697,42 +8754,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 2717.3,
           "ev_fcf_base": 2717.3,
           "ev_fcf_bull": 2717.3
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 2177.8,
           "ev_fcf_base": 2178.6,
           "ev_fcf_bull": 2179.4
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 1638.3,
           "ev_fcf_base": 1639.9,
           "ev_fcf_bull": 1641.5
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 1098.9,
           "ev_fcf_base": 1101.2,
           "ev_fcf_bull": 1103.6
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 559.4,
           "ev_fcf_base": 562.5,
           "ev_fcf_bull": 565.7
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 19.9,
           "ev_fcf_base": 23.9,
@@ -8783,42 +8840,42 @@
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
           "ev_fcf_bear": 1401.13,
           "ev_fcf_base": 1401.13,
           "ev_fcf_bull": 1401.13
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
           "ev_fcf_bear": 1123.8,
           "ev_fcf_base": 1124.0,
           "ev_fcf_bull": 1124.3
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
           "ev_fcf_bear": 846.5,
           "ev_fcf_base": 847.0,
           "ev_fcf_bull": 847.5
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 569.2,
           "ev_fcf_base": 570.0,
           "ev_fcf_bull": 570.7
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 291.8,
           "ev_fcf_base": 292.8,
           "ev_fcf_bull": 293.8
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 14.5,
           "ev_fcf_base": 15.8,
@@ -8833,96 +8890,96 @@
         {
           "date": "2022-12-31",
           "period": "annual",
-          "mcap": 4297.0,
-          "ev": 4516.2,
-          "ev_fcf": 8.44,
-          "ev_sales": 7.02,
-          "ev_ebitda": 7.78
+          "mcap": 4264.7,
+          "ev": 4483.9,
+          "ev_fcf": 8.38,
+          "ev_sales": 6.97,
+          "ev_ebitda": 7.73
         },
         {
           "date": "2023-12-31",
           "period": "annual",
-          "mcap": 4856.2,
-          "ev": 5044.3,
-          "ev_fcf": 19.33,
-          "ev_sales": 9.83,
-          "ev_ebitda": 11.07
+          "mcap": 4819.7,
+          "ev": 5007.8,
+          "ev_fcf": 19.19,
+          "ev_sales": 9.76,
+          "ev_ebitda": 10.99
         },
         {
           "date": "2024-12-31",
           "period": "annual",
-          "mcap": 6174.6,
-          "ev": 6270.1,
-          "ev_fcf": 18.95,
-          "ev_sales": 12.31,
-          "ev_ebitda": 14.26
+          "mcap": 6128.1,
+          "ev": 6223.6,
+          "ev_fcf": 18.81,
+          "ev_sales": 12.22,
+          "ev_ebitda": 14.15
         },
         {
           "date": "2025-12-31",
           "period": "annual",
-          "mcap": 6030.8,
-          "ev": 6273.3,
-          "ev_fcf": 24.36,
-          "ev_sales": 13.12,
-          "ev_ebitda": 14.49
+          "mcap": 5985.4,
+          "ev": 6227.9,
+          "ev_fcf": 24.19,
+          "ev_sales": 13.02,
+          "ev_ebitda": 14.39
         },
         {
           "date": "2026-06-30",
           "period": "quarterly_ttm",
-          "mcap": 7462.2,
-          "ev": 7638.4,
+          "mcap": 7406.1,
+          "ev": 7582.3,
           "ev_fcf": null,
-          "ev_sales": 14.19,
+          "ev_sales": 14.09,
           "ev_ebitda": null
         },
         {
           "date": "2026-09-30",
           "period": "quarterly_ttm",
-          "mcap": 7872.8,
-          "ev": 7964.5,
-          "ev_fcf": 19.54,
-          "ev_sales": 13.53,
-          "ev_ebitda": 15.0
+          "mcap": 7813.6,
+          "ev": 7905.3,
+          "ev_fcf": 19.39,
+          "ev_sales": 13.43,
+          "ev_ebitda": 14.89
         }
       ],
       "forward": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "year_offset": 0,
-          "ev_fcf_bear": 19.54,
-          "ev_fcf_base": 19.54,
-          "ev_fcf_bull": 19.54
+          "ev_fcf_bear": 19.39,
+          "ev_fcf_base": 19.39,
+          "ev_fcf_bull": 19.39
         },
         {
-          "date": "2027-12-31",
+          "date": "2028-01-01",
           "year_offset": 1,
-          "ev_fcf_bear": 19.8,
-          "ev_fcf_base": 19.6,
-          "ev_fcf_bull": 19.5
+          "ev_fcf_bear": 19.7,
+          "ev_fcf_base": 19.5,
+          "ev_fcf_bull": 19.4
         },
         {
-          "date": "2028-12-30",
+          "date": "2028-12-31",
           "year_offset": 2,
-          "ev_fcf_bear": 20.1,
-          "ev_fcf_base": 19.8,
-          "ev_fcf_bull": 19.5
+          "ev_fcf_bear": 20.0,
+          "ev_fcf_base": 19.7,
+          "ev_fcf_bull": 19.4
         },
         {
-          "date": "2029-12-30",
+          "date": "2029-12-31",
           "year_offset": 3,
           "ev_fcf_bear": 20.4,
           "ev_fcf_base": 19.9,
           "ev_fcf_bull": 19.5
         },
         {
-          "date": "2030-12-30",
+          "date": "2030-12-31",
           "year_offset": 4,
           "ev_fcf_bear": 20.7,
           "ev_fcf_base": 20.1,
           "ev_fcf_bull": 19.5
         },
         {
-          "date": "2031-12-30",
+          "date": "2031-12-31",
           "year_offset": 5,
           "ev_fcf_bear": 21.0,
           "ev_fcf_base": 20.2,

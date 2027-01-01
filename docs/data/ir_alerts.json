@@ -1,25 +1,25 @@
 {
  "meta": {
-  "generated_at": "2026-12-31T16:02:23+00:00",
+  "generated_at": "2027-01-01T16:02:12+00:00",
   "n_tickers": 99,
   "days_back": 10,
   "n_documents": 1,
   "n_calendar_drift": 16,
-  "n_financial_drift": 35,
+  "n_financial_drift": 34,
   "n_errors": 0,
   "seeded": false
  },
  "documents": [
   {
-   "id": "news:ce6ec614-f9ee-42ce-8a5a-a4bb456c6769",
-   "source": "Noticias",
-   "form": "noticia",
-   "title": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta",
+   "id": "sec:0001193125-26-516472:4",
+   "source": "SEC EDGAR",
+   "form": "4",
+   "title": "Operacion de un insider — 4",
    "date": "2026-12-31",
-   "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-as-ceo-prioritizes-security-and-musk-releases-grok-5-beta-155117857.html",
-   "priority": "media",
-   "ticker": "ANT",
-   "name": "ANT"
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526516472/xslF345X06/ownership.xml",
+   "priority": "baja",
+   "ticker": "GOOG",
+   "name": "GOOG"
   }
  ],
  "financial_drift": [
@@ -243,20 +243,6 @@
    "fcf_ltm_mercado": 374.6,
    "fcf_ltm_excel": 331.6,
    "desvio_fcf": 0.1297,
-   "trimestre_nuevo": false,
-   "sospecha_unidades": false,
-   "severidad": "media"
-  },
-  {
-   "ticker": "NKE",
-   "ultimo_trimestre_publicado": "2026-08-31",
-   "ultimos_resultados_en_excel": "2026-12-17",
-   "revenue_ltm_mercado": 45891.0,
-   "revenue_ltm_excel": 44487.0,
-   "desvio_revenue": 0.0316,
-   "fcf_ltm_mercado": 2105.0,
-   "fcf_ltm_excel": 2009.0,
-   "desvio_fcf": 0.0478,
    "trimestre_nuevo": false,
    "sospecha_unidades": false,
    "severidad": "media"
@@ -738,13 +724,6 @@
    "ticker": "TFPM",
    "accion": "CUENTAS DESFASADAS en el Excel",
    "motivo": "ingresos LTM: Excel 501.8 vs mercado 501.8 (+0.0%); FCF LTM: Excel 331.6 vs mercado 374.6 (+13.0%)",
-   "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
-   "urls": []
-  },
-  {
-   "ticker": "NKE",
-   "accion": "CUENTAS DESFASADAS en el Excel",
-   "motivo": "ingresos LTM: Excel 44487.0 vs mercado 45891.0 (+3.2%); FCF LTM: Excel 2009.0 vs mercado 2105.0 (+4.8%)",
    "columnas": "AR-BC (cuentas LTM) y BO (fecha de ultimos resultados)",
    "urls": []
   },
